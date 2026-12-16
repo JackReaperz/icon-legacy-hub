@@ -57,6 +57,7 @@ export const UI_STRINGS = {
       collapseTitle: "Collapse sidebar",
       workspaceSection: "Workspace",
       homeNav: "Home & First 7 Days",
+      matcherNav: "Client Plan Matcher",
       quizzesNav: "Knowledge Checks",
       adminNav: "Manager & Admin",
       adminBadge: "Admin",
@@ -107,10 +108,11 @@ export const UI_STRINGS = {
       kpiFirst7: "First 7 Days Roadmap",
       kpiDaysUnit: "days",
       kpiLessonsRead: "Lessons & Products Read",
-      kpiEvolusi: "Evolusi Knowledge Check",
+      kpiEvolusi: "Knowledge Checks Passed",
       kpiNotTaken: "Not taken",
-      kpiPassed: "✅ Passed (80%+ required)",
-      kpiTakeQuiz: "Take the 8-question quiz →",
+      kpiPassed: "✅ Passed ({score}%)",
+      kpiEvolusiBest: "Evolusi best: {score}%",
+      kpiTakeQuiz: "Take Knowledge Checks →",
       continueLearning: {
         eyebrow: "Continue Learning",
         resumeSub: "Pick up where you left off",
@@ -123,6 +125,46 @@ export const UI_STRINGS = {
       toc: {
         heading: "On This Page",
         mobileSummary: "Jump to section ({count})"
+      },
+      pathway: {
+        eyebrow: "Guided Learning Pathway",
+        headingMain: "Step-by-Step",
+        headingAccent: "Stages",
+        subheading: "Follow the 4 stages in order instead of guessing where to start.",
+        currentBadge: "Your Current Stage",
+        doneBadge: "Completed",
+        upNextBadge: "Up Next",
+        progressFmt: "{done}/{total} done",
+        stages: [
+          {
+            id: "stage1",
+            num: "Stage 1",
+            title: "Mindset & Week 1 Basics",
+            desc: "Build daily discipline, understand the agency rhythm, and check off your Day 1 to 3 launch milestones."
+          },
+          {
+            id: "stage2",
+            num: "Stage 2",
+            title: "Core Products Mastery",
+            desc: "Study Evolusi, MediShield, Yaqeen, and Nova, or use the Plan Matcher to pick the right plan for a client."
+          },
+          {
+            id: "stage3",
+            num: "Stage 3",
+            title: "Concept Drawing & Pitching",
+            desc: "Draw the problem clearly with Circle of Life, Medical Protection, and Father's Concept before showing any quotation."
+          },
+          {
+            id: "stage4",
+            num: "Stage 4",
+            title: "Prospecting, Objections & Checks",
+            desc: "Practise WhatsApp invites, handle real client pushback, and pass the Evolusi and product scenario checks."
+          }
+        ],
+        stage1ChecklistLabel: "First 7 Days Checklist",
+        stage2MatcherLabel: "Client Plan Matcher",
+        stage4QuizEvolusi: "Evolusi Check (8 Qs)",
+        stage4QuizMicro: "MediShield Scenario"
       },
       modulesHeadingMain: "Live Knowledge Hub",
       modulesHeadingAccent: "Modules",
@@ -218,24 +260,50 @@ export const UI_STRINGS = {
       clickImageEnlarge: "Click image to enlarge",
       backToConceptBtn: "⬅️ Back to Concept Selling"
     },
+    matcher: {
+      homeCrumb: "Home",
+      crumbTitle: "Client Plan Matcher",
+      titleMain: "Which Plan Fits",
+      titleAccent: "This Client?",
+      subtitle: "Tap your client's goal, budget comfort, life stage, and top priority to narrow down the closest Great Eastern Takaful products and Concept Drawings.",
+      resetBtn: "Reset Selection",
+      recommendedProductsHeading: "Recommended Takaful Plans",
+      recommendedProductsSub: "Top matches based on your client profile above",
+      recommendedConceptsHeading: "Draw These Concepts First",
+      recommendedConceptsSub: "Explain why before presenting the quotation",
+      topPickBadge: "Top Fit",
+      altPickBadge: "Strong Alternative",
+      openProductBtn: "Open Full Plan Guide ->",
+      openConceptBtn: "Open Drawing Guide ->",
+      academyCalloutTitle: "Not sure which plan fits your client?",
+      academyCalloutBody: "Use the 4-tap Client Plan Matcher to narrow down the top 2 Takaful plans and the best Concept Drawing in seconds.",
+      academyCalloutBtn: "Open Plan Matcher ->"
+    },
     quiz: {
       homeCrumb: "Home",
       crumbTitle: "Knowledge Checks",
+      selectorHeading: "Select a Knowledge Check or Product Scenario",
+      allQuizzesPassedFmt: "{passed} / {total} passed",
+      microBadge: "3-Question Scenario",
+      coreBadge: "Core Check",
       bestScore: "Best Score: {score}% ({attempts} {unit})",
       attemptSingular: "attempt",
       attemptPlural: "attempts",
       passMark: "Pass Mark: {pass}%",
       resultHeadline: "You scored {correct} / {total} ({pct}%): {status}",
       statusPassed: "Passed!",
-      statusRetry: "Keep Practising (Need 80%+)",
+      statusRetry: "Keep Practising ({pass}%+ needed)",
       passedDesc: "Your score has been saved to your agent profile and is visible in the Manager Dashboard.",
-      retryDesc: "Review the explanations below, revisit i-Great Evo (Evolusi), and try again.",
+      retryDesc: "Review the explanations below, revisit the product guide, and try again.",
       retakeBtn: "Retake Quiz",
       reviewEvolusiBtn: "Review Evolusi Lesson",
+      reviewProductBtn: "Review {title}",
       questionLabel: "Question {num} of {total}",
       submitBtn: "Submit Answers & Save Score →",
-      answerAllToast: "Please answer all 8 questions before submitting.",
-      savedToast: "Quiz saved: {score}%"
+      answerAllToast: "Please answer all {total} questions before submitting.",
+      savedToast: "Quiz saved: {score}%",
+      inlineMicroTitle: "Quick Scenario Check",
+      inlineMicroSub: "Test your field readiness on this plan (3 short questions, saves to your profile)."
     },
     admin: {
       restrictedTitle: "Manager Access Only",
@@ -398,6 +466,7 @@ export const UI_STRINGS = {
       collapseTitle: "Kuncupkan bar sisi",
       workspaceSection: "Ruang Kerja",
       homeNav: "Utama & 7 Hari Pertama",
+      matcherNav: "Padanan Pelan Klien",
       quizzesNav: "Ujian Pengetahuan",
       adminNav: "Pengurus & Admin",
       adminBadge: "Admin",
@@ -448,10 +517,11 @@ export const UI_STRINGS = {
       kpiFirst7: "Pelan 7 Hari Pertama",
       kpiDaysUnit: "hari",
       kpiLessonsRead: "Pelajaran & Produk Dibaca",
-      kpiEvolusi: "Ujian Pengetahuan Evolusi",
+      kpiEvolusi: "Ujian Pengetahuan Lulus",
       kpiNotTaken: "Belum diambil",
-      kpiPassed: "✅ Lulus (Perlu 80%+)",
-      kpiTakeQuiz: "Jawab kuiz 8 soalan →",
+      kpiPassed: "✅ Lulus ({score}%)",
+      kpiEvolusiBest: "Terbaik Evolusi: {score}%",
+      kpiTakeQuiz: "Buka Ujian Pengetahuan →",
       continueLearning: {
         eyebrow: "Teruskan Pembelajaran",
         resumeSub: "Sambung dari tempat terakhir anda",
@@ -464,6 +534,46 @@ export const UI_STRINGS = {
       toc: {
         heading: "Di Halaman Ini",
         mobileSummary: "Lompat ke bahagian ({count})"
+      },
+      pathway: {
+        eyebrow: "Laluan Pembelajaran Berpandu",
+        headingMain: "Peringkat",
+        headingAccent: "Langkah Demi Langkah",
+        subheading: "Ikut 4 peringkat mengikut urutan tanpa keliru di mana hendak bermula.",
+        currentBadge: "Peringkat Semasa Anda",
+        doneBadge: "Selesai",
+        upNextBadge: "Seterusnya",
+        progressFmt: "{done}/{total} selesai",
+        stages: [
+          {
+            id: "stage1",
+            num: "Peringkat 1",
+            title: "Mindset & Asas Minggu Pertama",
+            desc: "Bina disiplin harian, fahami rentak agensi, dan tanda sasaran Hari 1 hingga 3 anda."
+          },
+          {
+            id: "stage2",
+            num: "Peringkat 2",
+            title: "Penguasaan Produk Teras",
+            desc: "Pelajari Evolusi, MediShield, Yaqeen dan Nova, atau guna Padanan Pelan untuk pilih pelan paling tepat."
+          },
+          {
+            id: "stage3",
+            num: "Peringkat 3",
+            title: "Lukisan Konsep & Pembentangan",
+            desc: "Lukis masalah dengan jelas guna Circle of Life, Medical Protection dan Father's Concept sebelum sebut harga."
+          },
+          {
+            id: "stage4",
+            num: "Peringkat 4",
+            title: "Prospek, Bantahan & Ujian",
+            desc: "Latih jemputan WhatsApp, jawab bantahan sebenar klien, dan lulus ujian Evolusi serta senario produk."
+          }
+        ],
+        stage1ChecklistLabel: "Senarai Semak 7 Hari Pertama",
+        stage2MatcherLabel: "Padanan Pelan Klien",
+        stage4QuizEvolusi: "Ujian Evolusi (8 Soalan)",
+        stage4QuizMicro: "Senario MediShield"
       },
       modulesHeadingMain: "Modul",
       modulesHeadingAccent: "Knowledge Hub",
@@ -559,24 +669,50 @@ export const UI_STRINGS = {
       clickImageEnlarge: "Klik gambar untuk besarkan",
       backToConceptBtn: "⬅️ Kembali ke Concept Selling"
     },
+    matcher: {
+      homeCrumb: "Utama",
+      crumbTitle: "Padanan Pelan Klien",
+      titleMain: "Pelan Mana Paling Sesuai",
+      titleAccent: "Untuk Klien Ini?",
+      subtitle: "Pilih matlamat, bajet bulanan, tahap hidup dan keutamaan utama klien untuk dapatkan cadangan pelan Great Eastern Takaful serta Lukisan Konsep terbaik.",
+      resetBtn: "Tetapkan Semula",
+      recommendedProductsHeading: "Pelan Takaful Disyorkan",
+      recommendedProductsSub: "Padanan teratas berdasarkan profil klien di atas",
+      recommendedConceptsHeading: "Lukis Konsep Ini Dahulu",
+      recommendedConceptsSub: "Terangkan sebab sebelum tunjukkan sebut harga",
+      topPickBadge: "Padanan Terbaik",
+      altPickBadge: "Alternatif Kukuh",
+      openProductBtn: "Buka Panduan Pelan ->",
+      openConceptBtn: "Buka Panduan Lukisan ->",
+      academyCalloutTitle: "Kurang pasti pelan mana paling sesuai untuk klien?",
+      academyCalloutBody: "Guna Padanan Pelan Klien 4-langkah untuk tapis 2 pelan Takaful terbaik dan Lukisan Konsep paling tepat dalam beberapa saat.",
+      academyCalloutBtn: "Buka Padanan Pelan ->"
+    },
     quiz: {
       homeCrumb: "Utama",
       crumbTitle: "Ujian Pengetahuan",
+      selectorHeading: "Pilih Ujian Pengetahuan atau Senario Produk",
+      allQuizzesPassedFmt: "{passed} / {total} lulus",
+      microBadge: "Senario 3 Soalan",
+      coreBadge: "Ujian Utama",
       bestScore: "Markah Terbaik: {score}% ({attempts} {unit})",
       attemptSingular: "cubaan",
       attemptPlural: "cubaan",
       passMark: "Markah Lulus: {pass}%",
       resultHeadline: "Markah anda {correct} / {total} ({pct}%): {status}",
       statusPassed: "Lulus!",
-      statusRetry: "Teruskan Latihan (Perlu 80%+)",
+      statusRetry: "Teruskan Latihan (Perlu {pass}%+)",
       passedDesc: "Markah anda telah disimpan ke profil ejen dan boleh dilihat di Papan Pemuka Pengurus.",
-      retryDesc: "Semak penjelasan di bawah, ulang kaji i-Great Evo (Evolusi), dan cuba lagi.",
+      retryDesc: "Semak penjelasan di bawah, ulang kaji panduan produk, dan cuba lagi.",
       retakeBtn: "Ulang Kuiz",
       reviewEvolusiBtn: "Ulang Kaji Pelajaran Evolusi",
+      reviewProductBtn: "Ulang Kaji {title}",
       questionLabel: "Soalan {num} daripada {total}",
       submitBtn: "Hantar Jawapan & Simpan Markah →",
-      answerAllToast: "Sila jawab kesemua 8 soalan sebelum menghantar.",
-      savedToast: "Kuiz disimpan: {score}%"
+      answerAllToast: "Sila jawab kesemua {total} soalan sebelum menghantar.",
+      savedToast: "Kuiz disimpan: {score}%",
+      inlineMicroTitle: "Semakan Senario Pantas",
+      inlineMicroSub: "Uji kesediaan anda untuk pelan ini (3 soalan pendek, markah disimpan ke profil anda)."
     },
     admin: {
       restrictedTitle: "Akses Pengurus Sahaja",

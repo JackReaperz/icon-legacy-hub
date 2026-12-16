@@ -1,4 +1,4 @@
-const CACHE_NAME = "il-hub-v1";
+const CACHE_NAME = "il-hub-v2";
 
 const PRECACHE_URLS = [
   "./",
@@ -10,6 +10,7 @@ const PRECACHE_URLS = [
   "./js/firebase-service.js",
   "./js/i18n.js",
   "./js/notion-renderer.js",
+  "./js/plan-matcher.js",
   "./js/quiz-data.js",
   "./data/en/core.json",
   "./data/en/products-part1.json",

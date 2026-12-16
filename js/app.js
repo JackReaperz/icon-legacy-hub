@@ -1,6 +1,7 @@
 import { APP_META } from "./config.js";
 import { portalService, isLiveFirebaseConfigured } from "./firebase-service.js";
-import { getQuizzes } from "./quiz-data.js";
+import { getQuizzes, getQuizById, getQuizForProduct } from "./quiz-data.js";
+import { renderMatcherContent, DEFAULT_MATCHER_SELECTIONS } from "./plan-matcher.js";
 import { getStrings, formatStr } from "./i18n.js";
 import { escapeHtml, formatInline, renderBlocks, extractYouTubeId } from "./notion-renderer.js";
 
@@ -80,6 +81,9 @@ const state = {
   feedbackItems: [],
   feedbackFilter: "all",
   feedbackModalOpen: false,
+  matcherSelections: { ...DEFAULT_MATCHER_SELECTIONS },
+  activeQuizId: "evolusi-knowledge-check",
+  inlineQuizSessions: {},
   quizSession: null,
   loginError: ""
 };
@@ -758,6 +762,9 @@ function renderSidebar() {
         <button class="nav-item ${r === "#home" ? "active" : ""}" data-route="#home">
           <span class="nav-item-left"><span>🏠</span><span class="nav-item-label">${escapeHtml(s.sidebar.homeNav)}</span></span>
         </button>
+        <button class="nav-item ${r === "#matcher" ? "active" : ""}" data-route="#matcher">
+          <span class="nav-item-left"><span>🎯</span><span class="nav-item-label">${escapeHtml(s.sidebar.matcherNav)}</span></span>
+        </button>
         <button class="nav-item ${r === "#quizzes" ? "active" : ""}" data-route="#quizzes">
           <span class="nav-item-left"><span>📝</span><span class="nav-item-label">${escapeHtml(s.sidebar.quizzesNav)}</span></span>
           ${state.user?.quizScores?.["evolusi-knowledge-check"]?.passed ? `<span class="nav-check">✓</span>` : ""}
@@ -1044,6 +1051,117 @@ function getContinueLearningTarget() {
   };
 }
 
+function getPathwayStages(s) {
+  const pw = s.home.pathway;
+  const f7 = state.user?.first7Days || {};
+  const qs = state.user?.quizScores || {};
+  const stageMeta = [
+    {
+      ...pw.stages[0],
+      items: [
+        { label: state.hub.modules?.[0]?.title || "Sales & Mindset", done: isCompleted("module:sales-mindset"), route: "#module/sales-mindset" },
+        { label: pw.stage1ChecklistLabel, done: Boolean(f7.day1 && f7.day2 && f7.day3), scrollId: "home-checklist" }
+      ]
+    },
+    {
+      ...pw.stages[1],
+      items: [
+        { label: "Evolusi", done: isCompleted("product:igreat-evo-evolusi"), route: "#product/igreat-evo-evolusi" },
+        { label: "MediShield", done: isCompleted("product:igreat-evo-medishield"), route: "#product/igreat-evo-medishield" },
+        { label: "i-Great Yaqeen", done: isCompleted("product:igreat-yaqeen"), route: "#product/igreat-yaqeen" },
+        { label: "i-Great Nova", done: isCompleted("product:igreat-nova"), route: "#product/igreat-nova" },
+        { label: pw.stage2MatcherLabel, done: isCompleted("module:product-academy"), route: "#matcher" }
+      ]
+    },
+    {
+      ...pw.stages[2],
+      items: [
+        { label: "Circle of Life", done: isCompleted("concept:circle-of-life"), route: "#concept/circle-of-life" },
+        { label: "Medical Protection", done: isCompleted("concept:medical-protection"), route: "#concept/medical-protection" },
+        { label: "Father's Concept", done: isCompleted("concept:fathers-concept"), route: "#concept/fathers-concept" },
+        { label: state.hub.modules?.[3]?.title || "Concept Selling", done: isCompleted("module:concept-selling"), route: "#module/concept-selling" }
+      ]
+    },
+    {
+      ...pw.stages[3],
+      items: [
+        { label: state.hub.modules?.[2]?.title || "Prospecting & Scripts", done: isCompleted("module:prospecting-scripts"), route: "#module/prospecting-scripts" },
+        { label: state.hub.modules?.[4]?.title || "Objection Handling", done: isCompleted("module:objection-handling"), route: "#module/objection-handling" },
+        { label: pw.stage4QuizEvolusi, done: Boolean(qs["evolusi-knowledge-check"]?.passed), route: "#quizzes" },
+        { label: pw.stage4QuizMicro, done: Boolean(qs["micro-medishield"]?.passed), route: "#product/igreat-evo-medishield" }
+      ]
+    }
+  ];
+
+  let foundCurrent = false;
+  return stageMeta.map((st) => {
+    const doneCount = st.items.filter((it) => it.done).length;
+    const totalCount = st.items.length;
+    const isComplete = doneCount === totalCount;
+    let isCurrent = false;
+    if (!isComplete && !foundCurrent) {
+      isCurrent = true;
+      foundCurrent = true;
+    }
+    return {
+      ...st,
+      doneCount,
+      totalCount,
+      pct: Math.round((doneCount / totalCount) * 100),
+      isComplete,
+      isCurrent
+    };
+  });
+}
+
+function renderPathwaySection(s) {
+  const pw = s.home.pathway;
+  const stages = getPathwayStages(s);
+  return `
+    <div class="section-block">
+      <div class="section-header">
+        <div>
+          <div class="breadcrumb" style="margin-bottom:6px;"><span>🧭 ${escapeHtml(pw.eyebrow)}</span></div>
+          <h2>${escapeHtml(pw.headingMain)} <span class="serif-accent">${escapeHtml(pw.headingAccent)}</span></h2>
+        </div>
+        <p>${escapeHtml(pw.subheading)}</p>
+      </div>
+      <div class="pathway-grid">
+        ${stages
+          .map((st) => {
+            const stateClass = st.isComplete ? "is-done" : st.isCurrent ? "is-current" : "";
+            const badgeText = st.isComplete ? pw.doneBadge : st.isCurrent ? pw.currentBadge : pw.upNextBadge;
+            const badgeCls = st.isComplete ? "pill-emerald" : st.isCurrent ? "pill-amber" : "pill-gray";
+            return `
+              <div class="pathway-stage ${stateClass}">
+                <div class="pathway-stage-head">
+                  <span class="pathway-stage-num">${escapeHtml(st.num)}</span>
+                  <span class="pill ${badgeCls}">${escapeHtml(badgeText)}</span>
+                </div>
+                <h3>${escapeHtml(st.title)}</h3>
+                <p>${escapeHtml(st.desc)}</p>
+                <div class="pathway-progress-row">
+                  <div class="progress-track" style="margin:0;flex:1;"><div class="progress-fill" style="width:${st.pct}%"></div></div>
+                  <span>${escapeHtml(formatStr(pw.progressFmt, { done: st.doneCount, total: st.totalCount }))}</span>
+                </div>
+                <div class="pathway-chips">
+                  ${st.items
+                    .map((it) =>
+                      it.scrollId
+                        ? `<button type="button" class="pathway-chip ${it.done ? "done" : ""}" data-scroll-id="${escapeHtml(it.scrollId)}"><span>${it.done ? "✓" : "→"}</span><span>${escapeHtml(it.label)}</span></button>`
+                        : `<button type="button" class="pathway-chip ${it.done ? "done" : ""}" data-route="${escapeHtml(it.route)}"><span>${it.done ? "✓" : "→"}</span><span>${escapeHtml(it.label)}</span></button>`
+                    )
+                    .join("")}
+                </div>
+              </div>
+            `;
+          })
+          .join("")}
+      </div>
+    </div>
+  `;
+}
+
 function renderHomeView() {
   const s = S();
   const h = state.hub.home;
@@ -1052,6 +1170,8 @@ function renderHomeView() {
   const completedCount = getCompletedCount(state.user);
   const totalLessons = getTotalTrackableLessons(state.hub);
   const lessonPct = Math.round((completedCount / totalLessons) * 100);
+  const allQuizzes = getQuizzes(state.lang);
+  const passedQuizzes = allQuizzes.filter((q) => Boolean(state.user?.quizScores?.[q.id]?.passed)).length;
   const evolusiScore = state.user?.quizScores?.["evolusi-knowledge-check"];
   const nextTarget = getContinueLearningTarget();
 
@@ -1082,9 +1202,9 @@ function renderHomeView() {
         </div>
         <div class="editorial-metric">
           <div class="stat-label">${escapeHtml(s.home.kpiEvolusi)}</div>
-          <div class="stat-value">${evolusiScore ? `${evolusiScore.bestScore}%` : escapeHtml(s.home.kpiNotTaken)}</div>
+          <div class="stat-value">${passedQuizzes} / ${allQuizzes.length}</div>
           <div style="font-size:0.84rem;color:var(--ink-muted);">
-            ${evolusiScore?.passed ? escapeHtml(s.home.kpiPassed) : `<a href="#quizzes">${escapeHtml(s.home.kpiTakeQuiz)}</a>`}
+            ${evolusiScore?.passed ? escapeHtml(formatStr(s.home.kpiEvolusiBest, { score: evolusiScore.bestScore })) : `<a href="#quizzes">${escapeHtml(s.home.kpiTakeQuiz)}</a>`}
           </div>
         </div>
       </div>
@@ -1125,6 +1245,8 @@ function renderHomeView() {
            </section>`
         : ""
     }
+
+    ${renderPathwaySection(s)}
 
     <div class="section-block">
       <div class="section-header">
@@ -1188,7 +1310,7 @@ function renderHomeView() {
     }
 
     <div class="grid-2 section-block">
-      <div class="card">
+      <div class="card" id="home-checklist">
         <h2 class="card-title">${escapeHtml(s.home.checklistTitle)}</h2>
         <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;margin-bottom:18px;">
           ${escapeHtml(s.home.checklistSubtitle)}
@@ -1305,6 +1427,16 @@ function renderModuleView(slug) {
       return state.productSegment === "All" || segKey === state.productSegment;
     });
     extraSection = `
+      <div class="notion-callout green" style="margin-top:28px;">
+        <span class="callout-icon">🎯</span>
+        <div class="callout-content" style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+          <div>
+            <strong>${escapeHtml(s.matcher.academyCalloutTitle)}</strong>
+            <p style="margin-top:4px;">${escapeHtml(s.matcher.academyCalloutBody)}</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" data-route="#matcher">${escapeHtml(s.matcher.academyCalloutBtn)}</button>
+        </div>
+      </div>
       <div class="section-block">
         <div class="section-header">
           <h2>${escapeHtml(s.module.productLibraryTitle)} <span class="serif-accent">${escapeHtml(formatStr(s.module.productPlansCount, { count: filtered.length }))}</span></h2>
@@ -1457,6 +1589,120 @@ function renderModuleView(slug) {
   `;
 }
 
+function renderInlineQuizInner(quiz) {
+  const s = S();
+  if (!state.inlineQuizSessions[quiz.id]) {
+    state.inlineQuizSessions[quiz.id] = { answers: {}, submitted: false };
+  }
+  const sess = state.inlineQuizSessions[quiz.id];
+  const saved = state.user?.quizScores?.[quiz.id];
+  const totalQ = quiz.questions.length;
+  let correctCount = 0;
+  if (sess.submitted) {
+    quiz.questions.forEach((q) => {
+      if (sess.answers[q.id] === q.correctIndex) correctCount++;
+    });
+  }
+  const pct = sess.submitted ? Math.round((correctCount / totalQ) * 100) : 0;
+  const passed = pct >= quiz.passMark;
+
+  return `
+    <div class="inline-quiz-head">
+      <div>
+        <div class="inline-quiz-eyebrow">⚡ ${escapeHtml(s.quiz.inlineMicroTitle)}</div>
+        <h2 style="margin:4px 0 6px;">${escapeHtml(quiz.title)}</h2>
+        <p style="margin:0;color:var(--ink-muted);font-size:0.9rem;">${escapeHtml(s.quiz.inlineMicroSub)}</p>
+      </div>
+      ${
+        saved
+          ? `<span class="pill ${saved.passed ? "pill-emerald" : "pill-amber"}">${escapeHtml(
+              formatStr(s.quiz.bestScore, {
+                score: saved.bestScore,
+                attempts: saved.attempts,
+                unit: saved.attempts === 1 ? s.quiz.attemptSingular : s.quiz.attemptPlural
+              })
+            )}</span>`
+          : `<span class="pill pill-gray">${escapeHtml(formatStr(s.quiz.passMark, { pass: quiz.passMark }))}</span>`
+      }
+    </div>
+
+    ${
+      sess.submitted
+        ? `<div class="notion-callout ${passed ? "green" : "yellow"}" style="margin:18px 0;">
+             <span class="callout-icon">${passed ? "🎉" : "📚"}</span>
+             <div class="callout-content">
+               <strong>${escapeHtml(
+                 formatStr(s.quiz.resultHeadline, {
+                   correct: correctCount,
+                   total: totalQ,
+                   pct,
+                   status: passed ? s.quiz.statusPassed : formatStr(s.quiz.statusRetry, { pass: quiz.passMark })
+                 })
+               )}</strong>
+               <p>${escapeHtml(passed ? s.quiz.passedDesc : s.quiz.retryDesc)}</p>
+               <div><button type="button" class="btn btn-secondary btn-sm" id="inline-quiz-retry">${escapeHtml(s.quiz.retakeBtn)}</button></div>
+             </div>
+           </div>`
+        : ""
+    }
+
+    <div class="inline-quiz-questions">
+      ${quiz.questions
+        .map((q, idx) => {
+          const picked = sess.answers[q.id];
+          return `
+            <div class="inline-quiz-q">
+              <div class="inline-quiz-qnum">${escapeHtml(formatStr(s.quiz.questionLabel, { num: idx + 1, total: totalQ }))}</div>
+              <p class="inline-quiz-prompt">${escapeHtml(q.prompt)}</p>
+              <div class="quiz-options">
+                ${q.options
+                  .map((opt, optIdx) => {
+                    let cls = "quiz-option";
+                    if (sess.submitted) {
+                      if (optIdx === q.correctIndex) cls += " correct";
+                      else if (picked === optIdx) cls += " wrong";
+                    } else if (picked === optIdx) {
+                      cls += " selected";
+                    }
+                    return `
+                      <button
+                        type="button"
+                        class="${cls}"
+                        data-iq-q="${escapeHtml(q.id)}"
+                        data-iq-opt="${optIdx}"
+                        ${sess.submitted ? "disabled" : ""}
+                      >
+                        <strong>${String.fromCharCode(65 + optIdx)}.</strong>
+                        <span>${escapeHtml(opt)}</span>
+                      </button>
+                    `;
+                  })
+                  .join("")}
+              </div>
+              ${
+                sess.submitted
+                  ? `<div class="notion-callout ${picked === q.correctIndex ? "green" : "blue"}" style="margin-top:10px;">
+                       <span class="callout-icon">${picked === q.correctIndex ? "✅" : "💡"}</span>
+                       <div class="callout-content"><p>${escapeHtml(q.explanation)}</p></div>
+                     </div>`
+                  : ""
+              }
+            </div>
+          `;
+        })
+        .join("")}
+    </div>
+
+    ${
+      !sess.submitted
+        ? `<div style="margin-top:18px;display:flex;justify-content:flex-end;">
+             <button type="button" class="btn btn-primary btn-sm" id="inline-quiz-submit">${escapeHtml(s.quiz.submitBtn)}</button>
+           </div>`
+        : ""
+    }
+  `;
+}
+
 function renderProductView(slug) {
   const s = S();
   const p = (state.hub.products || []).find((item) => item.slug === slug);
@@ -1554,7 +1800,11 @@ function renderProductView(slug) {
                      <div><button type="button" class="btn btn-primary btn-sm" data-route="#quizzes">${escapeHtml(s.product.evolusiQuizBtn)}</button></div>
                    </div>
                  </div>`
-              : ""
+              : (() => {
+                  const micro = getQuizForProduct(p.slug, state.lang);
+                  if (!micro || !micro.isMicro) return "";
+                  return `<section class="inline-quiz-card" id="inline-quiz-root" data-quiz-id="${escapeHtml(micro.id)}">${renderInlineQuizInner(micro)}</section>`;
+                })()
           }
         </div>
       </div>
@@ -1642,10 +1892,32 @@ function renderConceptView(slug) {
 
 /* ---------------- QUIZZES VIEW ---------------- */
 
+function renderMatcherView() {
+  const s = S();
+  return `
+    <section class="page-hero">
+      <div class="breadcrumb"><a href="#home">${escapeHtml(s.matcher.homeCrumb)}</a> <span>›</span> <span>${escapeHtml(s.matcher.crumbTitle)}</span></div>
+      <div class="page-hero-top">
+        <div>
+          <h1 class="page-title">${escapeHtml(s.matcher.titleMain)} <span class="serif-accent">${escapeHtml(s.matcher.titleAccent)}</span></h1>
+          <p class="page-subtitle">${escapeHtml(s.matcher.subtitle)}</p>
+        </div>
+      </div>
+    </section>
+
+    <div id="matcher-root">
+      ${renderMatcherContent(state.matcherSelections, state.hub.products || [], state.hub.concepts || [], state.lang, s)}
+    </div>
+  `;
+}
+
 function renderQuizzesView() {
   const s = S();
-  const quiz = getQuizzes(state.lang)[0];
+  const quizzes = getQuizzes(state.lang);
+  const quiz = getQuizById(state.activeQuizId, state.lang);
+  state.activeQuizId = quiz.id;
   const saved = state.user?.quizScores?.[quiz.id];
+  const passedTotal = quizzes.filter((q) => Boolean(state.user?.quizScores?.[q.id]?.passed)).length;
 
   if (!state.quizSession || state.quizSession.quizId !== quiz.id) {
     state.quizSession = { quizId: quiz.id, answers: {}, submitted: false };
@@ -1661,6 +1933,7 @@ function renderQuizzesView() {
   }
   const pct = sess.submitted ? Math.round((correctCount / totalQ) * 100) : 0;
   const passed = pct >= quiz.passMark;
+  const linkedProduct = (state.hub?.products || []).find((pr) => pr.slug === quiz.productSlug);
 
   return `
     <section class="page-hero">
@@ -1670,21 +1943,45 @@ function renderQuizzesView() {
           <h1 class="page-title">📝 ${escapeHtml(quiz.title)}</h1>
           <p class="page-subtitle">${escapeHtml(quiz.description)}</p>
         </div>
-        ${
-          saved
-            ? `<div class="pill ${saved.passed ? "pill-emerald" : "pill-amber"}">
-                 ${escapeHtml(
-                   formatStr(s.quiz.bestScore, {
-                     score: saved.bestScore,
-                     attempts: saved.attempts,
-                     unit: saved.attempts === 1 ? s.quiz.attemptSingular : s.quiz.attemptPlural
-                   })
-                 )}
-               </div>`
-            : `<div class="pill pill-gray">${escapeHtml(formatStr(s.quiz.passMark, { pass: quiz.passMark }))}</div>`
-        }
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <div class="pill pill-blue">${escapeHtml(formatStr(s.quiz.allQuizzesPassedFmt, { passed: passedTotal, total: quizzes.length }))}</div>
+          ${
+            saved
+              ? `<div class="pill ${saved.passed ? "pill-emerald" : "pill-amber"}">
+                   ${escapeHtml(
+                     formatStr(s.quiz.bestScore, {
+                       score: saved.bestScore,
+                       attempts: saved.attempts,
+                       unit: saved.attempts === 1 ? s.quiz.attemptSingular : s.quiz.attemptPlural
+                     })
+                   )}
+                 </div>`
+              : `<div class="pill pill-gray">${escapeHtml(formatStr(s.quiz.passMark, { pass: quiz.passMark }))}</div>`
+          }
+        </div>
       </div>
     </section>
+
+    <div class="section-block" style="margin-top:0;margin-bottom:26px;">
+      <div class="stat-label" style="margin-bottom:10px;">${escapeHtml(s.quiz.selectorHeading)}</div>
+      <div class="quiz-selector-strip">
+        ${quizzes
+          .map((q) => {
+            const qSaved = state.user?.quizScores?.[q.id];
+            const active = q.id === quiz.id;
+            return `
+              <button type="button" class="quiz-tab-btn ${active ? "active" : ""}" data-select-quiz="${escapeHtml(q.id)}">
+                <div class="quiz-tab-top">
+                  <span class="pill ${q.isMicro ? "pill-purple" : "pill-blue"}">${q.isMicro ? escapeHtml(s.quiz.microBadge) : escapeHtml(s.quiz.coreBadge)}</span>
+                  ${qSaved?.passed ? `<span class="pill pill-emerald">✓ ${qSaved.bestScore}%</span>` : qSaved ? `<span class="pill pill-amber">${qSaved.bestScore}%</span>` : ""}
+                </div>
+                <strong>${escapeHtml(q.title)}</strong>
+              </button>
+            `;
+          })
+          .join("")}
+      </div>
+    </div>
 
     ${
       sess.submitted
@@ -1696,13 +1993,13 @@ function renderQuizzesView() {
                    correct: correctCount,
                    total: totalQ,
                    pct,
-                   status: passed ? s.quiz.statusPassed : s.quiz.statusRetry
+                   status: passed ? s.quiz.statusPassed : formatStr(s.quiz.statusRetry, { pass: quiz.passMark })
                  })
                )}</strong>
                <p>${escapeHtml(passed ? s.quiz.passedDesc : s.quiz.retryDesc)}</p>
                <div style="display:flex;gap:10px;flex-wrap:wrap;">
                  <button type="button" class="btn btn-primary btn-sm" id="retry-quiz-btn">${escapeHtml(s.quiz.retakeBtn)}</button>
-                 <button type="button" class="btn btn-secondary btn-sm" data-route="#product/igreat-evo-evolusi">${escapeHtml(s.quiz.reviewEvolusiBtn)}</button>
+                 <button type="button" class="btn btn-secondary btn-sm" data-route="#product/${escapeHtml(quiz.productSlug)}">${escapeHtml(linkedProduct ? formatStr(s.quiz.reviewProductBtn, { title: linkedProduct.name }) : s.quiz.reviewEvolusiBtn)}</button>
                </div>
              </div>
            </div>`
@@ -2077,6 +2374,7 @@ function renderFeedbackModal() {
 function renderCurrentPage() {
   const r = state.route;
   if (r === "#home" || !r) return renderHomeView();
+  if (r === "#matcher") return renderMatcherView();
   if (r === "#quizzes") return renderQuizzesView();
   if (r === "#admin") return renderAdminView();
   if (r.startsWith("#module/")) return renderModuleView(r.replace("#module/", ""));
@@ -2228,6 +2526,120 @@ function render() {
     el.addEventListener("click", () => navigate(el.dataset.route));
   });
 
+  document.querySelectorAll("[data-scroll-id]").forEach((el) => {
+    el.addEventListener("click", () => {
+      const target = document.getElementById(el.dataset.scrollId);
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
+  function bindMatcherEvents() {
+    const mRoot = document.getElementById("matcher-root");
+    if (!mRoot) return;
+    mRoot.querySelectorAll("[data-matcher-dim]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.matcherSelections = {
+          ...state.matcherSelections,
+          [btn.dataset.matcherDim]: btn.dataset.matcherVal
+        };
+        mRoot.innerHTML = renderMatcherContent(
+          state.matcherSelections,
+          state.hub.products || [],
+          state.hub.concepts || [],
+          state.lang,
+          S()
+        );
+        bindMatcherEvents();
+      });
+    });
+    const resetBtn = document.getElementById("matcher-reset-btn");
+    if (resetBtn) {
+      resetBtn.addEventListener("click", () => {
+        state.matcherSelections = { ...DEFAULT_MATCHER_SELECTIONS };
+        mRoot.innerHTML = renderMatcherContent(
+          state.matcherSelections,
+          state.hub.products || [],
+          state.hub.concepts || [],
+          state.lang,
+          S()
+        );
+        bindMatcherEvents();
+      });
+    }
+    mRoot.querySelectorAll("[data-route]").forEach((el) => {
+      el.addEventListener("click", () => navigate(el.dataset.route));
+    });
+  }
+  bindMatcherEvents();
+
+  function bindInlineQuizEvents() {
+    const iqRoot = document.getElementById("inline-quiz-root");
+    if (!iqRoot) return;
+    const qId = iqRoot.dataset.quizId;
+    const quiz = getQuizById(qId, state.lang);
+    if (!quiz) return;
+    if (!state.inlineQuizSessions[quiz.id]) {
+      state.inlineQuizSessions[quiz.id] = { answers: {}, submitted: false };
+    }
+    const sess = state.inlineQuizSessions[quiz.id];
+
+    iqRoot.querySelectorAll("[data-iq-q]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (sess.submitted) return;
+        sess.answers[btn.dataset.iqQ] = Number(btn.dataset.iqOpt);
+        iqRoot.innerHTML = renderInlineQuizInner(quiz);
+        bindInlineQuizEvents();
+      });
+    });
+
+    const submitBtn = document.getElementById("inline-quiz-submit");
+    if (submitBtn) {
+      submitBtn.addEventListener("click", async () => {
+        if (Object.keys(sess.answers).length < quiz.questions.length) {
+          showToast(formatStr(S().quiz.answerAllToast, { total: quiz.questions.length }));
+          return;
+        }
+        let correct = 0;
+        quiz.questions.forEach((q) => {
+          if (sess.answers[q.id] === q.correctIndex) correct++;
+        });
+        const score = Math.round((correct / quiz.questions.length) * 100);
+        const passed = score >= quiz.passMark;
+        const prev = state.user?.quizScores?.[quiz.id];
+        const nextScores = {
+          ...(state.user.quizScores || {}),
+          [quiz.id]: {
+            bestScore: prev ? Math.max(prev.bestScore, score) : score,
+            lastScore: score,
+            attempts: (prev?.attempts || 0) + 1,
+            passed: Boolean(prev?.passed || passed),
+            updatedAt: new Date().toISOString()
+          }
+        };
+        sess.submitted = true;
+        state.user = await portalService.updateOwnProgress(state.user.uid, {
+          quizScores: nextScores
+        });
+        if (state.user.role === "admin") {
+          state.allUsers = await portalService.listAllUsers().catch(() => state.allUsers);
+        }
+        showToast(formatStr(S().quiz.savedToast, { score }));
+        iqRoot.innerHTML = renderInlineQuizInner(quiz);
+        bindInlineQuizEvents();
+      });
+    }
+
+    const retryBtn = document.getElementById("inline-quiz-retry");
+    if (retryBtn) {
+      retryBtn.addEventListener("click", () => {
+        state.inlineQuizSessions[quiz.id] = { answers: {}, submitted: false };
+        iqRoot.innerHTML = renderInlineQuizInner(quiz);
+        bindInlineQuizEvents();
+      });
+    }
+  }
+  bindInlineQuizEvents();
+
   document.querySelectorAll("[data-zoom-src]").forEach((img) => {
     img.addEventListener("click", () => openLightbox(img.dataset.zoomSrc, img.dataset.zoomAlt));
   });
@@ -2362,6 +2774,14 @@ function render() {
     });
   });
 
+  document.querySelectorAll("[data-select-quiz]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.activeQuizId = btn.dataset.selectQuiz;
+      state.quizSession = null;
+      render();
+    });
+  });
+
   document.querySelectorAll("[data-q]").forEach((btn) => {
     btn.addEventListener("click", () => {
       if (!state.quizSession || state.quizSession.submitted) return;
@@ -2373,10 +2793,10 @@ function render() {
   const submitQuizBtn = document.getElementById("submit-quiz-btn");
   if (submitQuizBtn) {
     submitQuizBtn.addEventListener("click", async () => {
-      const quiz = getQuizzes(state.lang)[0];
+      const quiz = getQuizById(state.activeQuizId, state.lang);
       const sess = state.quizSession;
       if (Object.keys(sess.answers).length < quiz.questions.length) {
-        showToast(s.quiz.answerAllToast);
+        showToast(formatStr(s.quiz.answerAllToast, { total: quiz.questions.length }));
         return;
       }
       let correct = 0;
@@ -2412,7 +2832,7 @@ function render() {
   const retryQuizBtn = document.getElementById("retry-quiz-btn");
   if (retryQuizBtn) {
     retryQuizBtn.addEventListener("click", () => {
-      const quiz = getQuizzes(state.lang)[0];
+      const quiz = getQuizById(state.activeQuizId, state.lang);
       state.quizSession = { quizId: quiz.id, answers: {}, submitted: false };
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
