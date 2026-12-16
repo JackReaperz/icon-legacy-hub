@@ -4,18 +4,36 @@ import { QUIZZES } from "./quiz-data.js";
 import { escapeHtml, formatInline, renderBlocks } from "./notion-renderer.js";
 
 const THEME_KEY = "il_hub_theme";
+const SIDEBAR_KEY = "il_hub_sidebar_collapsed";
+
+const THEMES = [
+  { id: "midnight", label: "Midnight" },
+  { id: "emerald", label: "Emerald" },
+  { id: "alabaster", label: "Alabaster" },
+  { id: "sand", label: "Paper" }
+];
 
 function getSavedTheme() {
   try {
     const saved = localStorage.getItem(THEME_KEY);
-    return saved === "light" ? "light" : "dark";
+    if (THEMES.some((t) => t.id === saved)) return saved;
+    if (saved === "light") return "alabaster";
+    return "midnight";
   } catch {
-    return "dark";
+    return "midnight";
   }
 }
 
-function applyTheme(theme) {
-  const next = theme === "dark" ? "dark" : "light";
+function getSavedSidebarCollapsed() {
+  try {
+    return localStorage.getItem(SIDEBAR_KEY) === "true";
+  } catch {
+    return false;
+  }
+}
+
+function applyTheme(themeId) {
+  const next = THEMES.some((t) => t.id === themeId) ? themeId : "midnight";
   document.documentElement.setAttribute("data-theme", next);
   try {
     localStorage.setItem(THEME_KEY, next);
@@ -27,11 +45,12 @@ const state = {
   user: null,
   hub: null,
   theme: getSavedTheme(),
+  sidebarCollapsed: getSavedSidebarCollapsed(),
+  mobileDrawerOpen: false,
   route: "#home",
   searchQuery: "",
   productSegment: "All",
   conceptCategory: "All",
-  sidebarOpen: false,
   allUsers: [],
   adminFilter: "all",
   quizSession: null,
@@ -77,29 +96,51 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
-function renderThemeToggleButton() {
-  const isDark = state.theme === "dark";
+function renderThemeSwitcher() {
   return `
-    <button
-      type="button"
-      class="theme-toggle"
-      id="theme-toggle-btn"
-      aria-label="Switch to ${isDark ? "light" : "dark"} mode"
-      title="Switch appearance"
-    >
-      <span aria-hidden="true">${isDark ? "☀️" : "🌙"}</span>
-      <span>${isDark ? "Light" : "Dark"}</span>
-    </button>
+    <div class="theme-switcher" role="group" aria-label="Color theme">
+      ${THEMES.map(
+        (t) => `
+        <button
+          type="button"
+          class="theme-pill ${state.theme === t.id ? "active" : ""}"
+          data-theme-pick="${escapeHtml(t.id)}"
+          title="Switch to ${escapeHtml(t.label)} palette"
+          aria-pressed="${state.theme === t.id}"
+        >
+          <span class="theme-swatch ${escapeHtml(t.id)}" aria-hidden="true"></span>
+          <span class="theme-pill-label">${escapeHtml(t.label)}</span>
+        </button>
+      `
+      ).join("")}
+    </div>
   `;
 }
 
-function wireThemeToggle() {
-  const btn = document.getElementById("theme-toggle-btn");
-  if (!btn) return;
-  btn.addEventListener("click", () => {
-    applyTheme(state.theme === "dark" ? "light" : "dark");
-    render();
+function wireThemeSwitcher() {
+  document.querySelectorAll("[data-theme-pick]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      applyTheme(btn.dataset.themePick);
+      render();
+    });
   });
+}
+
+function toggleSidebar() {
+  const isMobile = window.innerWidth <= 960;
+  if (isMobile) {
+    state.mobileDrawerOpen = !state.mobileDrawerOpen;
+    render();
+    return;
+  }
+  state.sidebarCollapsed = !state.sidebarCollapsed;
+  try {
+    localStorage.setItem(SIDEBAR_KEY, String(state.sidebarCollapsed));
+  } catch {}
+  const shell = document.querySelector(".app-shell");
+  if (shell) {
+    shell.classList.toggle("sidebar-collapsed", state.sidebarCollapsed);
+  }
 }
 
 function getRoute() {
@@ -107,7 +148,7 @@ function getRoute() {
 }
 
 function navigate(route) {
-  state.sidebarOpen = false;
+  state.mobileDrawerOpen = false;
   state.searchQuery = "";
   if (window.location.hash === route) {
     state.route = route;
@@ -251,7 +292,7 @@ function renderLogin() {
   rootEl.innerHTML = `
     <div class="login-shell">
       <div class="login-topbar">
-        ${renderThemeToggleButton()}
+        ${renderThemeSwitcher()}
       </div>
 
       <div class="login-card">
@@ -271,7 +312,7 @@ function renderLogin() {
                </div>`
             : `<div class="mode-banner demo">
                  <span>✨</span>
-                 <div><strong>Local Demo Mode Active</strong><br>Firebase isn't connected yet. Test the full portal using a sample profile below.</div>
+                 <div><strong>Local Demo Mode Active</strong><br>Test the full portal using a sample profile below.</div>
                </div>`
         }
 
@@ -321,7 +362,7 @@ function renderLogin() {
     </div>
   `;
 
-  wireThemeToggle();
+  wireThemeSwitcher();
 
   document.getElementById("login-form").addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -365,14 +406,17 @@ function renderSidebar() {
   const r = state.route;
 
   return `
-    <div class="sidebar-backdrop ${state.sidebarOpen ? "open" : ""}" id="sidebar-backdrop"></div>
-    <aside class="sidebar ${state.sidebarOpen ? "open" : ""}" aria-label="Main Navigation">
+    <div class="sidebar-backdrop ${state.mobileDrawerOpen ? "open" : ""}" id="sidebar-backdrop"></div>
+    <aside class="sidebar ${state.mobileDrawerOpen ? "mobile-open" : ""}" aria-label="Main Navigation">
       <div class="sidebar-brand">
-        <div class="brand-emblem sm">IL</div>
-        <div class="sidebar-brand-text">
-          <strong>Icon Legacy</strong>
-          <span>Knowledge Hub &amp; LMS</span>
+        <div class="sidebar-brand-left">
+          <div class="brand-emblem sm">IL</div>
+          <div class="sidebar-brand-text">
+            <strong>Icon Legacy</strong>
+            <span>Knowledge Hub</span>
+          </div>
         </div>
+        <button type="button" class="icon-btn" id="sidebar-collapse-inner" title="Collapse sidebar" aria-label="Collapse sidebar">«</button>
       </div>
 
       <div class="sidebar-scroll">
@@ -444,7 +488,7 @@ function renderTopbar() {
   return `
     <header class="topbar">
       <div class="topbar-left">
-        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button>
+        <button type="button" class="icon-btn" id="menu-toggle" aria-label="Toggle navigation sidebar" title="Expand / collapse sidebar">☰</button>
         <div class="search-box">
           <span class="search-icon">🔍</span>
           <input
@@ -459,7 +503,7 @@ function renderTopbar() {
         </div>
       </div>
       <div class="topbar-right">
-        ${renderThemeToggleButton()}
+        ${renderThemeSwitcher()}
         <span class="pill ${isLive ? "pill-emerald" : "pill-amber"} hide-mobile">
           ${isLive ? "● Live" : "● Demo"}
         </span>
@@ -500,69 +544,76 @@ function renderHomeView() {
   const evolusiScore = state.user?.quizScores?.["evolusi-knowledge-check"];
 
   return `
-    <section class="page-hero">
-      <div class="page-hero-top">
-        <div>
-          <div class="breadcrumb"><span>⭐ Icon Legacy • Knowledge Hub</span></div>
-          <h1 class="page-title">Welcome back, <span class="serif-accent">${escapeHtml(state.user.displayName.split(" ")[0])}</span></h1>
-          <p class="page-subtitle">${formatInline(h.introText)}</p>
+    <section class="editorial-spread">
+      <div>
+        <div class="breadcrumb"><span>⭐ Icon Legacy • Knowledge Hub</span></div>
+        <h1 class="editorial-hero-title">Welcome back, <span class="serif-accent">${escapeHtml(state.user.displayName.split(" ")[0])}</span></h1>
+        <p class="editorial-subtitle">${formatInline(h.introText)}</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <button class="btn btn-primary" data-route="#module/sales-mindset">Start Here: Sales &amp; Mindset →</button>
+          <button class="btn btn-secondary" data-route="#module/product-academy">Explore Product Academy</button>
         </div>
-        <button class="btn btn-primary" data-route="#module/sales-mindset">Start Here: Sales &amp; Mindset →</button>
+
+        <div class="editorial-letter">
+          <div class="editorial-letter-label">${escapeHtml(h.managerWelcome.label)}</div>
+          <h3>${escapeHtml(h.managerWelcome.headline)}</h3>
+          ${h.managerWelcome.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+          <div class="editorial-letter-sign">${escapeHtml(h.managerWelcome.signOff)}</div>
+        </div>
+      </div>
+
+      <div class="editorial-metrics-col">
+        <div class="editorial-metric">
+          <div class="stat-label">First 7 Days Roadmap</div>
+          <div class="stat-value">${f7.checked} / ${f7.total} <span class="serif-accent" style="font-size:1.55rem;">days</span></div>
+          <div class="progress-track"><div class="progress-fill" style="width:${f7Pct}%"></div></div>
+        </div>
+        <div class="editorial-metric">
+          <div class="stat-label">Lessons &amp; Products Read</div>
+          <div class="stat-value">${completedCount} / ${totalLessons}</div>
+          <div class="progress-track"><div class="progress-fill" style="width:${lessonPct}%"></div></div>
+        </div>
+        <div class="editorial-metric">
+          <div class="stat-label">Evolusi Knowledge Check</div>
+          <div class="stat-value">${evolusiScore ? `${evolusiScore.bestScore}%` : "Not taken"}</div>
+          <div style="font-size:0.84rem;color:var(--ink-muted);">
+            ${evolusiScore?.passed ? "✅ Passed (80%+ required)" : `<a href="#quizzes">Take the 8-question quiz →</a>`}
+          </div>
+        </div>
       </div>
     </section>
-
-    <div class="stats-grid">
-      <div class="stat-card">
-        <div class="stat-label">First 7 Days Roadmap</div>
-        <div class="stat-value">${f7.checked} / ${f7.total} <span class="serif-accent" style="font-size:1.3rem;">days</span></div>
-        <div class="progress-track"><div class="progress-fill" style="width:${f7Pct}%"></div></div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-label">Lessons &amp; Products Read</div>
-        <div class="stat-value">${completedCount} / ${totalLessons}</div>
-        <div class="progress-track"><div class="progress-fill" style="width:${lessonPct}%"></div></div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-label">Evolusi Knowledge Check</div>
-        <div class="stat-value">${evolusiScore ? `${evolusiScore.bestScore}%` : "Not taken"}</div>
-        <div style="font-size:0.82rem;color:var(--ink-subtle);">
-          ${evolusiScore?.passed ? "✅ Passed (80%+ required)" : `<a href="#quizzes">Take the 8-question quiz →</a>`}
-        </div>
-      </div>
-    </div>
-
-    <div class="notion-callout gray">
-      <span class="callout-icon">⭐</span>
-      <div class="callout-content">
-        <strong>${escapeHtml(h.managerWelcome.label)}</strong>
-        <strong>${escapeHtml(h.managerWelcome.headline)}</strong>
-        ${h.managerWelcome.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
-        <strong>${escapeHtml(h.managerWelcome.signOff)}</strong>
-      </div>
-    </div>
 
     <div class="section-block">
       <div class="section-header">
         <h2>Live Knowledge Hub <span class="serif-accent">Modules</span></h2>
-        <p>Only approved ✅ Live lessons appear here</p>
+        <p>Approved ✅ Live Curriculum</p>
       </div>
       <div class="module-cards">
         ${(state.hub.modules || [])
           .map((m) => {
             const done = isCompleted(`module:${m.slug}`);
             return `
-              <button type="button" class="module-card" data-route="#module/${escapeHtml(m.slug)}">
-                <div>
-                  <div class="module-card-head">
-                    <span class="module-icon">${escapeHtml(m.icon)}</span>
-                    <span class="pill ${done ? "pill-emerald" : "pill-gray"}">${done ? "✓ Completed" : m.status}</span>
+              <button type="button" class="module-card media-card" data-route="#module/${escapeHtml(m.slug)}">
+                ${
+                  m.image
+                    ? `<div class="media-card-thumb">
+                         <img src="${escapeHtml(m.image)}" alt="${escapeHtml(m.title)} cover" loading="lazy" />
+                       </div>`
+                    : ""
+                }
+                <div class="media-card-body">
+                  <div>
+                    <div class="module-card-head">
+                      <span class="pill pill-gray">${escapeHtml(m.track)}</span>
+                      <span class="pill ${done ? "pill-emerald" : "pill-gray"}">${done ? "✓ Completed" : m.status}</span>
+                    </div>
+                    <h3>${escapeHtml(m.icon)} ${escapeHtml(m.title)}</h3>
+                    <p>${escapeHtml(m.summary)}</p>
                   </div>
-                  <h3>${escapeHtml(m.title)}</h3>
-                  <p>${escapeHtml(m.summary)}</p>
-                </div>
-                <div class="module-card-foot">
-                  <span>${escapeHtml(m.track)}</span>
-                  <span style="color:var(--emerald);font-weight:700;">Open →</span>
+                  <div class="module-card-foot">
+                    <span>Module ${m.order}</span>
+                    <span style="color:var(--accent);font-weight:600;">Open →</span>
+                  </div>
                 </div>
               </button>
             `;
@@ -576,7 +627,7 @@ function renderHomeView() {
         ? `<div class="section-block">
              <div class="section-header">
                <h2>Your First 7 Days <span class="serif-accent">at a Glance</span></h2>
-               <p>Click the roadmap graphic to zoom full-screen</p>
+               <p>Click visual to enlarge</p>
              </div>
              <div class="hero-visual-frame">
                <img
@@ -597,8 +648,8 @@ function renderHomeView() {
     <div class="grid-2 section-block">
       <div class="card">
         <h2 class="card-title">✅ Your First 7 Days Checklist</h2>
-        <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;margin-bottom:16px;">
-          Tick each day as you complete it — your progress saves automatically to your profile.
+        <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;margin-bottom:18px;">
+          Tick each day as you complete it — progress saves directly to your agent profile.
         </p>
         <div class="roadmap-list">
           ${h.first7Days
@@ -621,10 +672,10 @@ function renderHomeView() {
         </div>
       </div>
 
-      <div style="display:grid;gap:20px;align-content:start;">
+      <div style="display:grid;gap:24px;align-content:start;">
         <div class="card">
           <h2 class="card-title">🎥 Featured Training</h2>
-          <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;margin-bottom:14px;">${escapeHtml(h.featuredVideo.title)}</p>
+          <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;margin-bottom:16px;">${escapeHtml(h.featuredVideo.title)}</p>
           <div class="video-frame">
             <iframe
               src="https://www.youtube.com/embed/${escapeHtml(h.featuredVideo.youtubeId)}"
@@ -646,7 +697,7 @@ function renderHomeView() {
                     <strong>${escapeHtml(w.icon)} ${escapeHtml(w.title)}</strong>
                     <span>${escapeHtml(w.text)}</span>
                   </div>
-                  <span style="color:var(--emerald);font-weight:700;">→</span>
+                  <span style="color:var(--accent);font-weight:700;">→</span>
                 </button>
               `
               )
@@ -667,8 +718,11 @@ function renderHomeView() {
       </div>
     </div>
 
-    <div class="card section-block">
-      <h2 class="card-title">🧰 Everyday Agent Tools</h2>
+    <div class="section-block">
+      <div class="section-header">
+        <h2>Everyday <span class="serif-accent">Agent Tools</span></h2>
+        <p>Quoting, Tracking &amp; Recall</p>
+      </div>
       <div class="downloads-grid">
         ${h.everydayTools
           .map((t) =>
@@ -708,7 +762,7 @@ function renderModuleView(slug) {
       <div class="section-block">
         <div class="section-header">
           <h2>Product Library <span class="serif-accent">(${filtered.length} Plans)</span></h2>
-          <p>Tap any plan for benefits, scripts, slides &amp; PDS</p>
+          <p>Benefits, scripts, slides &amp; PDS</p>
         </div>
         <div class="filter-bar">
           ${segments
@@ -741,7 +795,7 @@ function renderModuleView(slug) {
                     </div>
                     <div class="module-card-foot">
                       <span>${p.youtubeId ? "🎥 Video + Guide" : "📄 Slides + Guide"}</span>
-                      <span style="color:var(--emerald);font-weight:700;">Read Plan →</span>
+                      <span style="color:var(--accent);font-weight:600;">Read Plan →</span>
                     </div>
                   </div>
                 </button>
@@ -760,7 +814,7 @@ function renderModuleView(slug) {
       <div class="section-block">
         <div class="section-header">
           <h2>Concept Library <span class="serif-accent">(${filtered.length} Visuals)</span></h2>
-          <p>Visual frameworks to explain the problem before pitching</p>
+          <p>Draw the problem before pitching</p>
         </div>
         <div class="filter-bar">
           ${categories
@@ -793,7 +847,7 @@ function renderModuleView(slug) {
                     </div>
                     <div class="module-card-foot">
                       <span>${escapeHtml(c.category)}</span>
-                      <span style="color:var(--emerald);font-weight:700;">Learn Concept →</span>
+                      <span style="color:var(--accent);font-weight:600;">Learn Concept →</span>
                     </div>
                   </div>
                 </button>
@@ -829,6 +883,19 @@ function renderModuleView(slug) {
         </div>
       </div>
     </section>
+
+    ${
+      mod.image
+        ? `<div class="hero-visual-frame">
+             <img
+               src="${escapeHtml(mod.image)}"
+               alt="${escapeHtml(mod.title)} cover"
+               data-zoom-src="${escapeHtml(mod.image)}"
+               data-zoom-alt="${escapeHtml(mod.title)}"
+             />
+           </div>`
+        : ""
+    }
 
     <div class="lesson-body">
       ${renderBlocks(mod.blocks)}
@@ -937,7 +1004,7 @@ function renderProductView(slug) {
       }
     </div>
 
-    <div style="margin-top:28px;">
+    <div style="margin-top:32px;">
       <button type="button" class="btn btn-secondary" data-route="#module/product-academy">⬅️ Back to Product Academy</button>
     </div>
   `;
@@ -997,7 +1064,7 @@ function renderConceptView(slug) {
       ${renderBlocks(c.blocks)}
     </div>
 
-    <div style="margin-top:28px;">
+    <div style="margin-top:32px;">
       <button type="button" class="btn btn-secondary" data-route="#module/concept-selling">⬅️ Back to Concept Selling</button>
     </div>
   `;
@@ -1058,14 +1125,14 @@ function renderQuizzesView() {
         : ""
     }
 
-    <div style="display:grid;gap:18px;">
+    <div style="display:grid;gap:20px;">
       ${quiz.questions
         .map((q, idx) => {
           const picked = sess.answers[q.id];
           return `
             <div class="quiz-card">
-              <div style="font-size:0.76rem;font-weight:700;color:var(--emerald);text-transform:uppercase;letter-spacing:0.06em;">Question ${idx + 1} of ${totalQ}</div>
-              <h3 style="margin-top:6px;">${escapeHtml(q.prompt)}</h3>
+              <div style="font-size:0.72rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:0.1em;">Question ${idx + 1} of ${totalQ}</div>
+              <h3 style="margin-top:8px;">${escapeHtml(q.prompt)}</h3>
               <div class="quiz-options">
                 ${q.options
                   .map((opt, optIdx) => {
@@ -1158,8 +1225,8 @@ function renderAdminView() {
       </div>
       <div class="stat-card">
         <div class="stat-label">Content Sync Source</div>
-        <div class="stat-value" style="font-size:1.15rem;">Notion ✅ Live Filter</div>
-        <div style="font-size:0.8rem;color:var(--ink-subtle);">Coming Soon &amp; Prototype pages stay hidden</div>
+        <div class="stat-value" style="font-size:1.55rem;">Notion ✅ Live</div>
+        <div style="font-size:0.8rem;color:var(--ink-subtle);">Coming Soon &amp; Prototype stay hidden</div>
       </div>
     </div>
 
@@ -1170,7 +1237,7 @@ function renderAdminView() {
       <button type="button" class="filter-chip ${state.adminFilter === "rookie" ? "active" : ""}" data-admin-filter="rookie">Rookies</button>
     </div>
 
-    <div class="table-scroll" style="margin-bottom:24px;">
+    <div class="table-scroll" style="margin-bottom:28px;">
       <table class="notion-table">
         <thead>
           <tr>
@@ -1234,7 +1301,7 @@ function renderAdminView() {
             : "In Demo Mode you can add a test agent right here to preview how onboarding & access revocation work."
         }
       </p>
-      <form id="admin-add-form" style="display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));align-items:end;">
+      <form id="admin-add-form" style="display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));align-items:end;">
         ${
           isLiveFirebaseConfigured()
             ? `<div class="field-group" style="margin:0;">
@@ -1326,11 +1393,11 @@ function render() {
   }
 
   rootEl.innerHTML = `
-    <div class="app-shell">
+    <div class="app-shell ${state.sidebarCollapsed ? "sidebar-collapsed" : ""}">
       ${renderSidebar()}
       <div class="main-wrap">
         ${renderTopbar()}
-        <main class="page-container">
+        <main class="page-container animate-in">
           ${renderCurrentPage()}
         </main>
       </div>
@@ -1338,7 +1405,7 @@ function render() {
     </div>
   `;
 
-  wireThemeToggle();
+  wireThemeSwitcher();
 
   document.querySelectorAll("[data-route]").forEach((el) => {
     el.addEventListener("click", () => navigate(el.dataset.route));
@@ -1349,16 +1416,17 @@ function render() {
   });
 
   const menuBtn = document.getElementById("menu-toggle");
+  const collapseInner = document.getElementById("sidebar-collapse-inner");
   const backdrop = document.getElementById("sidebar-backdrop");
   if (menuBtn) {
-    menuBtn.addEventListener("click", () => {
-      state.sidebarOpen = !state.sidebarOpen;
-      render();
-    });
+    menuBtn.addEventListener("click", toggleSidebar);
+  }
+  if (collapseInner) {
+    collapseInner.addEventListener("click", toggleSidebar);
   }
   if (backdrop) {
     backdrop.addEventListener("click", () => {
-      state.sidebarOpen = false;
+      state.mobileDrawerOpen = false;
       render();
     });
   }

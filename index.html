@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="midnight">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,10 +9,13 @@
     (function () {
       try {
         var t = localStorage.getItem("il_hub_theme");
-        if (t === "light" || t === "dark") {
+        var valid = ["midnight", "emerald", "alabaster", "sand"];
+        if (valid.indexOf(t) !== -1) {
           document.documentElement.setAttribute("data-theme", t);
+        } else if (t === "light") {
+          document.documentElement.setAttribute("data-theme", "alabaster");
         } else {
-          document.documentElement.setAttribute("data-theme", "dark");
+          document.documentElement.setAttribute("data-theme", "midnight");
         }
       } catch (e) {}
     })();
