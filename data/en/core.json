@@ -1,0 +1,1954 @@
+{
+  "meta": {
+    "title": "Icon Legacy : Knowledge Hub",
+    "subtitle": "Great Eastern Takaful Agency Knowledge Base & LMS",
+    "unitManager": "Mushir",
+    "syncedAt": "2026-12-16T15:52:00+08:00",
+    "source": "notion-live-seed"
+  },
+  "home": {
+    "roadmapImage": "./assets/notion/first-7-days-emerald-home.svg",
+    "welcomeVideo": {
+      "title": "Watch: Welcome Message from Unit Manager Mushir",
+      "subtitle": "Video slot ready for Unit Manager Mushir's welcome recording (paste YouTube link once recorded).",
+      "youtubeId": ""
+    },
+    "managerWelcome": {
+      "label": "FROM THE DESK OF UNIT MANAGER MUSHIR",
+      "headline": "Welcome to the Icon Legacy Knowledge Hub.",
+      "paragraphs": [
+        "In this industry, your success is directly tied to your speed of execution and your depth of knowledge. We built this platform to give you an unfair advantage from day one. There is no guesswork here. Every script, system, and product strategy you need to protect families, close high-value cases, and build a thriving Takaful career is inside.",
+        "Master the fundamentals in this hub, trust the process, and take massive action.",
+        "I truly believe, we are the best and that we can help to provide the best protection to our future clients out there."
+      ],
+      "signOff": "- Mushir, Unit Manager, Icon Legacy"
+    },
+    "introText": "You do not need to learn everything at once. Read **Sales & Mindset** first, then begin **Your First 7 Days**. Use Product Academy to understand the products, then return to Prospecting, Concept Selling and Objection Handling as you start speaking to real people. The goal is simple: **learn a little, practise it, use it, then come back for the next piece.**",
+    "quickPaths": [
+      {
+        "icon": "🐣",
+        "title": "New Agent",
+        "text": "Read Sales & Mindset first. Then begin Day 1 in Your First 7 Days below: learn the medical basics and build your first prospect list.",
+        "actionLabel": "Start Sales & Mindset",
+        "route": "#module/sales-mindset"
+      },
+      {
+        "icon": "🎯",
+        "title": "Preparing for a client",
+        "text": "Review the relevant product in Product Academy, then use Concept Selling to practise explaining the need before the product.",
+        "actionLabel": "Open Product Academy",
+        "route": "#module/product-academy"
+      },
+      {
+        "icon": "💬",
+        "title": "Stuck during a sale",
+        "text": "Use Objection Handling to understand what the client may really mean and practise LAER.",
+        "actionLabel": "Open Objection Handling",
+        "route": "#module/objection-handling"
+      }
+    ],
+    "whenYouGetStuck": [
+      {
+        "icon": "🤔",
+        "title": "\"I don't understand the product.\"",
+        "text": "Go back to Product Academy and focus on the product's main purpose first.",
+        "route": "#module/product-academy"
+      },
+      {
+        "icon": "💬",
+        "title": "\"I don't know what to say.\"",
+        "text": "Use Prospecting & Scripts. Pick the situation closest to yours and adapt the example naturally.",
+        "route": "#module/prospecting-scripts"
+      },
+      {
+        "icon": "🧠",
+        "title": "\"I know the product, but I can't explain why it matters.\"",
+        "text": "Use Concept Selling and practise one simple visual concept.",
+        "route": "#module/concept-selling"
+      },
+      {
+        "icon": "😶",
+        "title": "\"The client objected and I froze.\"",
+        "text": "That happens. Open Objection Handling and practise LAER with the closest objection.",
+        "route": "#module/objection-handling"
+      }
+    ],
+    "first7Days": [
+      {
+        "key": "day1",
+        "day": "Day 1",
+        "focus": "🏥 Medical + Start Your List",
+        "whatYouDo": "Learn i-Great Evo MediShield & Evolusi in Product Academy. Start building your Shooting List.",
+        "target": "20 prospects listed + understand what Evo is mainly used for",
+        "route": "#product/igreat-evo-evolusi"
+      },
+      {
+        "key": "day2",
+        "day": "Day 2",
+        "focus": "📚 Know Your Core Products",
+        "whatYouDo": "Learn the main purpose of Nova, Chinta, Majestik, Mega Plus and Yaqeen. Do not memorise every feature yet. Focus on the problem each product is mainly designed to solve. Add more names to your Shooting List.",
+        "target": "40 prospects total • explain the main purpose of each core product in plain language",
+        "route": "#module/product-academy"
+      },
+      {
+        "key": "day3",
+        "day": "Day 3",
+        "focus": "🎯 Start Prospecting",
+        "whatYouDo": "Use the Prospecting section to choose who to approach and how. Contact 5-10 people from your list.",
+        "target": "5-10 approaches made + responses recorded",
+        "route": "#module/prospecting-scripts"
+      },
+      {
+        "key": "day4",
+        "day": "Day 4",
+        "focus": "💬 Learn the Conversation",
+        "whatYouDo": "Use Prospecting & Scripts to practise opening conversations, asking questions and moving toward an appointment. Continue your outreach where needed.",
+        "target": "1 conversation practice • aim for 3 appointments / follow-ups",
+        "route": "#module/prospecting-scripts"
+      },
+      {
+        "key": "day5",
+        "day": "Day 5",
+        "focus": "🛡️ Explain the Need + Handle Objections",
+        "whatYouDo": "Practise one Concept Selling lesson so you can explain the financial problem before the product. Then practise three common objections using LAER. Use Product Academy to match the client's need to a suitable product.",
+        "target": "1 concept practised • 3 objections practised • 2 need → product matches",
+        "route": "#module/concept-selling"
+      },
+      {
+        "key": "day6",
+        "day": "Day 6",
+        "focus": "🎭 Put It Together",
+        "whatYouDo": "Practise a complete client conversation from opening → questions → concept / need → recommendation → objection → next step. Follow up with prospects contacted earlier.",
+        "target": "1 full roleplay completed • prospect follow-ups done",
+        "route": "#module/objection-handling"
+      },
+      {
+        "key": "day7",
+        "day": "Day 7",
+        "focus": "✅ Review Your Week",
+        "whatYouDo": "Look back at what felt difficult. Revisit the relevant Product Academy, Prospecting, Concept Selling or Objection Handling lesson. Complete any available product knowledge check you studied for, then choose one skill to improve in Week 2.",
+        "target": "1 short self-review completed • clear Week 2 focus",
+        "route": "#quizzes"
+      }
+    ],
+    "week1Targets": [
+      "Listed 40 Prospects in Shooting List",
+      "5-10 Approaches Made",
+      "Aim for 3 Appointments / Follow-Ups",
+      "2 Need → Product Matches",
+      "1 Concept + 3 Objections Practised",
+      "1 Full Roleplay",
+      "Week 2 Focus Written Down"
+    ],
+    "featuredVideo": {
+      "title": "Universal Concept Presentation for Insurance Sales",
+      "youtubeId": "hV_rDPEpLEc",
+      "url": "https://youtu.be/hV_rDPEpLEc?si=t8SUOWK_gWZgrUEy"
+    },
+    "rookieReminders": {
+      "quote": "You don't have to be great to start, but you have to start to be great.",
+      "author": "Zig Ziglar",
+      "points": [
+        "**You do not need to know everything before speaking to people.** Learn enough to begin, then keep improving.",
+        "**Ask before you recommend.** The right product starts with understanding the person.",
+        "**Learn the idea, not just the script.** Natural conversations are easier when you understand what you are trying to achieve.",
+        "**A \"not now\" is not a failure.** Sometimes the useful next step is simply a follow-up later.",
+        "**Your job is to understand the need and help if you can.** Not every conversation has to become a sale."
+      ]
+    },
+    "everydayTools": [
+      {
+        "icon": "📱",
+        "name": "i-Great Partner (IGP)",
+        "desc": "Run quotations & e-submissions",
+        "url": "http://igreatpartner.greateasterntakaful.com/",
+        "external": true
+      },
+      {
+        "icon": "📊",
+        "name": "Prospect Shooting List",
+        "desc": "Google Sheet template to track 40+ names",
+        "url": "https://docs.google.com/spreadsheets/d/1TYirLC7j8F3UYO8gO90-BQrH58Go5tYQ/edit?usp=sharing",
+        "external": true
+      },
+      {
+        "icon": "📝",
+        "name": "Evolusi Knowledge Check",
+        "desc": "Built-in LMS quiz: saves directly to your profile",
+        "url": "#quizzes",
+        "external": false
+      }
+    ]
+  },
+  "modules": [
+    {
+      "id": "sales-mindset",
+      "notionId": "26358ebd-2891-8329-9047-01d4f7ee93e5",
+      "slug": "sales-mindset",
+      "title": "Sales & Mindset",
+      "status": "✅ Live",
+      "icon": "🧭",
+      "order": 1,
+      "track": "Start Here",
+      "summary": "Build the right foundation before pressing Send: overcoming hesitation, identity habits, WOOP, and your Week 1 mental game.",
+      "nextSlug": "product-academy",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**Start right here. Take 5 quiet minutes and read this from top to bottom.**" },
+            { "type": "paragraph", "text": "Do not skim this like a school textbook. Grab a notebook or open your phone notes. Everything you build at Icon Legacy starts with what happens inside your head *before* you ever press Send." }
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "You did not come here by accident." },
+        { "type": "paragraph", "text": "Let's be honest with each other for thirty seconds." },
+        { "type": "paragraph", "text": "You did not join Icon Legacy because you were bored. You did not sign up for Takaful because you love reading brochures at midnight." },
+        { "type": "paragraph", "text": "You came here because something in your life needs to *change*." },
+        { "type": "paragraph", "text": "Maybe you are tired of doing mental math every time the bills arrive. Maybe you want to hand money to your parents without quietly checking your bank balance first. Maybe, deep down, you just want to look in the mirror a year from now and feel *real pride* in something you built with your own two hands." },
+        { "type": "paragraph", "text": "And before we go one line further?" },
+        { "type": "paragraph", "text": "**Respect to you.** Seriously." },
+        { "type": "paragraph", "text": "Most people spend their entire lives complaining about their salary, wishing things were different, and doing *nothing*. You actually raised your hand. You walked into a career where your income depends on your courage, your consistency, and how well you serve real people. That alone takes guts." },
+        { "type": "paragraph", "text": "**Now let's talk about the part nobody warns you about...**" },
+        { "type": "paragraph", "text": "You open your prospect list. You pick the very first name. You open WhatsApp." },
+        { "type": "paragraph", "text": "You type *\"Hey, long time no talk!\"* ... and delete it. You type something smoother ... and delete that too." },
+        { "type": "paragraph", "text": "Suddenly, your brain starts playing a horror movie: *What if they leave me on blue ticks? What if they screenshot this and laugh in their group chat? What if they think I'm just another pushy insurance agent?*" },
+        { "type": "paragraph", "text": "So you close WhatsApp." },
+        { "type": "paragraph", "text": "You open another training video instead. *Just to be \"more prepared.\"*" },
+        { "type": "paragraph", "text": "Two hours pass. You feel busy. You feel informed." },
+        { "type": "paragraph", "text": "**Messages sent: ZERO.**" },
+        { "type": "paragraph", "text": "And that quiet, heavy knot sitting in your chest at 10pm? That is not laziness. That is not a lack of talent." },
+        { "type": "paragraph", "text": "**It is fear wearing a productivity mask.**" },
+        {
+          "type": "callout",
+          "icon": "🧠",
+          "color": "blue",
+          "title": "What Mindset Actually Is",
+          "blocks": [
+            { "type": "paragraph", "text": "Mindset is not fake positivity or shouting in front of a mirror. It is simply the invisible set of beliefs running in the background of your brain. It decides whether you press Send or close the app. It decides whether one unanswered message ruins your whole week, or becomes fuel for the next call." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🌱 1. Look at what you ALREADY have" },
+        { "type": "paragraph", "text": "New agents love to tell themselves: *\"I'm starting from zero.\"*" },
+        { "type": "paragraph", "text": "Stop. That is not true." },
+        { "type": "paragraph", "text": "You are not walking into this empty-handed. You already have a life story, people who trust you, ears that know how to listen, and a team ready to back you up. The only thing missing right now is *reps*. Not magic. Not charisma. Just reps." },
+        {
+          "type": "table",
+          "headers": ["What you already bring today", "What you are still building", "Who you are becoming"],
+          "rows": [
+            ["A real reason to earn, grow, and protect your future", "Connecting that reason to today's small actions", "Someone who keeps moving even when motivation drops"],
+            ["People you know and the ability to genuinely care", "Practice opening an honest work conversation", "An advisor who approaches people with calm respect"],
+            ["Training, scripts, and direct access to your leader", "Explaining protection simply in your own voice", "Real competence clients can feel and trust"],
+            ["Hours you can choose to protect each week", "A simple routine (and how to bounce back when it slips)", "A professional with a week you can repeat and scale"]
+          ]
+        },
+        { "type": "paragraph", "text": "Look closely at that middle column. Be brutally honest with yourself: *which gap is actually stopping you today?*" },
+        { "type": "paragraph", "text": "Being new is not embarrassing. Being new is your **superpower**. It gives you permission to ask sharp questions, walk into a practice session unsure, and walk out knowing *exactly* what to fix." },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🔥 2. Give your work a reason that actually moves you" },
+        { "type": "paragraph", "text": "Here is the hard truth about Takaful: **\"I want to make extra money\" is too weak.**" },
+        { "type": "paragraph", "text": "The first time a friend ignores your message, \"extra money\" will not get you back on the phone." },
+        { "type": "paragraph", "text": "You need a reason you can *feel* in your stomach." },
+        { "type": "paragraph", "text": "Picture a real Tuesday six months from now. What does it actually feel like when your bills are paid and there is still breathing room left? What does your mum's or dad's face look like when you take care of something for them without blinking? What does it feel like knowing you helped a young family lock in protection *before* a hospital bill wiped out their savings?" },
+        { "type": "paragraph", "text": "Now flip the camera. Look 90 days ahead if you keep hiding behind training videos and waiting to feel \"ready.\"" },
+        { "type": "paragraph", "text": "Same routine. Same bank balance. Same quiet frustration of knowing you *could* have tried harder, and didn't." },
+        { "type": "paragraph", "text": "Life is busy. Bills, family, and tired evenings are real. Nobody is pretending this is effortless. The question is simple: **within your real life right now, are you going to protect your excuses, or protect your future?**" },
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "blue",
+          "title": "Framework to Remember: Standards → Beliefs → Strategy",
+          "blocks": [
+            { "type": "paragraph", "text": "Tony Robbins breaks real personal change into three parts. Here is how they show up in your very first week:" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Standards (What you refuse to accept):** You decide who you are. Showing up prepared, explaining honestly, and keeping your word are choices, not talents.",
+                "**Beliefs (The story you tell yourself):** Catch the lie making you freeze. Test *\"I'm bothering people\"* against the truth: *\"I am offering protection people genuinely need, and they are free to say no.\"*",
+                "**Strategy (Your step-by-step path):** Stop guessing. Follow the hub scripts, roleplay with your leader, and work the 7-day map at the bottom of this page."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "✍️",
+          "color": "yellow",
+          "title": "Pause right here. Write this in your own notes before scrolling:",
+          "blocks": [
+            { "type": "paragraph", "text": "*\"I want this career to help me ______ because ______. This week, I am backing that reason up by finishing my First 7 Days.\"*" },
+            { "type": "paragraph", "text": "Do not write a pretty LinkedIn answer. Write the raw, honest one that actually wakes you up." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🚀 3. Stop waiting to feel ready! (The Shift)" },
+        {
+          "type": "callout",
+          "icon": "🚫",
+          "color": "red",
+          "title": "HARD STOP: Kill this rookie lie right now.",
+          "blocks": [
+            { "type": "paragraph", "text": "*\"I will start messaging people once I feel confident.\"*" },
+            { "type": "paragraph", "text": "That day NEVER comes. Confidence does not show up *before* you hit Send. Confidence is the reward you earn *after* you hit Send with shaky hands and survive." }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "./assets/notion/hesitation-vs-evidence-loop.svg",
+          "alt": "Hesitation Loop vs Evidence Loop"
+        },
+        { "type": "paragraph", "text": "Look at those two loops above. Every new agent starts on the left side. **Every top producer made one decision: jump to the right side.**" },
+        { "type": "paragraph", "text": "You hit Send. Your stomach still drops a little. You check WhatsApp three times in ten minutes. Maybe they take four hours to reply." },
+        { "type": "paragraph", "text": "*Does not matter.*" },
+        { "type": "paragraph", "text": "Something massive just shifted. You are no longer a spectator thinking about Takaful. You just gave your brain **living proof** that you are someone who takes action." },
+        { "type": "paragraph", "text": "James Clear calls this **identity-based habits**. Every small action is a vote for the person you are becoming. Call when you promised? That is a vote for *\"I am dependable.\"* Practise an explanation, get corrected, and try again? That is a vote for *\"I am a real professional.\"*" },
+        {
+          "type": "callout",
+          "icon": "🌱",
+          "color": "blue",
+          "title": "Confidence vs. Competence (Know the difference)",
+          "blocks": [
+            { "type": "paragraph", "text": "**Confidence** is trusting that you can handle whatever happens next. **Competence** is the actual skill you use with a client. You can build BOTH through preparation, messy action, and honest feedback, even while your knees are still shaking." }
+          ]
+        },
+        { "type": "paragraph", "text": "There is a quiet kind of pride waiting for you here. The first time you explain a medical card clearly. The first time you say *\"Let me double-check that detail so I give you the right answer\"* and come back with facts. The first time someone opens up to you about a money worry they were embarrassed to ask anyone else." },
+        { "type": "paragraph", "text": "You cannot get that feeling from watching videos. You earn it on **Days 1 and 2**: learn the core plans in [Product Academy](#module/product-academy), and build your real Shooting List in [Prospecting & Scripts](#module/prospecting-scripts). Remember: every name on that list is a real human being with a story you have not heard yet." },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "💬 4. Two blue ticks is NOT a verdict on your worth" },
+        { "type": "paragraph", "text": "By Day 3, you are in the arena." },
+        { "type": "paragraph", "text": "One friend replies warmly. Another leaves you on blue ticks. Someone hits you with *\"Bro, I already have insurance.\"*" },
+        { "type": "paragraph", "text": "And if you are human, your brain will try to drag that one awkward reply straight into the rest of your afternoon." },
+        { "type": "paragraph", "text": "**Stop. Separate the FACT from the STORY.**" },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "**Fact:** *\"They have not replied yet.\"*",
+            "**Story your brain invented:** *\"Everyone thinks I'm annoying. I'm not cut out for sales.\"*"
+          ]
+        },
+        { "type": "paragraph", "text": "See how fast your brain turned silence into a personal attack? Maybe they were driving. Maybe their kid was crying. Maybe they saw it during a meeting and forgot. Or maybe they simply do not need Takaful right now." },
+        { "type": "paragraph", "text": "*And that is completely fine.*" },
+        { "type": "paragraph", "text": "Your job is NOT to force everyone to say yes. Your job is to show up respectfully, understand if there is a real gap, and accept a clear \"no\" like a pro." },
+        {
+          "type": "table",
+          "headers": ["What just happened", "The smarter question to ask", "Where to go next"],
+          "rows": [
+            ["You are frozen before sending the first message", "Is my opener short, human, and respectful?", "[Prospecting & Scripts](#module/prospecting-scripts)"],
+            ["They cannot see why protection matters yet", "Did I show the financial risk before pitching a plan?", "[Concept Selling](#module/concept-selling)"],
+            ["They pushed back with an objection", "What are they *actually* worried about underneath?", "[Objection Handling](#module/objection-handling)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🤝",
+          "color": "yellow",
+          "title": "Own what is yours. Release what is not.",
+          "blocks": [
+            { "type": "paragraph", "text": "**Responsibility** means owning your prep, your attitude, your follow-through, and your willingness to improve. Clients own their own choices. Track your effort, review what worked, tweak what didn't, and keep your dignity in every single conversation." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🌧️ 5. Plan for Thursday afternoon (when the hype dies)" },
+        { "type": "paragraph", "text": "Let's be real. Day 1 feels exciting. You are motivated. You feel unstoppable." },
+        { "type": "paragraph", "text": "Then **Thursday afternoon** shows up." },
+        { "type": "paragraph", "text": "You are tired. Rain is pouring. Work or family stuff piled up. Nobody replied since Tuesday. Suddenly, the little voice in your head whispers: *\"Skip today. Start fresh on Monday.\"*" },
+        { "type": "paragraph", "text": "Listen carefully: **every agent meets Thursday afternoon.** What separates the agents who quit in Month 2 from the ones building a real career is not superhuman motivation." },
+        { "type": "paragraph", "text": "It is having a **backup plan for tired days.**" },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "**Motivation** gets you excited on Day 1.",
+            "**Discipline** is keeping a small, realistic promise on Day 4 when you do not feel like it.",
+            "**Resilience** is bouncing back after a rough day instead of disappearing for two weeks."
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🧩",
+          "color": "blue",
+          "title": "Your Anti-Freeze Tool: WOOP (Wish → Outcome → Obstacle → Plan)",
+          "blocks": [
+            { "type": "paragraph", "text": "Created by psychologist Gabriele Oettingen, WOOP beats wishful thinking because it prepares you for the exact moment your brain tries to quit:" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Wish:** Finish Day 3's 5 to 10 approaches.",
+                "**Outcome:** Picture closing your phone tonight knowing you actually did the work. Feel that relief.",
+                "**Obstacle:** Name the real trigger that stops you (e.g. rewriting the same WhatsApp line five times out of fear).",
+                "**Plan (If / Then):** *\"If I catch myself rewriting the same text more than twice, then I will pick one example from the hub, tweak one line so it sounds like me, and hit Send within 60 seconds.\"*"
+              ]
+            }
+          ]
+        },
+        { "type": "paragraph", "text": "Before each work block, open only the 5 names and the one hub page you need. Put the block in a realistic pocket of your day. When you finish, write down tomorrow's first step so you never wake up staring at a blank screen." },
+        { "type": "paragraph", "text": "And if you miss a day? **Do not wait for Monday.** Just pick up the very next step tomorrow. Missing one day is normal. Turning one missed day into quitting is optional." },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🏁 6. Look at who you will be by Sunday night" },
+        { "type": "paragraph", "text": "Close your eyes for five seconds and picture yourself this Sunday night." },
+        { "type": "paragraph", "text": "Your Shooting List is written. Your first real messages are out in the world. You have had real conversations. You have practised handling objections out loud and run through one full roleplay." },
+        { "type": "paragraph", "text": "Was it smooth? Probably not. Did you stumble on a few answers? Almost definitely." },
+        { "type": "paragraph", "text": "**AND YET, YOU ARE ALREADY UNRECOGNIZABLE.**" },
+        { "type": "paragraph", "text": "Because you are no longer guessing in the dark. You can walk up to Mushir or your leader and say: *\"Here is my list, here is where people replied, and here is the exact part where I got stuck. Help me fix this.\"*" },
+        { "type": "paragraph", "text": "That is how real producers are built. One honest, imperfect week at a time." },
+        {
+          "type": "table",
+          "headers": ["Day", "Who you are becoming", "The real work on your map"],
+          "rows": [
+            ["**1**", "Someone who actually starts", "Learn Evo MediShield and Evolusi; list your first 20 prospects."],
+            ["**2**", "Someone who explains simply", "Learn the main job of Nova, Chinta, Majestik, Mega Plus, and Yaqeen; grow to 40 names."],
+            ["**3**", "Someone with real courage", "Make 5 to 10 real approaches and log every response."],
+            ["**4**", "Someone who listens with curiosity", "Practise one conversation; aim for 3 appointments or follow-ups."],
+            ["**5**", "Someone who stays calm under pressure", "Practise 1 concept and 3 LAER objections; do 2 need-to-product matches."],
+            ["**6**", "Someone ready for real cases", "Complete 1 full roleplay end-to-end and follow up with earlier leads."],
+            ["**7**", "Someone who sharpens and grows", "Review your real week, revisit tough spots, and pick 1 Week 2 skill."]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "➡️ Your next page is Day 1. Let's go." },
+        { "type": "paragraph", "text": "Go back and read the sentence you wrote in Section 2." },
+        { "type": "paragraph", "text": "You already did the hardest part: you decided you wanted more out of your life, and you showed up. You do not need to be fearless today. You do not need to know every rider in Great Eastern Takaful today." },
+        { "type": "paragraph", "text": "You just need to take **Step 1**." },
+        { "type": "paragraph", "text": "Here is your full First 7 Days Map so you always know exactly where you are going next:" },
+        {
+          "type": "image",
+          "src": "./assets/notion/first-7-days-emerald-mindset.svg",
+          "alt": "Your First 7 Days at Icon Legacy"
+        },
+        {
+          "type": "callout",
+          "icon": "🚀",
+          "color": "green",
+          "title": "Begin Day 1 right now.",
+          "blocks": [
+            { "type": "paragraph", "text": "Open [Product Academy](#module/product-academy) and start with **i-Great Evo (MediShield)** and **i-Great Evo (Evolusi)**. Then open [Prospecting & Scripts](#module/prospecting-scripts) and write down your first 20 names." },
+            { "type": "paragraph", "text": "You can return to this map anytime on [Icon Legacy : Knowledge Hub](#home). Let's build something you are proud of." }
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "Sources and further reading",
+          "color": "gray",
+          "blocks": [
+            { "type": "paragraph", "text": "This is an original Icon Legacy learning guide built for real agents on the ground. The situations illustrate real rookie experiences rather than client testimonials." },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Tony Robbins:** [Re-Awaken the Giant Within](https://go.tonyrobbins.com/hubfs/Re-Awaken_the_Giant_Within_Highres.pdf?hsLang=en) (Standards, beliefs, and strategy framework)",
+                "**James Clear:** [Identity-Based Habits](https://jamesclear.com/identity-based-habits) (Connecting who you want to become with real evidence from action)",
+                "**Gabriele Oettingen:** [WOOP practice resources](https://woopmylife.org/en/practice) (Wish, Outcome, Obstacle, and Plan)",
+                "**Stephen Covey / FranklinCovey:** [Private Victories](https://content.franklincovey.com/private-victories) (Responsibility, direction, and priorities)",
+                "**Mary Shier:** [Student Success](https://opentextbc.ca/studentsuccess/) (Learning action plans and realistic schedules)",
+                "**OpenStax:** [How to Manage Time](https://openstax.org/books/college-success/pages/3-4-how-to-manage-time) (Checking how long work actually takes)",
+                "**Og Mandino:** [The Greatest Salesman in the World](https://www.penguinrandomhouse.com/books/106912/the-greatest-salesman-in-the-world-by-og-mandino/paperback/) (Reference for teaching sales through story)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product-academy",
+      "notionId": "de558ebd-2891-829e-9b7a-81decde9c70c",
+      "slug": "product-academy",
+      "title": "Product Academy",
+      "status": "✅ Live",
+      "icon": "📚",
+      "order": 2,
+      "track": "Takaful Products",
+      "summary": "All 8 Great Eastern Takaful plans sorted by category (Medical, Hibah, Savings, Critical Illness), with positioning scripts, PDS & training videos.",
+      "nextSlug": "prospecting-scripts",
+      "blocks": [
+        { "type": "quote", "text": "\"You don't understand anything until you learn it more than one way.\"", "author": "Marvin Minsky" },
+        {
+          "type": "callout",
+          "icon": "🌱",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**If you are new, don't try to memorise every feature on your first visit.** Start with four things: **what the product is for, who it may suit, the important trade-offs, and how to explain it simply.** Then come back to the detailed benefits when you need them." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🏥",
+                "color": "blue",
+                "title": "Starting with medical?",
+                "blocks": [
+                  { "type": "paragraph", "text": "Learn **i-Great Evo (MediShield)** and **i-Great Evo (Evolusi)** first. Focus on how the two medical approaches differ and what the client may need to pay themselves." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🧭",
+                "color": "yellow",
+                "title": "Learning the wider product range?",
+                "blocks": [
+                  { "type": "paragraph", "text": "For each product, ask yourself: **What problem does this solve? Who is it for? What would make me choose this instead of another option?**" }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "Product Options" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🏥",
+                "color": "gray",
+                "title": "Medical",
+                "blocks": [
+                  { "type": "paragraph", "text": "**i-Great Evo medical options**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "[i-Great Evo (MediShield)](#product/igreat-evo-medishield)",
+                      "[i-Great Evo (Evolusi)](#product/igreat-evo-evolusi)",
+                      "[i-Great Evo (i-Medi Signature)](#product/igreat-evo-signature)"
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🛡️",
+                "color": "gray",
+                "title": "Hibah",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Family protection and legacy planning**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "[i-Great Nova](#product/igreat-nova)",
+                      "[i-Great Chinta](#product/igreat-chinta)",
+                      "[i-Great Mega Plus](#product/igreat-mega-plus) - family protection with an investment-linked account."
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "💰",
+                "color": "gray",
+                "title": "Savings",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Structured saving for future goals**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "[i-Great Majestik](#product/igreat-majestik)"
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "❤️",
+                "color": "gray",
+                "title": "Critical Illness",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Learn critical illness protection**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "[i-Great Yaqeen](#product/igreat-yaqeen)"
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🧩",
+          "color": "gray",
+          "title": "Individual Riders",
+          "blocks": [
+            { "type": "paragraph", "text": "**A dedicated space for learning each rider separately.**" },
+            { "type": "paragraph", "text": "Use the **Individual Riders** gallery tab for rider-specific pages. This segment is ready for new lessons; no separate rider pages have been added yet." },
+            { "type": "paragraph", "text": "For each rider, include its purpose, compatible base plans, benefits, key conditions and training resources." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prospecting-scripts",
+      "notionId": "74258ebd-2891-8347-b52c-01c68aa0deb0",
+      "slug": "prospecting-scripts",
+      "title": "Prospecting & Scripts",
+      "status": "✅ Live",
+      "icon": "🎯",
+      "order": 3,
+      "track": "Sales Skills",
+      "summary": "Build your 40-name Shooting List, pick warm/referral/reconnect/cold openers, handle replies naturally, and move toward appointments.",
+      "nextSlug": "concept-selling",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "💡",
+          "color": "blue",
+          "blocks": [
+            { "type": "paragraph", "text": "**Prospecting gets easier when you stop trying to say the perfect thing.** Your job is to find people, start a normal conversation, understand what matters to them, and decide whether there is anything useful you can help with." },
+            { "type": "paragraph", "text": "You do **not** need to know who will buy before you contact them. You only need a sensible reason to start." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "1. Your Prospecting Journey" },
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "If you ever feel lost, come back to this. Prospecting is not one big skill. It is a few small steps done in order." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              { "type": "callout", "icon": "1️⃣", "color": "gray", "title": "Build Your List", "blocks": [{ "type": "paragraph", "text": "Write down people you could reasonably speak to. Do not decide what they need yet." }] },
+              { "type": "callout", "icon": "4️⃣", "color": "gray", "title": "Understand Their Situation", "blocks": [{ "type": "paragraph", "text": "Use their answer to decide what to ask next. Do not jump straight to a product." }] }
+            ],
+            [
+              { "type": "callout", "icon": "2️⃣", "color": "gray", "title": "Choose Your Approach", "blocks": [{ "type": "paragraph", "text": "Warm contact, referral, reconnect or cold contact. Different relationships need different openings." }] },
+              { "type": "callout", "icon": "5️⃣", "color": "gray", "title": "Choose the Next Step", "blocks": [{ "type": "paragraph", "text": "More questions, a coverage review, quotation, appointment, or sometimes no action at all." }] }
+            ],
+            [
+              { "type": "callout", "icon": "3️⃣", "color": "gray", "title": "Start the Conversation", "blocks": [{ "type": "paragraph", "text": "Give a little context, ask one easy question, then listen." }] },
+              { "type": "callout", "icon": "6️⃣", "color": "gray", "title": "Follow Up Properly", "blocks": [{ "type": "paragraph", "text": "Follow up with a reason. If there is no interest, respect it and move on." }] }
+            ]
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "🚫 Before You Send Anything (Hard Stops)",
+          "color": "red",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Do not start with a brochure.",
+                "Do not send a quotation before understanding what they are looking for.",
+                "Do not explain an entire product through one giant WhatsApp message.",
+                "Ask **one useful question at a time**.",
+                "Speak like yourself. Clear and normal beats sounding like an advertisement.",
+                "If there is no need or no interest, that is okay. Prospecting is also how you find out who **doesn't** need anything right now."
+              ]
+            }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "2. Build Your Prospect List" },
+        { "type": "paragraph", "text": "**Do not start with \"Who wants Takaful?\"** That question is too hard because you do not know yet." },
+        { "type": "paragraph", "text": "Start with a much easier question:" },
+        { "type": "quote", "text": "**\"Who could I reasonably have a conversation with?\"**" },
+        { "type": "paragraph", "text": "Then write the names down first. You can think about the approach afterwards." },
+        { "type": "heading", "level": 2, "text": "👀 Where can I look?" },
+        {
+          "type": "table",
+          "headers": ["Where to look", "Think about…", "Possible starting angle"],
+          "rows": [
+            ["👨‍👩‍👧 Family & relatives", "Siblings, cousins, uncles, married relatives, new parents", "Coverage review, family responsibility, medical"],
+            ["🧑‍🤝‍🧑 Friends", "School, college, gaming, sports, social groups", "Current coverage, medical, starter protection"],
+            ["💼 Work & professional", "Colleagues, ex-colleagues, clients, suppliers", "Company benefits, personal coverage, income risk"],
+            ["🔄 People you lost contact with", "Old classmates, former coworkers, previous customers", "Reconnect first, then see what is relevant"],
+            ["🏪 Business owners & professionals", "Shop owners, SMEs, founders, lawyers, accountants, professionals", "Income dependency, family protection, existing coverage"],
+            ["🤝 Referrals", "People introduced by clients, friends or family", "Start from the reason they were introduced"],
+            ["🌐 Public / cold prospects", "Businesses and professionals you can contact appropriately", "Use a clear, relevant reason for reaching out"]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🧠",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "**A starting angle is only a clue.** Married does not automatically mean Hibah. Business owner does not automatically mean CI. Use the angle to start a conversation, then let the person tell you what actually matters." }
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "✍️ Your list can be simple" },
+        { "type": "paragraph", "text": "You can use a spreadsheet, a notebook, or even a piece of paper. The important part is that you can see **who you want to contact and what you will do next**." },
+        {
+          "type": "table",
+          "headers": ["Name", "How I Know Them", "Possible Starting Angle", "First Approach", "Next Step"],
+          "rows": [
+            ["Ahmad", "Ex-colleague", "Recently became a father", "Warm / life change", "Message"],
+            ["Mei", "Friend", "Changed job recently", "Warm / company coverage", "Ask about benefits"],
+            ["Kumar", "Business owner", "Income depends heavily on him", "Business / professional", "Start conversation"],
+            ["Aina", "Old classmate", "Don't know yet", "Reconnect", "Say hello first"]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "📊",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**Prefer digital?** Use the downloadable [**Prospect Shooting List Spreadsheet**](https://docs.google.com/spreadsheets/d/1TYirLC7j8F3UYO8gO90-BQrH58Go5tYQ/edit?usp=sharing&ouid=110338775307875397998&rtpof=true&sd=true) (click to download) provided with this LMS. The spreadsheet is just a tool to help you keep track. Do not spend more time decorating the list than contacting the people on it. 😄" }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🎯",
+          "color": "green",
+          "title": "20-Minute Prospect List Challenge",
+          "blocks": [
+            { "type": "paragraph", "text": "**5 minutes:** Family + relatives" },
+            { "type": "paragraph", "text": "**5 minutes:** Friends + people you currently know" },
+            { "type": "paragraph", "text": "**5 minutes:** People you used to know" },
+            { "type": "paragraph", "text": "**5 minutes:** Work, business and community contacts" },
+            { "type": "paragraph", "text": "**Target:** 30-40 names. Do not overthink each name. Write first, sort later." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "3. Choose How to Approach Them" },
+        {
+          "type": "callout",
+          "icon": "🗣️",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "**These are frameworks, not scripts you must memorise.** Keep the idea, then change the wording so it sounds like you. A good opening should sound like a real person who has a reason for reaching out." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "🟢 Warm Contact",
+                "blocks": [
+                  { "type": "paragraph", "text": "**👤 WHO THIS IS**" },
+                  { "type": "paragraph", "text": "Someone you already speak to: friend, relative, colleague, customer, sports friend, community contact, etc." },
+                  { "type": "paragraph", "text": "**🎯 YOUR GOAL**" },
+                  { "type": "paragraph", "text": "Start a normal conversation about their situation. You are not trying to turn friendship into a surprise presentation." },
+                  { "type": "paragraph", "text": "**🧩 SIMPLE FRAMEWORK**" },
+                  { "type": "paragraph", "text": "**Context → easy question → listen**" },
+                  { "type": "paragraph", "text": "**💬 NEUTRAL VERSION**" },
+                  { "type": "quote", "text": "\"By the way, can I ask you something random? Do you know roughly what your current Takaful or insurance covers?\"" },
+                  { "type": "paragraph", "text": "**💬 CASUAL VERSION**" },
+                  { "type": "quote", "text": "\"Eh, random question. You actually know what your current coverage covers or not?\"" },
+                  { "type": "paragraph", "text": "If they know:" },
+                  { "type": "quote", "text": "\"Nice. Is it mainly medical, or you have other protection as well?\"" },
+                  { "type": "paragraph", "text": "If they are unsure:" },
+                  { "type": "quote", "text": "\"That's pretty common actually. If you want, I can help you check what you already have first.\"" },
+                  { "type": "paragraph", "text": "**🌱 LIFE-CHANGE VERSION**" },
+                  { "type": "paragraph", "text": "Use only when something genuinely changed." },
+                  { "type": "quote", "text": "\"Since you changed job / got married / had the baby, did you ever check whether your coverage still fits your situation now?\"" },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "paragraph", "text": "Do not begin with **\"Can support my business?\"** The conversation should start from their situation, not your target." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🟡 Reconnect",
+                "blocks": [
+                  { "type": "paragraph", "text": "**👤 WHO THIS IS**" },
+                  { "type": "paragraph", "text": "Someone you genuinely know but have not spoken to for a while." },
+                  { "type": "paragraph", "text": "**🎯 YOUR GOAL**" },
+                  { "type": "paragraph", "text": "Reconnect honestly. You do not need to hide the fact that work is part of the reason you reached out." },
+                  { "type": "paragraph", "text": "**💬 NATURAL VERSION**" },
+                  { "type": "quote", "text": "\"Hey [Name], been a while. How have you been?\"" },
+                  { "type": "paragraph", "text": "Talk normally first. If the conversation opens:" },
+                  { "type": "quote", "text": "\"By the way, I don't know if you knew, but I'm doing Takaful full-time now. I've been helping people review what they already have and what they may be missing.\"" },
+                  { "type": "paragraph", "text": "Then:" },
+                  { "type": "quote", "text": "\"Do you know roughly what your current coverage looks like?\"" },
+                  { "type": "paragraph", "text": "**💬 MORE DIRECT VERSION**" },
+                  { "type": "quote", "text": "\"Hey [Name], random message after so long 😂 I'm doing Takaful now and reaching back out to people I know. Have you reviewed your medical or protection coverage recently?\"" },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "paragraph", "text": "Fake small talk feels worse than honest small talk. You do not need twelve messages about their cat before admitting why you contacted them." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "🩷 Referral",
+                "blocks": [
+                  { "type": "paragraph", "text": "**👤 WHO THIS IS**" },
+                  { "type": "paragraph", "text": "Someone introduced by a client, friend or family member, where you have permission or a genuine reason to contact them." },
+                  { "type": "paragraph", "text": "**🎯 YOUR GOAL**" },
+                  { "type": "paragraph", "text": "Use the introduction to create enough trust for a conversation. Do not pretend the referrer told you more than they actually did." },
+                  { "type": "paragraph", "text": "**🧩 SIMPLE FRAMEWORK**" },
+                  { "type": "paragraph", "text": "**Who introduced you → why you are reaching out → one question**" },
+                  { "type": "paragraph", "text": "**💬 START**" },
+                  { "type": "quote", "text": "\"Hi [Name], [Agent Name] here from Great Eastern Takaful. [Referrer] mentioned I could reach out to you.\"" },
+                  { "type": "paragraph", "text": "Then:" },
+                  { "type": "quote", "text": "\"They mentioned you might be open to looking at your medical / protection / existing coverage. Is that something you've been thinking about?\"" },
+                  { "type": "paragraph", "text": "**IF THE REFERRAL IS GENERAL**" },
+                  { "type": "quote", "text": "\"No worries. I mainly help people understand what they already have and whether there are any gaps. Do you currently have any personal Takaful or insurance?\"" },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "paragraph", "text": "Do not say **\"[Referrer] said you need insurance\"** unless that is genuinely what was agreed. Keep the introduction accurate." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🔵 Cold Contact",
+                "blocks": [
+                  { "type": "paragraph", "text": "**👤 WHO THIS IS**" },
+                  { "type": "paragraph", "text": "Someone who does not personally know you." },
+                  { "type": "paragraph", "text": "**🎯 YOUR GOAL**" },
+                  { "type": "paragraph", "text": "Give them a clear reason to keep listening. With less trust, you need more context and less waffle." },
+                  { "type": "paragraph", "text": "**🧩 SIMPLE FRAMEWORK**" },
+                  { "type": "paragraph", "text": "**Context → honest reason → permission → one question**" },
+                  { "type": "paragraph", "text": "**📞 COLD CALL**" },
+                  { "type": "quote", "text": "\"Hi [Name], [Agent Name] here from Great Eastern Takaful. Bit of a random call, I know, so I'll keep it short. I work with people on medical and personal protection. Can I ask you one quick question?\"" },
+                  { "type": "paragraph", "text": "If yes:" },
+                  { "type": "quote", "text": "\"Are you mostly relying on personal coverage at the moment, or company benefits?\"" },
+                  { "type": "paragraph", "text": "**💬 COLD WHATSAPP / MESSAGE**" },
+                  { "type": "quote", "text": "\"Hi [Name], [Agent Name] here from Great Eastern Takaful. Bit of a random message. I help people review whether their medical and personal coverage still makes sense. Can I ask, are you mainly relying on personal coverage or company benefits at the moment?\"" },
+                  { "type": "paragraph", "text": "**🏪 BUSINESS / PROFESSIONAL**" },
+                  { "type": "quote", "text": "\"Hi [Name], [Agent Name] here from Great Eastern Takaful. I work with professionals and business owners around personal protection and income risk. Can I ask how you currently protect your income if you're unable to work for a long period?\"" },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "paragraph", "text": "A giant product poster followed by **\"Interested?\"** gives a stranger almost no reason to respond." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "4. They Replied - Now Have a Conversation" },
+        {
+          "type": "callout",
+          "icon": "👂",
+          "color": "blue",
+          "title": "One question, then listen",
+          "blocks": [
+            { "type": "paragraph", "text": "The easiest way to sound natural is to stop trying to remember the next five questions. Ask **one question that fits what they just said**, listen properly, then continue from their answer." }
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "A simple conversation framework" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "1️⃣",
+                "color": "gray",
+                "title": "Ask something easy",
+                "blocks": [
+                  { "type": "paragraph", "text": "Start with what they know now." },
+                  { "type": "quote", "text": "\"Do you know roughly what you have?\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "2️⃣",
+                "color": "gray",
+                "title": "Go one level deeper",
+                "blocks": [
+                  { "type": "paragraph", "text": "Use their own answer." },
+                  { "type": "quote", "text": "\"Tell me more about that.\"" },
+                  { "type": "quote", "text": "\"What makes that important to you?\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "3️⃣",
+                "color": "gray",
+                "title": "Choose what happens next",
+                "blocks": [
+                  { "type": "paragraph", "text": "You may need another question, a review, a quote, or a proper appointment." }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "🧭 Questions you can fall back on",
+          "blocks": [
+            { "type": "paragraph", "text": "You do **not** need to ask all of these. Pick the one that makes sense based on what the person just said." },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "\"Do you currently have any personal Takaful or insurance?\"",
+                "\"Do you know roughly what it covers?\"",
+                "\"Is your medical coverage personal or mainly from your company?\"",
+                "\"When was the last time you reviewed it?\"",
+                "\"What part of your protection matters most to you right now?\"",
+                "\"Is there anything about your current coverage you're unsure about?\"",
+                "\"What made you start thinking about this now?\"",
+                "\"Tell me more about that.\""
+              ]
+            },
+            {
+              "type": "callout",
+              "icon": "🙂",
+              "color": "yellow",
+              "blocks": [
+                { "type": "paragraph", "text": "If you are new and your mind goes blank, **\"Tell me more about that\"** is completely fine. You do not need to sound clever. You need to be curious." }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "How to avoid sounding like an interview",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "Do not fire questions one after another just because they are on a list." },
+            { "type": "paragraph", "text": "**Client:** \"I have company medical.\"" },
+            { "type": "paragraph", "text": "Instead of:" },
+            { "type": "quote", "text": "\"How much? What limit? Any deductible? Any CI? Married? Children?\"" },
+            { "type": "paragraph", "text": "Try:" },
+            { "type": "quote", "text": "\"Nice, that helps. Do you know roughly what the company plan covers?\"" },
+            { "type": "paragraph", "text": "Listen." },
+            { "type": "paragraph", "text": "Then use the answer to decide what to ask next. A good sales conversation should feel like a conversation, not a form being read out loud." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "5. Move the Conversation Forward" },
+        {
+          "type": "callout",
+          "icon": "➡️",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "A good prospecting conversation should eventually lead somewhere clear. That does **not** always mean a sale. Your next step may be a review, quotation, appointment, follow-up, referral, or simply leaving the person alone for now." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "📭 No Reply",
+                "blocks": [
+                  { "type": "paragraph", "text": "No reply does not automatically mean rejection. They may be busy, forgetful, unsure what to say, or simply uninterested." },
+                  { "type": "paragraph", "text": "**FIRST FOLLOW-UP**" },
+                  { "type": "quote", "text": "\"Hey [Name], just bumping this in case my message got buried 😅 No rush. Did you manage to see it?\"" },
+                  { "type": "paragraph", "text": "**SECOND FOLLOW-UP**" },
+                  { "type": "quote", "text": "\"Hi [Name], just checking once more before I leave you alone 😂 Is this something you'd still be open to talking about, or better for me to close it for now?\"" },
+                  { "type": "paragraph", "text": "If there is still no reply, stop chasing. You can reconnect much later if there is a genuine reason." },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "paragraph", "text": "Five messages consisting of \"Hi?\", \"Any update?\", \"Morning\", \"Hello?\" and \"👋\". We are not trying to contact a submarine." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "💬 They're Interested",
+                "blocks": [
+                  { "type": "paragraph", "text": "A positive reply is good. It is **not** a signal to immediately send six brochures." },
+                  { "type": "paragraph", "text": "Try:" },
+                  { "type": "quote", "text": "\"Sure. Before I suggest anything, can I understand what you already have first?\"" },
+                  { "type": "paragraph", "text": "Then ask one or two relevant questions and decide whether the next step should be more questions, a review, a quotation or an appointment." },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "paragraph", "text": "Do not recommend a product and monthly contribution when you barely know anything about the person yet." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "📄 They Ask for a Quotation",
+                "blocks": [
+                  { "type": "paragraph", "text": "Before sending anything, make sure you understand at least:" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "What they are trying to protect",
+                      "Rough coverage or need",
+                      "Comfortable contribution range"
+                    ]
+                  },
+                  { "type": "paragraph", "text": "Then explain what to look at:" },
+                  { "type": "quote", "text": "\"I'll send it over. The three main things I want you to look at are what the plan is protecting, the main coverage amount, and the monthly contribution.\"" },
+                  { "type": "paragraph", "text": "Agree on when you will speak again. A quotation should support the conversation, not replace it." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "📅 Ask for an Appointment",
+                "blocks": [
+                  { "type": "paragraph", "text": "Use an appointment when the conversation needs more explanation than WhatsApp or a quick call can handle." },
+                  { "type": "quote", "text": "\"This will be easier if I show you properly instead of sending ten messages. Can we do 15-20 minutes?\"" },
+                  { "type": "paragraph", "text": "Then give simple choices:" },
+                  { "type": "quote", "text": "\"Would Tuesday evening or Wednesday afternoon be easier?\"" },
+                  { "type": "paragraph", "text": "If they ask why:" },
+                  { "type": "quote", "text": "\"Mainly so I can understand what you need and show you the options properly. If it doesn't make sense for you, no problem.\"" },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "paragraph", "text": "Do not ask for an appointment with no reason why the appointment helps them." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🔁 Follow Up",
+                "blocks": [
+                  { "type": "paragraph", "text": "Every follow-up should have a reason." },
+                  { "type": "paragraph", "text": "Instead of:" },
+                  { "type": "quote", "text": "\"Any update?\"" },
+                  { "type": "paragraph", "text": "Try:" },
+                  { "type": "quote", "text": "\"Hi [Name], last time you wanted a few days to think about the budget. How are you feeling about it now?\"" },
+                  { "type": "paragraph", "text": "Or when something relevant changes:" },
+                  { "type": "quote", "text": "\"Hey, I remembered you were looking at [X]. I came across something relevant and thought I'd check whether you were still considering it.\"" },
+                  { "type": "paragraph", "text": "Follow up on the **conversation**, not simply to remind them that you exist." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🤝 Ask for a Referral",
+                "blocks": [
+                  { "type": "paragraph", "text": "The easiest time to ask is after you have genuinely helped someone: a useful review, good service, a completed case, or a conversation where they clearly saw value." },
+                  { "type": "paragraph", "text": "**SIMPLE**" },
+                  { "type": "quote", "text": "\"By the way, if you know anyone who's also unsure what their coverage looks like, feel free to introduce us. I'm happy to help them check it the same way.\"" },
+                  { "type": "paragraph", "text": "**MORE DIRECT**" },
+                  { "type": "quote", "text": "\"Who comes to mind that might benefit from the same kind of review we just did?\"" },
+                  { "type": "paragraph", "text": "Do not make the referral request feel like payment for helping them." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "6. Practice Lab" },
+        {
+          "type": "callout",
+          "icon": "🎭",
+          "color": "gray",
+          "blocks": [
+            { "type": "paragraph", "text": "**Try before you peek.** Read the situation, say what you would do out loud, then open the toggle. The goal is not to copy the answer. The goal is to practise the thinking." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "Scenario 1 - New Parent",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Situation:** Your friend recently had a baby. You already talk occasionally." },
+                  { "type": "paragraph", "text": "Before looking below, think: **What is your context? What is one easy question?**" },
+                  { "type": "paragraph", "text": "**Suggested direction:**" },
+                  { "type": "quote", "text": "\"By the way, since the baby came along, did you ever review whether your current protection still fits everything now?\"" },
+                  { "type": "paragraph", "text": "Then listen. Do not immediately turn it into a Hibah presentation." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "Scenario 2 - Old Classmate",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Situation:** You have not spoken for three years." },
+                  { "type": "paragraph", "text": "**Suggested direction:** Reconnect honestly. Either talk normally first or be direct that you are reaching back out partly because of your work. Avoid pretending this is a completely random friendship revival." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "Scenario 3 - Company Medical",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"I already have company medical.\"" },
+                  { "type": "paragraph", "text": "**Suggested direction:**" },
+                  { "type": "quote", "text": "\"Nice, that's a good benefit to have. Do you know roughly what it covers?\"" },
+                  { "type": "paragraph", "text": "Use their answer to decide whether there is anything else worth discussing." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "Scenario 4 - \"Just Send Me Something\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"Just send me the quotation.\"" },
+                  { "type": "paragraph", "text": "**Suggested direction:** Do not refuse, but do not make the PDF do all the work either. Ask enough to make the quotation relevant, explain what to look at, and agree on a follow-up." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        {
+          "type": "callout",
+          "icon": "🧠",
+          "color": "blue",
+          "title": "Remember",
+          "blocks": [
+            { "type": "paragraph", "text": "**Find people → start a conversation → understand their situation → find a real need → help if you can.**" },
+            { "type": "paragraph", "text": "Sometimes the right result is **\"They don't need anything right now.\"** That is still a good conversation." },
+            { "type": "paragraph", "text": "You are not trying to sound like the smoothest salesperson in the room. You are trying to become the person who can start useful conversations consistently and handle whatever comes next without panicking." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concept-selling",
+      "notionId": "0eb58ebd-2891-834f-a2f1-8165f07b5583",
+      "slug": "concept-selling",
+      "title": "Concept Selling",
+      "status": "✅ Live",
+      "icon": "🌱",
+      "order": 4,
+      "track": "Sales Skills",
+      "summary": "Sell the problem you solve, not the product. Master the 10 visual financial-planning concepts and watch real demonstrations.",
+      "nextSlug": "objection-handling",
+      "blocks": [
+        { "type": "quote", "text": "**Sell the problem you solve, not the product.**", "author": "Anonymous" },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "How to Use Concept Selling" },
+        {
+          "type": "callout",
+          "icon": "🌱",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**Concept Selling helps the client understand the problem before you introduce a product.**" },
+            { "type": "paragraph", "text": "If you are new, do not worry about memorising a perfect presentation. Learn the idea, understand the picture, practise explaining it naturally, then use the client's answers to decide where the conversation should go." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🧠",
+                "color": "blue",
+                "title": "The learning flow",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Learn → Understand → Present → Ask → Connect**" },
+                  { "type": "paragraph", "text": "Start with the idea. The product comes later." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "💬",
+                "color": "yellow",
+                "title": "A simple rule",
+                "blocks": [
+                  { "type": "paragraph", "text": "A concept is not a speech you perform at someone. Show the idea, ask a question, then let the client help shape the conversation." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "🌿 Start Here" },
+        { "type": "paragraph", "text": "If you are learning concept selling for the first time, start with these three. They are simple, broad and easy to practise before moving into more specialised concepts." },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🌍",
+                "color": "gray",
+                "title": "1. Circle of Life",
+                "blocks": [
+                  { "type": "paragraph", "text": "A broad way to open a financial-planning conversation and understand what the client's income is supporting." },
+                  { "type": "paragraph", "text": "[Circle Of Life](#concept/circle-of-life)" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🏥",
+                "color": "gray",
+                "title": "2. Medical Protection",
+                "blocks": [
+                  { "type": "paragraph", "text": "A simple way to explain why medical protection is not only about paying hospital bills. It is also about protecting savings." },
+                  { "type": "paragraph", "text": "[Medical Protection](#concept/medical-protection)" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "💰",
+                "color": "gray",
+                "title": "3. Emergency Fund vs Insurance",
+                "blocks": [
+                  { "type": "paragraph", "text": "Helps a client see that savings and protection have different jobs." },
+                  { "type": "paragraph", "text": "[Emergency Fund Vs Insurance](#concept/emergency-fund-vs-insurance)" }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "Where to go after that",
+          "blocks": [
+            { "type": "paragraph", "text": "**Family & income conversations**" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "[Father's Concept](#concept/fathers-concept)",
+                "[Debt Cancellation](#concept/debt-cancellation)",
+                "[L.I.F.E. - Four Needs](#concept/life-four-needs)"
+              ]
+            },
+            { "type": "paragraph", "text": "**Retirement conversations**" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "[Roots & Trees](#concept/roots-and-trees)",
+                "[Technical Retirement Concept](#concept/technical-retirement)"
+              ]
+            },
+            { "type": "paragraph", "text": "**Education**" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "[Education Funding](#concept/education-funding)"
+              ]
+            },
+            { "type": "paragraph", "text": "**Advanced / wealth conversations**" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "[Flow of Water](#concept/flow-of-water)"
+              ]
+            },
+            { "type": "paragraph", "text": "You do not need to master every concept before using one. Start with a few that feel natural to you and get good at those first." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🎥 Concept Demonstrations & Training" },
+        { "type": "paragraph", "text": "These videos are here to help you **see how concept selling sounds and feels in a real presentation**. Watch for how the presenter draws the idea, asks questions and connects the concept to the client's situation." },
+        {
+          "type": "columns",
+          "items": [
+            [{ "type": "video", "youtubeId": "y3o_ywnjthQ", "title": "Concept Selling Demo 1" }],
+            [{ "type": "video", "youtubeId": "VGMVA0W6EKQ", "title": "Concept Selling Demo 2" }],
+            [{ "type": "video", "youtubeId": "QvEzQPfmwkQ", "title": "Concept Selling Demo 3" }]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🎯",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "**When you watch a demonstration, do not try to copy every word.** Ask yourself: What is the idea? What did the presenter draw? What question made the client think? How would I explain the same idea in my own voice?" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "objection-handling",
+      "notionId": "89558ebd-2891-82de-892f-015e9035fb1b",
+      "slug": "objection-handling",
+      "title": "Objection Handling",
+      "status": "✅ Live",
+      "icon": "🛡️",
+      "order": 5,
+      "track": "Sales Skills",
+      "summary": "The LAER method (Listen, Acknowledge, Empathize, Recommend), 12 real objections, practice drills, and Human Tested Scripts.",
+      "nextSlug": "",
+      "blocks": [
+        { "type": "quote", "text": "**\"Treat objections as requests for further information.\"**", "author": "Brian Tracy" },
+        {
+          "type": "callout",
+          "icon": "💡",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**You do not need the perfect comeback.** When a client hesitates, slow down and understand what is bothering them first. Your job is to help them feel heard, make the concern clearer, and guide them toward the next sensible step." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "1. Learn the Method - LAER" },
+        {
+          "type": "callout",
+          "icon": "🧠",
+          "color": "blue",
+          "blocks": [
+            { "type": "paragraph", "text": "Use **LAER** whenever a prospect hesitates. If you are new, do not worry about saying everything perfectly. Focus on the order:" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**L - Listen:** Let them finish, then ask a simple question if you need to understand what they really mean.",
+                "**A - Acknowledge:** Let them know you heard them. A short \"I understand\" or \"That makes sense\" is often enough.",
+                "**E - Empathize:** Show that you can see why they feel that way. You are not agreeing with every fact; you are showing that their concern is reasonable to talk about.",
+                "**R - Recommend:** Once you understand the concern, suggest the next helpful step. That might be changing the case, explaining one point, reviewing existing coverage, arranging a follow-up, or sometimes not proceeding at all."
+              ]
+            }
+          ]
+        },
+        { "type": "heading", "level": 3, "text": "What LAER sounds like in real life" },
+        {
+          "type": "toggle",
+          "title": "Example - \"It's too expensive.\"",
+          "color": "gray",
+          "blocks": [
+            { "type": "paragraph", "text": "**Client:** \"It's too expensive.\"" },
+            { "type": "paragraph", "text": "**L - Listen**" },
+            { "type": "paragraph", "text": "Do not rush to defend the plan. First find out what \"expensive\" means to them." },
+            { "type": "quote", "text": "\"Is it more that the monthly amount is difficult right now, or that you're not sure the coverage is worth that amount?\"" },
+            { "type": "paragraph", "text": "**A - Acknowledge**" },
+            { "type": "quote", "text": "\"I understand.\"" },
+            { "type": "paragraph", "text": "**E - Empathize**" },
+            { "type": "quote", "text": "\"I wouldn't want you taking something that makes your monthly finances uncomfortable either.\"" },
+            { "type": "paragraph", "text": "**R - Recommend**" },
+            { "type": "paragraph", "text": "If it is a budget problem, suggest a more realistic case. If it is a value problem, go back to the need and explain only the part that is unclear." },
+            { "type": "quote", "text": "\"Let's work from an amount you can actually maintain and protect the most important need first.\"" }
+          ]
+        },
+        { "type": "heading", "level": 3, "text": "Before you recommend anything" },
+        {
+          "type": "callout",
+          "icon": "🎯",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "**A useful habit for new agents:** do not rush to answer the first sentence you hear. One objection can hide a few different concerns. Take a moment to understand which one you are actually dealing with, then use LAER to guide the conversation." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "2. Common Objections - Practise LAER" },
+        { "type": "paragraph", "text": "These are **examples to learn from**, not lines you must memorise. Read the thinking behind each one, practise it a few times, then say it in a way that sounds natural to you." },
+        { "type": "heading", "level": 2, "text": "💰 Budget & Value" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "💸 \"It's Too Expensive\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "Usually one of three things: a **budget problem**, a **value problem**, or the client is **comparing** your proposal with something else." },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "First find out what \"expensive\" means to them." },
+                  { "type": "quote", "text": "\"Is it more that the monthly amount is difficult right now, or that you're not sure the coverage is worth that amount?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"I understand.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"I wouldn't want you committing to something that makes your monthly finances uncomfortable either.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Let's work from what feels manageable and make sure we protect the most important need first.\"" },
+                  { "type": "paragraph", "text": "**➡️ WHAT TO DO NEXT**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "**Budget:** ask what monthly amount is realistic, then adjust the case while protecting the main need.",
+                      "**Value:** ask which part does not feel worth the contribution, then reconnect to the problem the client wanted solved.",
+                      "**Comparing:** ask what they are comparing it with and compare like-for-like benefits, not price alone."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "quote", "text": "\"It's only RM200.\"" },
+                  { "type": "paragraph", "text": "RM200 is never \"only\" RM200 when it comes from somebody else's wallet." },
+                  { "type": "paragraph", "text": "**🎭 PRACTISE**" },
+                  { "type": "paragraph", "text": "Client: \"RM250 a month? That's too expensive.\"" },
+                  { "type": "paragraph", "text": "Respond without defending the product immediately." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "💸 \"I Don't Have the Budget Right Now\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "This may be a genuine cash-flow problem, or protection may simply be lower on their priority list right now." },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "Try to understand whether this is a temporary cash-flow issue or there is simply no room in the budget right now." },
+                  { "type": "quote", "text": "\"Is this more of a temporary situation, or is your monthly budget already quite tight?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"Understood.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"I don't want the protection itself to create another financial problem for you.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Let's identify the biggest risk first. If there's something sensible within your budget, I'll show you. If there isn't, we can revisit it later.\"" },
+                  { "type": "paragraph", "text": "**➡️ WHAT TO DO NEXT**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Ask: **\"If you had a small amount available, which financial risk would worry you most?\"**",
+                      "Prioritise the largest risk.",
+                      "If something affordable works, show it.",
+                      "If there really is no room, agree on when to revisit."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "quote", "text": "\"You can't afford not to have Takaful.\"" },
+                  { "type": "paragraph", "text": "A real cash-flow problem is still a real cash-flow problem." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "💸 \"Can You Make It Cheaper?\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "They probably still want protection. The current design simply does not fit comfortably." },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "Find out what they want to reduce and what they still want to keep." },
+                  { "type": "quote", "text": "\"Which part matters most to you, and which part are you more flexible about?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"Can.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"There's no point giving you a plan that looks good on paper but becomes difficult to maintain every month.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Let's keep the most important protection first, then I'll show you what we can adjust to bring the contribution down.\"" },
+                  { "type": "paragraph", "text": "**➡️ WHAT TO DO NEXT**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Ask what matters most: medical bills, family protection, serious illness income, savings or another priority.",
+                      "Protect the main need first.",
+                      "Adjust coverage, riders, deductible, duration or contribution where appropriate.",
+                      "Explain clearly what changes when the contribution changes."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "quote", "text": "\"Okay, I'll just give you the cheapest plan.\"" },
+                  { "type": "paragraph", "text": "Cheap is not the same as suitable." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "⏳ Delay & Decision" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "🗓️ \"I Need to Think\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "Something is unresolved, or they genuinely need space. Your job is to find out **what they are actually thinking about**." },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "Do not treat \"think about it\" as rejection. Find out what still feels unclear." },
+                  { "type": "quote", "text": "\"What part do you mainly want to think about: the price, the benefits, or whether you need it at all?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"Of course.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"It's a financial commitment. I'd rather you be clear than rush it.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Let's clear up that one part first. After that, if you still want time, take the time you need and we'll follow up properly.\"" },
+                  { "type": "paragraph", "text": "**➡️ WHAT TO DO NEXT**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "**Price:** return to budget and value.",
+                      "**Benefits:** clarify what matters and what is unclear.",
+                      "**Need:** return to the problem they originally wanted solved.",
+                      "**Still vague:** ask, **\"What would you need to be clearer about before deciding?\"**"
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "quote", "text": "\"What is there to think about?\"" },
+                  { "type": "paragraph", "text": "Do not turn hesitation into confrontation." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🗓️ \"I Need More Time\" / \"I'll Do It Later\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "They may genuinely need time to read, compare, discuss or process. They may also agree protection matters but feel no urgency today." },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "Find out what \"later\" actually means." },
+                  { "type": "quote", "text": "\"Is there something you want to settle first, or do you just need more time to look through everything?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"No problem.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"I don't want you making a long-term financial commitment just because we're talking today.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Let's agree on a time that makes sense for you, and I'll follow up then instead of chasing you randomly.\"" },
+                  { "type": "paragraph", "text": "**➡️ WHAT TO DO NEXT**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "If there is a milestone, follow up after it.",
+                      "If they need time to review, agree on a specific follow-up date and time.",
+                      "If the issue is budget, solve affordability instead.",
+                      "If there is no urgency, ask what would need to happen before they would act."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "paragraph", "text": "Fake urgency, fear tactics, or repeated **\"Hi, any update?\"** messages." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "👥 \"I Need to Ask My Spouse\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "Their spouse may genuinely be part of the decision, or the client may not feel confident explaining the proposal alone." },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "Find out whether they want approval, a second opinion, or simply help explaining the plan." },
+                  { "type": "quote", "text": "\"What do you think your spouse will want to know first: the cost, the coverage, or why you're considering it?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"Makes sense.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"This affects both of you anyway, so it's reasonable that your spouse understands it too.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Let's include them in a short discussion so both of you can ask questions and decide with the same information.\"" },
+                  { "type": "paragraph", "text": "**➡️ WHAT TO DO NEXT**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Offer a short joint discussion.",
+                      "If the client wants to speak privately first, give them a simple summary they can explain.",
+                      "Help them identify the likely questions their spouse will ask."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "quote", "text": "\"It's your money. You don't need permission.\"" },
+                  { "type": "paragraph", "text": "Do not accidentally become the villain in somebody's marriage." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🛡️ Existing Coverage & Alternatives" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "⚖️ \"I Already Have Takaful\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "They believe the problem is already solved. They may be completely right. **Check before recommending anything else.**" },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "Find out what they already have before assuming there is a gap." },
+                  { "type": "quote", "text": "\"Do you know roughly what your current plan covers?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"Good actually.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"If what you already have is doing the job properly, there's no reason for me to replace it just for the sake of replacing it.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Let's review it first. If it already covers what you need, I'll tell you. If there's a gap, we only look at that gap.\"" },
+                  { "type": "paragraph", "text": "**➡️ WHAT TO DO NEXT**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Review relevant medical, death/TPD, CI, income protection and savings needs.",
+                      "If coverage is sufficient, acknowledge it.",
+                      "If gaps exist, discuss only those gaps."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "quote", "text": "\"Your old plan is probably outdated.\"" },
+                  { "type": "paragraph", "text": "Never attack coverage you have not reviewed." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🏢 \"My Company Already Covers Me\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "They see employer benefits as sufficient personal protection. The real question is what the company plan covers and how dependent it is on employment." },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "Find out what they know about the company benefits and whether they have checked the limits before." },
+                  { "type": "quote", "text": "\"Do you know what your company plan covers and what happens to it if you change jobs?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"That's a good benefit to have.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"I'd use company coverage too. There's no reason to ignore something your employer is already providing.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Let's use the company coverage as your first layer, then only look at anything you may still want personally.\"" },
+                  { "type": "paragraph", "text": "**➡️ WHAT TO DO NEXT**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Check medical limits and major benefits.",
+                      "Check risks that are not covered.",
+                      "Check what happens if they leave the company.",
+                      "Use employer protection as the first layer, then address genuine personal gaps."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "quote", "text": "\"Company insurance is useless.\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "🔍 \"I'm Comparing With Another Plan\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "Good. They are actively shopping. The job is not to \"win\"; it is to help them compare the things that actually matter." },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "Find out what attracted them to the other option." },
+                  { "type": "quote", "text": "\"What caught your attention most: the price, the benefits, the company, or something else?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"Good, you should compare.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"It's a long-term commitment. I'd compare too before deciding.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Let's compare the parts that matter to you side by side, so you can see which option actually fits you better.\"" },
+                  { "type": "paragraph", "text": "**➡️ WHAT TO DO NEXT**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Compare relevant benefits side-by-side.",
+                      "Compare what each contribution actually buys.",
+                      "Focus on the benefits the client cares about.",
+                      "If the other option genuinely suits them better, say so."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "quote", "text": "\"Our product is better.\"" },
+                  { "type": "paragraph", "text": "Better at what?" }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🤝 Trust & Confidence" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "🤨 \"I Don't Trust Insurance / Takaful\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "There is usually a story behind the distrust. Find the story before defending the industry." },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "Let them tell the story first. Do not jump in to defend the company or the industry." },
+                  { "type": "quote", "text": "\"Was it something you experienced yourself, or something that happened to someone you know?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"Fair enough.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"If I had a bad experience or saw someone close to me go through one, I'd be cautious too.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Let's go through what actually happened and I'll explain what I can clearly. I won't promise something I can't guarantee.\"" },
+                  { "type": "paragraph", "text": "**➡️ WHAT TO DO NEXT**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "**Claim problem:** understand what actually happened.",
+                      "**Agent problem:** acknowledge the service failure.",
+                      "**Terms or exclusions:** explain them clearly.",
+                      "Rebuild trust through transparency, not promises."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "quote", "text": "\"Great Eastern always pays.\"" },
+                  { "type": "paragraph", "text": "Never promise claim approval." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🌱 \"I'm Young and Healthy\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "They see protection as something for older or sick people, so they feel little urgency." },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "Find out why they feel waiting makes more sense." },
+                  { "type": "quote", "text": "\"What makes you feel it would be better to wait for now?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"Fair point.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"And hopefully you stay healthy for a very long time.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Since you're healthy now, let's look at what protection could make sense while you still have more options. We can keep it simple and work from what fits your budget.\"" },
+                  { "type": "paragraph", "text": "**➡️ WHAT TO DO NEXT**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "If there is no urgency, discuss insurability and future options.",
+                      "If budget is the problem, consider starting smaller.",
+                      "If they do not see the risk, ask which financial risk would hurt most if it happened.",
+                      "Keep the discussion practical rather than frightening."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "quote", "text": "\"Young people get cancer too.\"" },
+                  { "type": "paragraph", "text": "True statement. Terrible sales conversation." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "📄 \"Just Send Me the Quotation\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 WHAT MAY BE GOING ON**" },
+                  { "type": "paragraph", "text": "This could be genuine interest, or an easy way to end the conversation. Do not let a PDF become the salesperson." },
+                  { "type": "paragraph", "text": "**L - LISTEN**" },
+                  { "type": "paragraph", "text": "Notice whether they genuinely want something to review or are trying to end the conversation politely." },
+                  { "type": "quote", "text": "\"Sure. Before I send it, what are you mainly going to look at later: the price or the benefits?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE**" },
+                  { "type": "quote", "text": "\"Sure.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE**" },
+                  { "type": "quote", "text": "\"A quotation can be a lot to look at when you don't know which parts matter.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND**" },
+                  { "type": "quote", "text": "\"Let me point out the three things to focus on first, then I'll send it to you and we can review any questions afterwards.\"" },
+                  { "type": "paragraph", "text": "Highlight only:" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "What problem the plan solves.",
+                      "Main coverage amount.",
+                      "Contribution."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "Then ask:" },
+                  { "type": "quote", "text": "\"When you look at it later, are you mainly going to compare the price or the benefits?\"" },
+                  { "type": "paragraph", "text": "Agree on a specific follow-up time." },
+                  { "type": "paragraph", "text": "🚫 **WATCH OUT FOR**" },
+                  { "type": "paragraph", "text": "Sending a long PDF with no explanation and hoping the quotation somehow closes itself." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "3. Practice Lab" },
+        {
+          "type": "callout",
+          "icon": "🎭",
+          "color": "gray",
+          "blocks": [
+            { "type": "paragraph", "text": "**How to practise:** You do not have to sound polished yet. Read the client line, try your own LAER response out loud, then open the suggested direction. The goal is to get comfortable with the flow: listen first, acknowledge the concern, show empathy, then recommend a helpful next step." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "Scenario 1 - Budget",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"Honestly, RM200 plus every month is too much for me.\"" },
+                  { "type": "paragraph", "text": "Before looking below, practise LAER out loud." },
+                  { "type": "paragraph", "text": "**Suggested direction:** Confirm whether this is genuine affordability, identify the largest protection need, then resize or defer rather than forcing the original case." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "Scenario 2 - Delay",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"Let me think about it first.\"" },
+                  { "type": "paragraph", "text": "Before looking below, practise LAER out loud." },
+                  { "type": "paragraph", "text": "**Suggested direction:** Acknowledge the need for time, then clarify what they need to think about before agreeing on the next step." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "Scenario 3 - Existing Coverage",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"I already have insurance from another company.\"" },
+                  { "type": "paragraph", "text": "Before looking below, practise LAER out loud." },
+                  { "type": "paragraph", "text": "**Suggested direction:** Treat existing protection as an asset, not an enemy. Review it first. Recommend only if there is a genuine gap." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "Scenario 4 - Trust",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"Insurance companies always find a way not to pay.\"" },
+                  { "type": "paragraph", "text": "Before looking below, practise LAER out loud." },
+                  { "type": "paragraph", "text": "**Suggested direction:** Do not defend the industry immediately. Find the experience behind the statement, then respond to what actually happened." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "4. Resources & Additional References" },
+        {
+          "type": "callout",
+          "icon": "🧪",
+          "color": "yellow",
+          "title": "Human Tested Scripts",
+          "blocks": [
+            { "type": "paragraph", "text": "These are kept here as **extra references** because they have been used in real sales situations. Some are much more assertive than the LAER examples above, and some came from sales settings outside Takaful." },
+            { "type": "paragraph", "text": "You do not need to copy them word for word. Look at **what the salesperson is trying to do**, keep the useful idea, and adapt it to your own style, the client in front of you, and proper Takaful conduct. For day-to-day use, LAER is still the main method we want you to build first." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "💸 Human Tested - It's Too Expensive",
+                "blocks": [
+                  { "type": "heading", "level": 3, "text": "Route 1" },
+                  { "type": "paragraph", "text": "**Client:** \"It's too expensive.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"I agree. This won't be the first or last time you've bought something that was too expensive. Would I be right in saying that?\"" },
+                  { "type": "paragraph", "text": "**Client:** \"It's still too expensive.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Sir, is the peace of mind, convenience, revenue, appearance of your new **____** less important than **____**?\"" },
+                  { "type": "divider" },
+                  { "type": "heading", "level": 3, "text": "Route 2" },
+                  { "type": "paragraph", "text": "**Client:** \"It's too expensive.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"What figure would work for you?\"" },
+                  { "type": "paragraph", "text": "**Client:** \"0.05.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Sir, what's the old figure minus the new figure divided by 365?\"" },
+                  { "type": "paragraph", "text": "Then:" },
+                  { "type": "paragraph", "text": "\"The truth is, this investment gives you peace of mind, convenience, revenue, appearance, etc., and the difference really is only __ a day. If you genuinely need that money, then we should put up a sign together and go beg on the street, am I right?\"" },
+                  { "type": "divider" },
+                  { "type": "heading", "level": 3, "text": "Route 3" },
+                  { "type": "paragraph", "text": "**Client:** \"It's too expensive.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Sir, when was the last time you bought something for your self, business, family and could say you invested in something you could really enjoy? Let me ask you, does this not meet all your other needs, apart from the price?\"" },
+                  { "type": "paragraph", "text": "**Client:** \"It's still too expensive.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Better to live rich than die rich. When was the last time you made an investment of this size?\"" },
+                  { "type": "divider" },
+                  { "type": "heading", "level": 3, "text": "Route 4" },
+                  { "type": "paragraph", "text": "**Client:** \"IT'S TOO EXPENSIVE.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"I understand, sir, and that's my fault. The product I'm showing you is a quality product that fits your needs exactly. However, both we and our competitors also carry cheaper products that are more basic. May I show them to you?\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🔄 Human Tested - I'm Good With My Current Provider",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"I'm good with my current provider.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"I understand. Information is free, though. What time could we meet so I can get five minutes to give you some more information? It can only help you, no matter who you decide to go with.\"" },
+                  { "type": "paragraph", "text": "**Client:** \"No, I really am good.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"I understand. Which provider are you using?\"" },
+                  { "type": "paragraph", "text": "**Client:** \"I really AM good!\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"I understand. Just let me ask you, which provider are you using?\"" },
+                  { "type": "paragraph", "text": "**Client:** \"Enron.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Great. Our services complement theirs perfectly. In fact, their product is so affordable that a lot of people decide to keep it and use ours as well, and see an average x% extra return. Which day are you most available, Monday, Thursday, or Friday?\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🕐 Human Tested - I'm Going to Wait",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"I'm going to wait.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Sure, that's probably the right decision. How long, 3 to 5 days or 3 to 5 weeks?\"" },
+                  { "type": "paragraph", "text": "**Client:** \"Oh, 3 days is fine.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"The truth is, no matter how long you wait, you'll still be answering the same three questions. If you're anything like my other customers who've waited on this decision before, can I share those three questions with you?\"" },
+                  {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                      "\"Is this the right product?\"",
+                      "\"Can you afford it?\"",
+                      "\"Am I the kind of person you want to do business with?\""
+                    ]
+                  },
+                  { "type": "paragraph", "text": "**Client:** \"I'm still going to wait.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Sir, the truth is, the fact that this product does list all benefits as fast as you can will not change no matter how long you wait. You'll just take longer to enjoy those benefits.\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🚫 Human Tested - I'm Not Interested",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"I'm not interested.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Of course you're not interested. In fact, I wouldn't know why you should be because I haven't given you any information yet. Information is free. Which day next week are you most available for me to get 5 to 10 minutes to bring you some information? If I don't have your attention by then, I'll show myself out.\"" },
+                  { "type": "paragraph", "text": "**Client:** \"No, I'm really not interested!\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"I understand. If you're still not interested at the end of my presentation, after I've shown you how you can improve X by X%, then that will have been my fault and not yours, wouldn't it?\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "👥 Human Tested - I Need to Talk to My Boss / Wife / Someone Else",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"I need to talk to my boss/wife/puppy.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"I understand. What do you think they would say no to?\"" },
+                  { "type": "paragraph", "text": "**Client:** \"Oh, I don't know. Just out of respect.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Sir, if your boss is anything like mine, we keep each other informed. He probably already knows you're here and that you've been looking at this. Do you have that kind of working relationship?\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🗣️ Human Tested - That's Just Sales Talk",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"That's just sales talk.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Yes. I'm a salesman. That doesn't change the fact that X, Y and Z are true, does it?\"" },
+                  { "type": "paragraph", "text": "**What to study:** Do not defensively pretend you are not selling. Separate your role from the factual merits of the recommendation, then return to facts the client can verify." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🧩 Human Tested - I'll Just Use What I Have",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"I'll just use what I have.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Sir, I understand. I'd do the same thing if I didn't know about gaps in what they have. Are those areas of coverage important to you?\"" },
+                  { "type": "paragraph", "text": "**Client:** \"No, they're very good. I have very good X.\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"They are good. They're terrific for their target customer, which is X. You can find that information on their website. But for you, X, Y and Z needs aren't covered. What could happen if you leave those areas uncovered?\"" },
+                  { "type": "paragraph", "text": "Then:" },
+                  { "type": "paragraph", "text": "\"So if I showed you a product that covered all those problems you just mentioned, and all you had to pay was a cancellation fee, am I right?\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "✋ Human Tested - Are You Pressuring Me?",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Client:** \"Are you pressuring me?\"" },
+                  { "type": "paragraph", "text": "**Agent:** \"Sir, if I was pressuring you, you wouldn't need to ask. Please don't confuse my clarity and belief in this particular product with pressure.\"" },
+                  { "type": "paragraph", "text": "**What to study:** The client is now reacting partly to your demeanor, not just the product. Lower the tension, distinguish confidence from coercion, and pay attention to their tone before continuing." }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "⚠️",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "**One last thing:** you are not trying to force every conversation into a yes. Sometimes the best result is a clearer yes, a clearer no, a smaller recommendation, a better follow-up, or simply finding out that the client is already well protected. Good objection handling helps both you and the client understand what should happen next." }
+          ]
+        }
+      ]
+    }
+  ]
+}

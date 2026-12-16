@@ -318,7 +318,8 @@ select {
   border-radius: 9px;
 }
 
-/* 4-Scheme Theme Switcher */
+/* 4-Scheme Theme Switcher & Language Switcher */
+.lang-switcher,
 .theme-switcher {
   display: inline-flex;
   align-items: center;
@@ -329,6 +330,29 @@ select {
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   box-shadow: var(--shadow-soft);
+}
+
+.lang-pill {
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: var(--ink-subtle);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+}
+
+.lang-pill:hover {
+  color: var(--ink);
+}
+
+.lang-pill.active {
+  background: var(--cta-bg);
+  color: var(--cta-ink);
 }
 
 .theme-pill {
@@ -386,6 +410,11 @@ select {
   top: 20px;
   right: 24px;
   z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
 .login-card {
@@ -765,7 +794,7 @@ select {
   color: var(--ink-subtle);
 }
 
-/* Main Column — Full-Width Responsive Estate */
+/* Main Column: Full-Width Responsive Estate */
 .main-wrap {
   flex: 1;
   margin-left: var(--sidebar-w);
@@ -1000,6 +1029,95 @@ select {
   font-weight: 600;
   font-size: 0.88rem;
   margin-top: 14px;
+}
+
+/* Welcome Video from Unit Manager Mushir */
+.welcome-video-block {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hairline);
+}
+
+.welcome-video-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.welcome-video-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.welcome-video-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.42rem;
+  font-weight: 500;
+  color: var(--ink);
+  margin: 0;
+}
+
+.welcome-video-placeholder {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-md);
+  background:
+    radial-gradient(circle at 20% 20%, var(--accent-soft), transparent 60%),
+    radial-gradient(circle at 85% 80%, var(--blue-soft), transparent 55%),
+    var(--surface-lift);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  gap: 12px;
+  border: 1px dashed var(--hairline-strong);
+}
+
+.welcome-video-play {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.welcome-video-placeholder strong {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.welcome-video-placeholder p {
+  margin: 0;
+  max-width: 46ch;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.welcome-video-collapsed-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  background: var(--surface-muted);
 }
 
 /* Open Editorial KPI Column (Clay.earth Right/Center Metrics) */
@@ -1832,6 +1950,9 @@ select {
   }
   .theme-pill-label {
     display: none;
+  }
+  .lang-pill {
+    padding: 5px 9px;
   }
   .hide-mobile {
     display: none;

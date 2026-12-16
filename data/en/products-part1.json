@@ -1,0 +1,3054 @@
+[
+  {
+    "id": "igreat-evo-evolusi",
+    "notionId": "3bf58ebd-2891-80fb-a0a8-ca78dcf98368",
+    "slug": "igreat-evo-evolusi",
+    "name": "i-Great Evo (Evolusi)",
+    "segment": "Medical",
+    "image": "./assets/notion/product-evo.png",
+    "summary": "High-limit medical protection (RM1.5M / RM2M OAL) built around The Great Journey guided clinic and hospital pathway, with a per-certificate-year deductible.",
+    "youtubeId": "R27Xb7LLb88",
+    "downloads": [
+      {
+        "label": "i-Great Evolusi Training Slides",
+        "url": "https://drive.google.com/file/d/1liDerX74MTuHu8HwpcSjU1EAXi2hWFlf/view?usp=sharing",
+        "note": "Use for product learning, rider explanations and internal revision."
+      },
+      {
+        "label": "Product Disclosure Sheet (PDS)",
+        "url": "https://drive.google.com/file/d/1peUlYKrJn8Kb49Rb6GyXwG0xHBff-vwH/view?usp=sharing",
+        "note": "Use when checking current product terms, benefits, exclusions, charges and rider details."
+      },
+      {
+        "label": "Product Brochure",
+        "url": "https://drive.google.com/file/d/1t-MXfG5l49cfhBqEqHFWCyVmDCTTAx8i/view?usp=sharing",
+        "note": "Use for a simplified overview of the product benefits and examples."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "i-Great Evo (i-Medi Evolusi) at a glance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Evo + i-Medi Evolusi Rider is a high-limit medical protection plan built around a guided healthcare pathway called **The Great Journey**. It rewards clients for following the recommended care pathway while still providing protection when serious hospital treatment is needed, subject to the rider terms."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Quick Specs"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Plan / Tier",
+          "Room & Board",
+          "Annual / Medical Limit",
+          "Deductible",
+          "Key Pathway / Structure"
+        ],
+        "rows": [
+          [
+            "**Plan 150**",
+            "RM150/day (20% no-claim increase every 5-year cycle, up to 5 times)",
+            "**RM1,500,000** Overall Annual Limit (no overall lifetime limit)",
+            "**RM500 | RM3,000 | RM20,000** (with retirement option), per rider certificate year",
+            "**The Great Journey** (guided clinic and hospital pathway; lower co-takaful when followed)"
+          ],
+          [
+            "**Plan 200**",
+            "RM200/day (RM200 -> RM240 -> RM280 -> up to RM400 after 5 increments)",
+            "**RM2,000,000** Overall Annual Limit (no overall lifetime limit)",
+            "**RM500 | RM3,000 | RM20,000** (with retirement option), per rider certificate year",
+            "**The Great Journey** (guided clinic and hospital pathway; lower co-takaful when followed)"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "What i-Medi Evolusi is",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Medi Evolusi Rider is a medical rider that can be attached to **i-Great Evo**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Its biggest difference from MediShield is that Evolusi is designed around **The Great Journey**, a network and care pathway involving selected clinics and hospitals."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Instead of treating hospital admission as the first step whenever someone feels unwell, the idea is:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Feel unwell -> visit a Great Journey clinic -> get assessed -> treat early if possible -> hospital referral if medically needed**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Following this pathway can reduce the amount the client needs to co-pay."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "green",
+              "title": "Best For",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Consider Evolusi for clients who:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Want a **higher annual medical limit**",
+                    "Are concerned about large private hospital bills",
+                    "Are comfortable using participating clinics and hospitals where practical",
+                    "Want predictable deductible exposure across the year",
+                    "Want selected outpatient illnesses covered before hospitalisation",
+                    "Want a medical plan designed around controlling long-term medical costs",
+                    "Can accept some rules around where and how non-emergency treatment should begin"
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "\"I don't mind following the proper process. I just want strong coverage when something serious happens.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "🛡️ Key Benefits & Features"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Tip:** Sections marked with ▸ can be clicked or expanded for more details, sales explanations and agent tips."
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🏥 High Overall Annual Limit",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Evolusi provides:"
+                },
+                {
+                  "type": "table",
+                  "headers": ["Plan", "Room & Board", "Overall Annual Limit"],
+                  "rows": [
+                    ["**Plan 150**", "RM150/day", "**RM1,500,000**"],
+                    ["**Plan 200**", "RM200/day", "**RM2,000,000**"]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "There is **no overall lifetime limit** stated in the product training material."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Unlike MediShield, Evolusi does not use the same Overall Medical Limit structure before moving into co-takaful."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "💰 Deductible Per Rider Certificate Year",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "One of Evolusi's biggest differences is how the deductible works."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "With Evolusi, the deductible is applied **per rider certificate year**, rather than separately for every disability."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Available options include: **RM500 | RM3,000 | RM20,000 with retirement option**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This means that once the applicable deductible amount has been reached for that rider certificate year, the client does not keep paying a fresh deductible every time another eligible claim occurs within that same year."
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Simple Example"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Client chooses **RM500 deductible per year**. First eligible claim: client pays RM500 deductible. Later in the same rider certificate year, another eligible hospitalisation happens. The client does **not automatically start another RM500 deductible simply because it is another illness**. Claims remain subject to the rider's terms and conditions."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🩺 Selected Outpatient Treatment",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Evolusi expands outpatient treatment for selected conditions, including:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Dengue Fever",
+                    "Zika Virus",
+                    "Chikungunya Fever",
+                    "Influenza A",
+                    "Influenza B",
+                    "Hand, Foot and Mouth Disease",
+                    "Bronchitis",
+                    "Pneumonia",
+                    "Acute Gastroenteritis*",
+                    "Acute Bronchiolitis*",
+                    "Acute Sinusitis*",
+                    "Acute Tonsillitis*"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The training material states that these conditions may be reviewed, added or removed from time to time."
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Why this matters"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The client may be able to receive treatment **before hospital admission becomes necessary**."
+                },
+                {
+                  "type": "quote",
+                  "text": "Instead of: Sick -> wait until worse -> hospital. The intended flow is: Sick -> clinic -> early treatment -> hospital only if medically necessary."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧭 The Great Journey",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Great Journey is a healthcare pathway using selected clinics and hospitals that work with GETB's cost-containment approach."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For non-emergency cases, clients are encouraged to:"
+                },
+                {
+                  "type": "list",
+                  "ordered": true,
+                  "items": [
+                    "Visit a clinic listed under The Great Journey.",
+                    "Get assessed and treated.",
+                    "If hospitalisation is medically necessary, obtain referral to a hospital listed under The Great Journey."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The purpose is to encourage appropriate treatment while keeping healthcare costs more sustainable."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧓 RM20,000 Deductible With Retirement Option",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For eligible clients entering at age 50 next birthday or younger, Evolusi offers an optional **RM20,000 deductible with retirement feature**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Before the rider certificate anniversary where the Person Covered reaches age 60 next birthday, the deductible is automatically reduced to **RM500**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The training material states there is **no change in contribution simply because the deductible transitions to RM500 at that point**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This option is intended for clients who can self-fund more medical expenses while working but want a lower deductible approaching retirement."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🔄 Lower Co-Takaful When Following The Great Journey",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For eligible outpatient treatment at a **Great Journey clinic**: **5% co-takaful applies, up to RM500 per rider certificate year.**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For eligible outpatient treatment at a clinic **outside The Great Journey**: **20% co-takaful applies.**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If non-emergency hospital admission does not follow The Great Journey pathway, an additional **20% co-takaful, capped at RM20,000 per rider certificate year** may apply to the hospital claim, net of deductible."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🚨 Emergency Treatment Is Different",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "If it is a genuine emergency, the client should **seek treatment immediately**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The training material states that for qualifying emergency treatment:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "The client may go directly to a hospital.",
+                    "Deductible and co-takaful may be waived."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Examples provided include:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Heart attack",
+                    "Stroke or loss of consciousness",
+                    "Severe head trauma",
+                    "Uncontrolled bleeding",
+                    "Acute appendicitis requiring emergency surgery",
+                    "Serious breathing or airway obstruction"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Whether a case qualifies as an emergency is subject to the doctor's assessment."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🛡️ Broader Deductible Waiver",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The deductible may also be waived for eligible:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Emergency treatment",
+                    "Outpatient follow-up treatment arising from cancer",
+                    "Outpatient kidney dialysis treatment",
+                    "Treatment at Government Healthcare Facilities"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Terms and conditions apply."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📈 Room & Board Can Increase",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Room & Board can increase by **20% after each completed 5-year cycle**, subject to the applicable no-claim conditions."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The training example shows: **RM200 -> RM240 -> RM280 -> continues increasing -> up to RM400**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The increase can occur up to **5 times from the initial Room & Board**."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How To Position Evo (Evolusi)"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Core Idea",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Don't open with:** \"This medical card gives you RM2 million annual limit.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Medical cards are changing because medical costs keep rising. Evolusi gives you a much bigger annual medical limit, but in return there's a preferred way to use the healthcare system so costs don't keep going crazy.\""
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "💬 Client Wants Strong Medical Protection",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"If your concern is a major hospital bill, the main strength here is the annual limit. Depending on the plan, you're looking at RM1.5 million or RM2 million per year.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then explain the deductible and care pathway."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "💰 Client Has Strong Emergency Savings",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Consider the higher deductible:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Since you already have cash reserves, we could look at using your savings for the smaller first layer and let the Takaful handle the very large hospital risk.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Do not recommend RM20,000 simply because it produces a cheaper quotation. The client must genuinely be able to handle RM20,000."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "🧭 Client Is Worried About The Great Journey",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Don't pretend the pathway doesn't exist."
+                },
+                {
+                  "type": "quote",
+                  "text": "\"The trade-off is that for normal non-emergency treatment, GETB wants you to follow its clinic and hospital pathway. If you follow it, your co-payment is lower. If you choose not to follow it, you're still covered subject to the terms, but you may have additional co-takaful.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then ask: *\"Would having that process bother you, or are you okay following the panel pathway if it helps keep the plan more affordable?\"*"
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🗣️ Simple Client Explanation",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "\"Evolusi is basically a medical card with a high annual limit, up to RM1.5 million or RM2 million depending on the plan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The main difference is something called The Great Journey. If you're sick and it's not an emergency, you normally start with one of their participating clinics. If you need hospital treatment, they'll refer you into the participating hospital network."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If you follow that pathway, your co-payment is lower. If there's a genuine emergency, don't waste time looking for a clinic, go straight to the hospital."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Another useful part is the deductible. Instead of paying a new deductible for every different illness, Evolusi applies it across the rider certificate year.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Sales Tools"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🧩 Recommended Concepts",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "These Concept Selling lessons fit Evolusi conversations best:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "[Medical Protection](#concept/medical-protection) : protecting savings from medical costs",
+                    "[Emergency Fund Vs Insurance](#concept/emergency-fund-vs-insurance) : separating emergency savings from large medical risk",
+                    "[Circle Of Life](#concept/circle-of-life) : opening the broader financial-planning conversation"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧮 Useful Case Examples",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Client who wants a high annual medical limit and is comfortable following the Great Journey pathway",
+                    "Working adult comparing RM500 and RM3,000 deductible options",
+                    "Client with strong emergency savings considering the higher-deductible structure",
+                    "Existing medical-card client wanting stronger protection for major hospital bills",
+                    "Client worried about the Great Journey and wanting to understand the trade-off before deciding"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🎭 Conversation Practice Ideas",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "\"Why do I have to follow the Great Journey?\"",
+                    "\"What happens if I go to a hospital outside the pathway?\"",
+                    "\"Which deductible should I choose?\"",
+                    "\"I already have a company medical card.\"",
+                    "Follow-up after explaining co-takaful and the care pathway"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common Objections"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Use these as conversation guides, not scripts to memorise word-for-word.**"
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Why must I follow The Great Journey?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may mean:** \"I don't want an insurance company controlling which doctor I can see.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"That's fair. The idea isn't to stop you from getting treatment. The pathway is there mainly to control unnecessary medical costs and keep the medical plan more sustainable. You can still seek treatment outside the pathway, but additional co-takaful may apply for non-emergency cases.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"For normal treatment, would you be okay starting with a participating clinic if it reduces your out-of-pocket cost?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Avoid saying:** \"You must always go to their hospital.\" That is misleading, especially for emergencies."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“What if I have an emergency?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Emergency is different. If it's genuinely serious, you go straight for treatment. The training guidelines specifically allow direct emergency hospital treatment, with the relevant co-payments waived subject to the doctor's assessment.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Your concern is mainly whether you'll still be covered if there's no time to follow the normal referral process, right?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“RM20,000 deductible is crazy.”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may mean:** \"I cannot suddenly produce RM20,000.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Then we shouldn't choose RM20,000. That option only makes sense for someone who can comfortably handle that amount from savings or existing benefits.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then show RM500 or RM3,000."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Avoid saying:** \"But your monthly contribution is much cheaper.\" Cheap contribution does not fix an unaffordable claim-time deductible."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Why do I still pay 5% at the clinic?”",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"For the selected outpatient conditions, there's a small co-takaful. If you use a Great Journey clinic, it's 5%, capped at RM500 per rider certificate year. The idea is that GETB covers most of the eligible treatment while still sharing a small part of the cost with the client.\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Is MediShield better or Evolusi better?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Neither is automatically better. They work differently. Evolusi gives you a much larger annual limit and uses The Great Journey. MediShield gives you more flexibility around its medical-limit structure and doesn't use The Great Journey in the same way.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then compare based on the client's needs instead of declaring a winner."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Important Rules & Comparison"
+      },
+      {
+        "type": "toggle",
+        "color": "purple",
+        "title": "⚖️ Evolusi vs MediShield: Quick Agent Guide",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": ["Feature", "Evolusi", "MediShield"],
+            "rows": [
+              ["Medical structure", "Overall Annual Limit", "Overall Medical Limit + co-takaful beyond OML"],
+              ["Limit", "RM1.5m / RM2m OAL", "RM100k / RM200k / RM250k OML (2026 new business: RM100k Plan 150)"],
+              ["R&B", "RM150 / RM200", "RM150 / RM200 / RM300 (2026 new business: RM150)"],
+              ["Deductible", "RM500 / RM3k / RM20k*", "RM500 / RM1k / RM2k / RM5k*"],
+              ["Deductible applies", "Per rider certificate year", "Per disability"],
+              ["Great Journey", "**Yes**", "No"],
+              ["Selected outpatient illnesses", "Wider list", "Mainly dengue under primary rider"],
+              ["Booster", "Not applicable", "Shield Booster available (historical; no longer in 2026 new business)"],
+              ["Main strength", "High annual limit + structured care", "More traditional flexible medical setup"]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "*Subject to eligibility and plan conditions."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "CONTINUE LEARNING",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) : practise Medical Protection and Emergency Fund vs Insurance.",
+              "[Objection Handling](#module/objection-handling) : practise questions about price, deductibles, co-takaful and existing coverage.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) : practise starting and moving medical conversations forward."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-evo-medishield",
+    "notionId": "3bf58ebd-2891-802c-97b8-f1724c8729c8",
+    "slug": "igreat-evo-medishield",
+    "name": "i-Great Evo (MediShield)",
+    "segment": "Medical",
+    "image": "./assets/notion/product-evo.png",
+    "summary": "Core flexible medical protection (2026 Plan 150: RM150 R&B, RM100,000 OML + 20% co-takaful beyond OML) with deductible options and no mandatory clinic pathway.",
+    "youtubeId": "",
+    "downloads": [
+      {
+        "label": "i-Great Evo Training Slides",
+        "url": "https://drive.google.com/file/d/1yKKCSGOsb0hRdfok5mAQGW1Z9lhkvTol/view?usp=sharing",
+        "note": "Use for product learning, rider explanations and internal revision."
+      },
+      {
+        "label": "Product Disclosure Sheet (PDS)",
+        "url": "https://drive.google.com/file/d/1KWmwKI9Gk39DIvimw4J2HU78U0yulLng/view?usp=sharing",
+        "note": "Use when checking current product terms, benefits, exclusions, charges and rider details."
+      },
+      {
+        "label": "Product Brochure",
+        "url": "https://drive.google.com/file/d/1nCeDtAHTx55QfsHt5QO6oswcBuw2SNXZ/view?usp=sharing",
+        "note": "Use for a simplified overview of the product benefits and examples."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "i-Great Evo (MediShield) at a glance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Evo (MediShield) helps cover eligible hospitalisation, surgery and selected outpatient medical expenses. Under the current 2026 structure, MediShield is the more basic medical option with **Plan 150**, **RM150 Room & Board** and **RM100,000 Overall Medical Limit (OML)**. The client can still choose a deductible to balance contribution and claim-time out-of-pocket cost."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "📚",
+        "color": "yellow",
+        "title": "Product Training Note",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**There isn't a dedicated MediShield training video embedded here yet.** For now, use the MediShield training slides above as your main lesson. Start by understanding what the rider is for, how the deductible works, and how to explain the trade-off between monthly contribution and what the client may need to pay themselves."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Quick Specs"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Plan / Tier",
+          "Room & Board",
+          "Annual / Medical Limit",
+          "Deductible",
+          "Key Pathway / Structure"
+        ],
+        "rows": [
+          [
+            "**Plan 150** (2026 New Business Structure)",
+            "RM150/day (20% no-claim increase every 5 yrs, up to 5 increments, max RM300)",
+            "**RM100,000 Overall Medical Limit (OML)** (grows 10% every 2 claim-free yrs up to RM300,000; 20% co-takaful beyond OML; no overall lifetime limit)",
+            "**RM500 | RM1,000 | RM2,000 | RM5,000** (per disability; level or step-up contribution structure where applicable; RM5,000 has plan restrictions)",
+            "**No mandatory Great Journey pathway** (traditional medical card structure)"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "What i-Medi Shield is",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Medi Shield Rider is a **medical rider that can be attached to i-Great Evo**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "It is designed to help pay eligible medical expenses such as hospitalisation, surgery, specialist treatment and selected outpatient treatments."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Under the current 2026 structure, the rider is offered as **Plan 150** with:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**RM150 Room & Board**",
+                    "**RM100,000 Overall Medical Limit (OML)**",
+                    "Deductible options of **RM500 | RM1,000 | RM2,000 | RM5,000** for the level-contribution rider, subject to plan rules",
+                    "Level or Step Up contribution structure where applicable"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The previous Plan 200 / Plan 300 choices and **i-Medi Shield Booster Rider are no longer part of the current new-business structure**. Always check the latest PDS and MPOS before presenting an existing client's options."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "green",
+              "title": "Best For",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Consider i-Medi Shield for clients who:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Want a personal medical card instead of relying only on employer coverage.",
+                    "Want private hospital protection.",
+                    "Want some control over their monthly contribution by choosing a deductible.",
+                    "Already have some medical protection but want additional coverage.",
+                    "Are comfortable paying part of a hospital bill themselves in exchange for a lower contribution.",
+                    "Want medical protection that can grow over time if claim conditions are met."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A **higher deductible** may also suit clients who already have company medical coverage and mainly want personal protection for larger hospital bills."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "🛡️ Key Benefits & Features"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Tip:** Sections marked with ▸ can be clicked or expanded for more details, sales explanations and agent tips."
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🏥 Hospital & Surgical Protection",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The rider covers eligible hospitalisation expenses including:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Hospital Room & Board",
+                    "Intensive Care Unit",
+                    "Hospital supplies and services",
+                    "Surgical fees",
+                    "Operating theatre",
+                    "Anaesthetist fees",
+                    "In-hospital physician visits"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Benefits are subject to the rider's terms, medical limits and deductible."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "💰 Flexible Deductible",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Available deductible options include: **RM500 | RM1,000 | RM2,000 | RM5,000**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A higher deductible generally allows the client to take on more of the initial medical cost themselves while reducing the contribution required for the rider."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The RM5,000 deductible has plan restrictions and is not available for every configuration."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📈 Room & Board Can Increase",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The initial Room & Board can increase by **20% every 5 certificate years**, subject to the rider's no-claim conditions."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The current brochure states that this can increase up to **5 increments from the initial amount**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Current Plan 150 example: **RM150 -> RM180 -> RM210 -> continues increasing subject to conditions, up to RM300**."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📊 Overall Medical Limit Can Increase",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The initial Overall Medical Limit can increase by **10% every 2 certificate years**, subject to the applicable no-claim conditions."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The current Plan 150 starts with **RM100,000 OML**. The OML can increase by 10% of the initial OML every 2 certificate years, subject to the applicable no-claim conditions, up to a maximum **RM300,000 OML** under the current brochure."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🛡️ Protection Beyond the OML",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The rider does not simply stop once the OML is reached."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For eligible claims exceeding the OML:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Client pays **20% co-takaful**",
+                    "GETB pays the remaining eligible portion"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This is subject to the terms and conditions of the rider."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "♾️ No Overall Lifetime Limit",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The benefit schedule states that there is **no overall lifetime limit**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "However, agents should not describe the medical card as simply \"unlimited\" because the OML and co-takaful structure still affect how claims are paid."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🩺 Selected Outpatient Benefits",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The rider also includes eligible benefits such as:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Pre-hospitalisation diagnostic tests",
+                    "Pre-hospitalisation specialist consultation",
+                    "Post-hospitalisation treatment",
+                    "Day surgery",
+                    "Outpatient cancer treatment",
+                    "Outpatient kidney dialysis",
+                    "Outpatient dengue treatment",
+                    "Emergency accidental outpatient treatment"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📱 Other Useful Benefits",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Depending on the plan, benefits also include:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "e-Medical Card",
+                    "Teleconsultation with a GP",
+                    "Daily cash allowance at Malaysian Government Hospitals",
+                    "Daily Guardian Benefit for eligible child hospitalisation",
+                    "Supreme Assist",
+                    "Executive Second Opinion"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How To Position Evo (MediShield)"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Core Idea",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**The main purpose of this plan is simple: if you need private hospital treatment, you don't want your savings to suddenly become your hospital fund.**"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Don't start with:** \"This medical card has RM100,000 OML, RM150 Room & Board, RM1,000 deductible...\" That sounds like someone reading a price list. **Start with the client's problem.**"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "💬 Client has no medical card",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"The main purpose of this plan is simple: if you need private hospital treatment, you don't want your savings to suddenly become your hospital fund.\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🏢 Client has company medical coverage",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Your company card can handle the smaller or first layer of medical expenses while this becomes your personal backup, especially because company coverage normally depends on you staying with that employer.\""
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "💰 Client says medical card is expensive",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"We don't necessarily have to reduce your protection immediately. One thing we can adjust is the deductible. If you're comfortable paying a bit more yourself during admission, we may be able to bring the contribution down.\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🪙 Client wants the cheapest possible plan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Don't automatically choose the cheapest option."
+                },
+                {
+                  "type": "quote",
+                  "text": "Ask: \"Are you looking for the lowest monthly payment, or the lowest amount you would need to pay yourself when something happens?\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "green",
+        "title": "🗣️ Simple Client Explanation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "\"MediShield is our straightforward personal medical card attached to i-Great Evo. Under the current Plan 150 structure, you start with RM150 Room & Board and RM100,000 Overall Medical Limit, and both can grow over time if there are no claims."
+          },
+          {
+            "type": "paragraph",
+            "text": "Unlike Evolusi, it does not require you to follow The Great Journey clinic pathway. And if a serious bill goes beyond the RM100,000 OML, coverage doesn't simply stop, though the excess enters a 20% co-takaful arrangement."
+          },
+          {
+            "type": "paragraph",
+            "text": "You also choose a deductible from RM500 up to RM5,000 so you can balance monthly contribution with what you're comfortable paying at admission.\""
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Sales Tools"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🧩 Recommended Concepts",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "These are the Concept Selling lessons that fit medical-card conversations best:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "[Medical Protection](#concept/medical-protection) : protecting savings from medical costs",
+                    "[Emergency Fund Vs Insurance](#concept/emergency-fund-vs-insurance) : when a client says they can use savings",
+                    "[Circle Of Life](#concept/circle-of-life) : opening the bigger financial-planning conversation"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧮 Useful Case Examples",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Young working adult choosing a first personal medical card",
+                    "Employee using company medical coverage as the first layer with a higher personal deductible",
+                    "Client comparing a lower deductible against a lower monthly contribution",
+                    "Existing client reviewing whether the current annual limit is still enough",
+                    "Family wanting personal medical protection instead of relying only on employer benefits"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🎭 Conversation Practice Ideas",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "\"I already have a company medical card.\"",
+                    "\"The monthly contribution is too expensive.\"",
+                    "\"Which deductible should I choose?\"",
+                    "Existing medical-coverage review",
+                    "Follow-up after sending a medical quotation"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common Objections"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Use these as conversation guides, not scripts to memorise word-for-word.**"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Why do I still need to pay a deductible?”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "\"I thought insurance was supposed to pay everything.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Natural response:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Fair question. The deductible is basically the portion you're agreeing to handle yourself. In return, it helps us structure the medical coverage at a different contribution level.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Follow-up:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Would you prefer paying a little more monthly for a smaller deductible, or saving monthly and keeping some money aside for the deductible?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Avoid saying:** \"Don't worry, it's only RM1,000.\" RM1,000 may be small to the agent. It may not be small to the client."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“RM100,000 medical limit sounds low.”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**What they may mean:** \"Can this handle a serious hospital bill?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Natural response:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"That's a fair concern. The current Plan 150 starts with RM100,000 Overall Medical Limit. Eligible claims above the OML do not simply stop, but the excess moves into a 20% co-takaful arrangement, so the client can still have meaningful out-of-pocket exposure on a very large bill.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then compare honestly against Evolusi or Signature if the client wants a larger annual medical buffer."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“I already have a company medical card.”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Natural response:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"That's actually useful. The question is whether you want your entire medical protection tied to your employment. We can also look at whether your company coverage allows us to design your personal plan with a higher deductible.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Follow-up:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Do you know your company's annual limit and what happens to the card if you leave the company?\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Can I just take the cheapest deductible?”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Correct the misunderstanding gently:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"The higher deductible is normally the cheaper contribution option, because you're taking responsibility for more of the initial hospital cost.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then compare the options instead of pushing one."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Important Rules & 2026 Structure Note"
+      },
+      {
+        "type": "toggle",
+        "color": "red",
+        "title": "⚠️ Important MediShield 2026 Structure Rules",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Under the current 2026 new-business structure, MediShield is offered as **Plan 150** (**RM150 Room & Board**, **RM100,000 OML**).",
+              "Previous **Plan 200 / Plan 300** choices and **i-Medi Shield Booster Rider** are no longer part of the current new-business structure.",
+              "The **RM5,000 deductible** has plan restrictions and is not available for every configuration.",
+              "Do **not** describe MediShield as simply \"unlimited\" even though there is no overall lifetime limit, because OML and 20% co-takaful beyond OML still govern how claims are paid.",
+              "Always check the latest **PDS and MPOS** before presenting an existing client's options or quoting new business."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "CONTINUE LEARNING",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) : practise Medical Protection and Emergency Fund vs Insurance.",
+              "[Objection Handling](#module/objection-handling) : practise medical-card price, deductible and existing-coverage objections.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) : practise starting and moving medical conversations forward."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-evo-signature",
+    "notionId": "3d658ebd-2891-81f3-9d5e-d1a6dedf3900",
+    "slug": "igreat-evo-signature",
+    "name": "i-Great Evo (i-Medi Signature)",
+    "segment": "Medical",
+    "image": "./assets/notion/product-evo.png",
+    "summary": "High-limit medical protection (RM2M / RM3M OAL, RM250/RM400 R&B) giving full hospital freedom while rewarding Great Journey hospital visits with a lower deductible.",
+    "youtubeId": "",
+    "downloads": [],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "i-Great Evo (i-Medi Signature) at a glance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Evo + i-Medi Signature Rider is a **high-limit medical protection plan** designed for clients who want stronger private-hospital coverage, higher Room & Board and more freedom in how they use their medical card. Signature still rewards the use of **The Great Journey (TGJ)** through a lower deductible, but following the TGJ pathway is **not mandatory**."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "📚",
+        "color": "yellow",
+        "title": "Product Training & Reference",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**There isn't a dedicated i-Medi Signature training video embedded here yet.** For now, use the Product Info and current company materials as your main reference. Focus first on the product's role, the deductible structure, the annual limit and how Signature differs from Evolusi."
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "**Product Info / Agency Reference:** Use the current i-Medi Signature Product Info for benefit details, entry ages, waiting periods, deductible rules, upgrades and underwriting.",
+              "**Brochure / PDS:** Refer to the latest approved client-facing brochure and Product Disclosure Sheet in the agency resource folder once available."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Quick Specs"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Plan / Tier",
+          "Room & Board",
+          "Annual / Medical Limit",
+          "Deductible",
+          "Key Pathway / Structure"
+        ],
+        "rows": [
+          [
+            "**Plan 250**",
+            "RM250/day (20% no-claim increase every 5-year cycle, up to 5 increments, max RM500)",
+            "**RM2,000,000** Overall Annual Limit (no overall lifetime limit)",
+            "Standard: **RM1,000 | RM3,000 | RM20,000** (TGJ Hospital: **RM500 | RM1,500 | RM15,000**) per certificate year",
+            "**TGJ NOT mandatory** (hospital freedom; TGJ gives lower deductible as a reward)"
+          ],
+          [
+            "**Plan 400**",
+            "RM400/day (20% no-claim increase every 5-year cycle, up to 5 increments, max RM800)",
+            "**RM3,000,000** Overall Annual Limit (no overall lifetime limit)",
+            "Standard: **RM1,000 | RM3,000 | RM20,000** (TGJ Hospital: **RM500 | RM1,500 | RM15,000**) per certificate year",
+            "**TGJ NOT mandatory** (hospital freedom; TGJ gives lower deductible as a reward)"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "What i-Medi Signature is",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Medi Signature Rider is an optional **Medical & Health Takaful rider** attachable to **i-Great Evo**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Its main job is to provide a **large yearly medical safety net** for eligible hospitalisation, surgery and selected outpatient treatment."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Signature is built around three ideas:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**High annual medical limits**",
+                    "**Deductible per certificate year**",
+                    "**More hospital-choice flexibility than Evolusi**"
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "High-limit medical protection, with TGJ giving you a better deductible rather than acting as a compulsory pathway."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "green",
+              "title": "Best For",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Consider Signature for clients who:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Want **higher annual medical limits**",
+                    "Want **higher Room & Board** from the start",
+                    "Prefer more freedom in choosing where they receive treatment",
+                    "Want predictable deductible exposure across the certificate year",
+                    "Have company medical coverage and want a strong personal backup",
+                    "Are professionals, business owners or families worried about very large hospital bills",
+                    "Can comfortably afford a stronger medical solution"
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "\"I want strong medical coverage, but I don't want my protection to depend too heavily on following one hospital pathway.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "🛡️ Key Benefits & Features"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Tip:** Sections marked with ▸ can be clicked or expanded for more details, sales explanations and agent tips."
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🏥 High Overall Annual Limit",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Signature provides two plans:"
+                },
+                {
+                  "type": "table",
+                  "headers": ["Plan", "Room & Board", "Overall Annual Limit"],
+                  "rows": [
+                    ["**Plan 250**", "RM250/day", "**RM2,000,000**"],
+                    ["**Plan 400**", "RM400/day", "**RM3,000,000**"]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "There is **no overall lifetime limit**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This makes Signature easier to position for clients worried about a major private-hospital bill exhausting their medical protection."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "💰 Deductible Per Certificate Year",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Signature uses a deductible **per rider certificate year** for the relevant inpatient and related benefits."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Standard non-TGJ deductible options are: **RM1,000 | RM3,000 | RM20,000**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Any deductible already paid within the same certificate year is accumulated and offset against the applicable deductible for later admitted claims in that year."
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Simple Example"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Client chooses a RM1,000 deductible. First eligible hospitalisation: client pays up to the applicable deductible. A later eligible hospitalisation in the same certificate year does **not automatically create a brand-new RM1,000 deductible from zero** if the deductible has already been satisfied."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧭 TGJ Gives a Lower Deductible",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Following The Great Journey pathway is **not mandatory** under Signature. However, when treatment is performed at a TGJ hospital, the deductible is discounted:"
+                },
+                {
+                  "type": "table",
+                  "headers": ["Standard Deductible", "TGJ Hospital Deductible"],
+                  "rows": [
+                    ["RM1,000", "**RM500**"],
+                    ["RM3,000", "**RM1,500**"],
+                    ["RM20,000", "**RM15,000**"]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Think of TGJ here as a **reward**, not a compulsory route."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧓 RM20,000 Deductible With Retirement Reduction",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For eligible entry ages, the RM20,000 deductible automatically reduces to **RM1,000 at attained age 60**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If treatment is performed at a TGJ hospital, the corresponding discounted deductible may be **RM500**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The Product Info states that this deductible reduction itself does **not change the rider contribution amount**, although the Tabarru' deduction will adjust accordingly."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This can make sense for working adults with employer medical benefits who want a strong personal catastrophe layer now and lower claim-time exposure around retirement."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📈 Room & Board Can Increase",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Room & Board increases by **20% after each completed 5-year cycle**, subject to the applicable no-claim conditions, up to **5 increments**."
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Plan 250 can progress up to **RM500**",
+                    "Plan 400 can progress up to **RM800**"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A claim can restart the relevant 5-year cycle based on the rider rules."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🩺 Selected Outpatient Treatment",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Signature includes outpatient treatment for selected conditions such as:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Dengue Fever",
+                    "Zika Virus",
+                    "Chikungunya Fever",
+                    "Influenza A",
+                    "Influenza B",
+                    "Hand, Foot and Mouth Disease",
+                    "Bronchitis",
+                    "Pneumonia"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The list may be extended by GETB from time to time."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For this outpatient treatment benefit, **5% co-takaful applies, capped at RM500 per certificate year**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Co-takaful already paid under this outpatient benefit is applied first and can offset the deductible payable for the year."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🚨 Co-Payment Can Be Waived",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The applicable co-payment may be waived for eligible:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Emergency Treatment",
+                    "Outpatient follow-up treatment arising from Cancer",
+                    "Outpatient Kidney Dialysis",
+                    "Treatment at Government Healthcare Facilities"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Whether a case qualifies as an emergency is subject to the rider definition and GETB's assessment."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🏥 Hospital & Surgical Protection",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Signature covers eligible medical expenses such as:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Hospital Room & Board",
+                    "Intensive Care Unit",
+                    "Hospital supplies and services",
+                    "Surgical fees",
+                    "Operating theatre",
+                    "Anaesthetist fees",
+                    "In-hospital physician visits"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "These benefits are generally reimbursed as charged, subject to the annual limit, reasonable and customary charges, deductible and rider terms."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧪 Pre & Post-Hospitalisation Benefits",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Eligible benefits include:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Pre-hospitalisation diagnostic tests",
+                    "Pre-hospitalisation specialist consultation",
+                    "Pre-hospitalisation medication & treatment",
+                    "Post-hospitalisation treatment",
+                    "Outpatient day surgery",
+                    "Outpatient cancer treatment",
+                    "Outpatient kidney dialysis treatment"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧬 Advanced Medical Treatments",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Product Info states that Signature covers **19 conditions under Advanced Medical Treatments**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The full list is maintained in the product appendix and may be revised by GETB from time to time."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Do not promise a specific advanced treatment unless it is confirmed in the latest company reference."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📱 Other Useful Benefits",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Other benefits include:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Outpatient Emergency Accidental Treatment up to RM5,000 per certificate year",
+                    "Ambulance Fees",
+                    "Organ Transplant as receiver, once per lifetime",
+                    "Intraocular Lens up to RM4,000 per eye / RM8,000 lifetime",
+                    "Daily Cash Allowance at Malaysian Government Hospital",
+                    "Daily Guardian Benefit for eligible child hospitalisation",
+                    "Supreme Assist",
+                    "Executive Second Opinion",
+                    "Eligible Malaysian tax charges on covered benefits"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How To Position Evo (Signature)"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Core Idea",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Don't lead with the RM3 million figure. Lead with the problem the client actually cares about.**"
+          },
+          {
+            "type": "quote",
+            "text": "\"If you ever need serious private-hospital treatment, the main question is whether your medical card gives you enough room to choose treatment without a major bill becoming your family's problem.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then connect Signature to that concern: **large annual medical limits, a yearly deductible structure and more freedom in hospital choice.**"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "💬 Client Wants Strong Medical Protection",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"If your concern is a major hospital bill, Signature gives either RM2 million or RM3 million of annual medical coverage depending on the plan, with no lifetime limit.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then explain the deductible and Room & Board."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🏢 Client Has Company Medical Coverage",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Your company medical card can be useful as the first layer. We can then look at whether a higher personal deductible makes sense so your personal plan protects you against the much larger hospital bill your company benefit may not fully absorb.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Always confirm the company's actual annual limit and coordination-of-benefits rules before recommending a high deductible."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "🧭 Client Is Worried About The Great Journey",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Signature is different from Evolusi here. You are not required to follow the full Great Journey pathway. You can still use other eligible hospitals subject to the rider terms. If you use a Great Journey hospital, your deductible becomes lower.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then ask: *\"Is hospital freedom important to you, or are you comfortable following a guided pathway if it helps make the medical plan more cost-efficient?\"*"
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "💰 Client Wants the Cheapest Contribution",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Don't jump straight to RM20,000 deductible."
+                },
+                {
+                  "type": "quote",
+                  "text": "Ask: \"If you were admitted tomorrow, what amount could you comfortably pay yourself without borrowing or touching money meant for other commitments?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The deductible should match the client's real financial capacity, not just produce the lowest quotation."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "green",
+        "title": "🗣️ Simple Client Explanation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "\"Signature is our higher-limit medical rider for Evo. You choose either RM250 room with RM2 million annual coverage, or RM400 room with RM3 million annual coverage."
+          },
+          {
+            "type": "paragraph",
+            "text": "The deductible applies across the certificate year, and you have more freedom in choosing hospitals compared with Evolusi. If you use a Great Journey hospital, your deductible becomes lower."
+          },
+          {
+            "type": "paragraph",
+            "text": "So the main idea is strong medical coverage, high yearly limits and more flexibility in how you use the card.\""
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Sales Tools"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🧩 Recommended Concepts",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "These Concept Selling lessons fit Signature conversations best:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "[Medical Protection](#concept/medical-protection) : protecting savings from medical costs",
+                    "[Emergency Fund Vs Insurance](#concept/emergency-fund-vs-insurance) : when a client says they can use savings",
+                    "[Circle Of Life](#concept/circle-of-life) : opening the bigger financial-planning conversation"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧮 Useful Case Examples",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Professional wanting strong private-hospital coverage and hospital-choice flexibility",
+                    "Employee using company medical as the first layer with a higher personal deductible",
+                    "Business owner who wants a large medical safety net without relying on employer benefits",
+                    "Parent locking in high-limit medical protection for a child while healthy",
+                    "Existing Evo client comparing Evolusi against Signature",
+                    "Existing Shield client reviewing whether current medical limits are still appropriate"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🎭 Conversation Practice Ideas",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Use these as roleplay prompts after learning the product:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "\"Why is Signature more expensive than Evolusi?\"",
+                    "\"Do I have to use Great Journey hospitals?\"",
+                    "\"Why do I still need a deductible?\"",
+                    "\"I already have a company medical card.\"",
+                    "\"RM20,000 deductible sounds ridiculous.\"",
+                    "\"Is RM2 million or RM3 million really necessary?\""
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common Objections"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Use these to understand the concern behind the objection. Don't memorise them word-for-word.** Open the one closest to the client's question, then respond naturally."
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Do I have to follow The Great Journey?”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Natural response:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"No. Signature does not make the full TGJ pathway mandatory. The advantage of using a TGJ hospital is that your deductible becomes lower.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Follow-up:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Is having more freedom in hospital choice important to you?\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Why do I still need to pay a deductible?”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Natural response:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"The deductible is the portion you're agreeing to handle yourself before the medical rider takes over the eligible balance. The important thing is choosing an amount that is genuinely comfortable for you.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Follow-up:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Would you rather pay more monthly for a smaller deductible, or keep more money in your pocket monthly and accept a larger amount at claim time?\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“RM20,000 deductible is too high.”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Natural response:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Then we should not choose RM20,000. That option only makes sense if you have enough company medical coverage, cash reserve or financial capacity to absorb that amount comfortably.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Do not sell the high deductible only because the quotation is cheaper."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“I already have a company medical card.”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Natural response:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"That's useful, because we may be able to use the company card as your first layer. The bigger question is whether you want your entire medical protection tied to your employment.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Follow-up:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Do you know your company's annual limit and whether the coverage continues if you resign or retire?\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Why Signature instead of Evolusi?”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Natural response:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Evolusi is built more strongly around a guided care pathway and cost efficiency. Signature gives you higher Room & Board, higher annual limits and more freedom in hospital choice. The right one depends on whether you value affordability and the pathway more, or higher coverage and flexibility more.\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“RM2 million or RM3 million sounds excessive.”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Natural response:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"The point isn't that we expect you to use RM3 million every year. The annual limit is there so one serious medical event does not force you to start making treatment decisions based on whether the card has enough room left.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Important Rules & Comparison"
+      },
+      {
+        "type": "toggle",
+        "color": "purple",
+        "title": "⚖️ Signature vs Evolusi: Quick Agent Guide",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": ["Feature", "Signature", "Evolusi"],
+            "rows": [
+              ["Room & Board", "RM250 / RM400", "RM150 / RM200"],
+              ["Overall Annual Limit", "RM2m / RM3m", "RM1.5m / RM2m"],
+              ["Deductible basis", "Per certificate year", "Per certificate year"],
+              ["TGJ", "Not mandatory; lower deductible at TGJ hospital", "Guided pathway; lower co-payment when followed"],
+              ["Best fit", "Higher coverage + flexibility", "Strong value + cost efficiency"]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "red",
+        "title": "⚠️ Important Product Rules",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Signature is a **full-underwriting** rider.",
+              "Illness benefits generally have a **30-day waiting period**.",
+              "Specified illnesses have a **120-day waiting period**.",
+              "Accidental injuries do not have the same illness waiting period from risk effective date.",
+              "Signature cannot co-exist with MediShield, MediShield Step Up or Evolusi on the same certificate.",
+              "Changing from MediShield to Signature is considered an **upgrade** and underwriting applies.",
+              "Upgrading medical plans uses the client's **current attained age** for contribution.",
+              "A new 30-day / 120-day waiting period applies to upgraded benefits from the upgrade effective date.",
+              "Entry ages depend on expiry age and deductible. Entry age 61 to 70 is subject to compulsory medical check-up where applicable.",
+              "Always check the latest Product Info, PDS and MPOS before promising eligibility or exact contribution."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "CONTINUE LEARNING",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Once you understand Signature, move from product knowledge into actual client conversation practice:**"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) : practise Medical Protection and Emergency Fund vs Insurance.",
+              "[Objection Handling](#module/objection-handling) : practise medical-card price, deductible and existing-coverage objections.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) : practise starting and moving medical conversations forward."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-yaqeen",
+    "notionId": "3bf58ebd-2891-80b1-b6a5-deee0eee2a13",
+    "slug": "igreat-yaqeen",
+    "name": "i-Great Yaqeen",
+    "segment": "Critical Illness",
+    "image": "./assets/notion/product-yaqeen.png",
+    "summary": "Dedicated Critical Illness lump-sum cash protection (50 Adult CIs + 11 Child CIs) plus RM10,000 ICU Essential Care Benefit up to age 80 next birthday.",
+    "youtubeId": "YmCwmB5exLg",
+    "downloads": [
+      {
+        "label": "i-Great Yaqeen Training Slides",
+        "url": "https://drive.google.com/file/d/1vK4zgrDPdUCkl44rYfKc3wBe5b-vE1Cl/view?usp=sharing",
+        "note": "Use for product learning, rider explanations and internal revision."
+      },
+      {
+        "label": "Product Disclosure Sheet (PDS)",
+        "url": "https://drive.google.com/file/d/1ZK2KG4efgxM4q5-ywXZtdZuRM2GoZ2lD/view?usp=sharing",
+        "note": "Use when checking current product terms, benefits, exclusions, charges and rider details."
+      },
+      {
+        "label": "Product Brochure",
+        "url": "https://drive.google.com/file/d/1WBTH80kp0ACCSDyZrK9ObAPizZunxrrY/view?usp=sharing",
+        "note": "Use for a simplified overview of the product benefits and examples."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "i-Great Yaqeen at a glance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Yaqeen is a Contribution Term Takaful plan designed to give the client a lump sum of money when a serious illness happens: money they can use for life, income, recovery or family commitments, not just hospital bills."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Quick Specs"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Plan / Tier",
+          "Room & Board",
+          "Annual / Medical Limit",
+          "Deductible",
+          "Key Pathway / Structure"
+        ],
+        "rows": [
+          [
+            "**i-Great Yaqeen** (Dedicated CI Term Plan)",
+            "N/A (Lump-sum cash benefit, not a hospitalisation medical card)",
+            "**Min RM100,000 Basic Sum Covered** (higher of BSC or PIA; Child age 1-18 capped at 50% BSC; Angioplasty 10% up to RM25,000)",
+            "None (Waiting periods: **30 days** general / **60 days** cancer & cardiovascular)",
+            "Coverage & contribution term to **age 80 next birthday**; 50 Adult CIs + 11 Child CIs + **RM10,000** ICU Essential Care (up to 2x)"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "What Yaqeen is",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Great Yaqeen is a **Critical Illness-focused Takaful plan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The main benefit is a lump-sum payout when the Person Covered is diagnosed with one of the eligible Critical Illnesses, subject to the definitions, waiting periods and certificate terms."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This is different from a medical card. A medical card mainly helps pay eligible medical expenses. Yaqeen provides **cash to the client** when an eligible Critical Illness occurs. That money can potentially be used for things such as:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Replacing lost income",
+                    "Household expenses",
+                    "Recovery expenses",
+                    "Paying commitments",
+                    "Supporting family members",
+                    "Taking time away from work"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The plan also includes an Essential Care Benefit for eligible ICU hospitalisation."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "green",
+              "title": "Best For",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Consider Yaqeen for clients who:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Already have a medical card but lack Critical Illness cash protection",
+                    "Depend heavily on their monthly income",
+                    "Would struggle financially if they could not work for several months",
+                    "Are self-employed or business owners",
+                    "Have dependants",
+                    "Have major monthly commitments",
+                    "Want dedicated Critical Illness protection instead of attaching a smaller CI rider to another plan",
+                    "Want coverage extending up to age 80 next birthday",
+                    "Want a plan that also covers eligible childhood Critical Illnesses when taken for a child"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Typical Prospect"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"My medical card can pay my hospital bill, but if I can't work for six months, who pays everything else?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "That is the problem Yaqeen is designed to address."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "🛡️ Key Benefits & Features"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Tip:** Sections marked with ▸ can be clicked or expanded for more details, sales explanations and agent tips."
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "❤️ Critical Illness Benefit",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Upon diagnosis of an eligible Critical Illness, the benefit is based on the **higher of the Basic Sum Covered or PIA account value**, subject to the specific payout rules for the Covered Event."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For an adult Person Covered from age 19 next birthday onward, an eligible full Critical Illness event can provide **100% of the applicable Total Payout**."
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Simple Agent Example"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Client has **RM200,000 Basic Sum Covered**. If the client is diagnosed with an eligible full Critical Illness and the applicable conditions are satisfied, the plan may provide the applicable Critical Illness payout."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "That money is paid as a **lump sum**, rather than reimbursement of hospital bills. The exact claim amount remains subject to the certificate formula and PIA value."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🩺 50 Critical Illnesses",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The product document lists **50 Critical Illnesses** for eligible Persons Covered from age 1 next birthday onward. Examples include:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Cancer of specified severity",
+                    "Heart Attack of specified severity",
+                    "Stroke resulting in permanent neurological deficit",
+                    "Kidney Failure requiring dialysis or transplant",
+                    "Coronary Artery Bypass Surgery",
+                    "Alzheimer's Disease / Severe Dementia",
+                    "Brain Surgery",
+                    "Major Organ / Bone Marrow Transplant",
+                    "Parkinson's Disease of specified severity",
+                    "Multiple Sclerosis",
+                    "Terminal Illness"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The exact illness definitions matter. A client's diagnosis must satisfy the contractual definition, not merely have the same general illness name."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "⏳ Waiting Periods Apply",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The product document separates the Critical Illnesses into different waiting periods."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Most listed conditions have a **30-day waiting period**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Certain cardiovascular and cancer-related conditions have a **60-day waiting period**. The 60-day list includes:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Cancer of specified severity",
+                    "Coronary Artery By-Pass Surgery",
+                    "Heart Attack of specified severity",
+                    "Serious Coronary Artery Disease",
+                    "Angioplasty and Other Invasive Treatments for Coronary Artery Disease"
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Agents should never tell a prospect: \"You're covered for CI immediately.\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🫀 Angioplasty Benefit",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Angioplasty and Other Invasive Treatments for Coronary Artery Disease does **not** pay the full Basic Sum Covered."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The payout is capped at **10% of Basic Sum Covered**, subject to a maximum of **RM25,000 per Person Covered**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "After an Angioplasty claim, the Basic Sum Covered and applicable PIA value are reduced according to the plan rules. The remaining eligible CI protection may continue."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "👶 Child Critical Illness Protection",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For a child Person Covered from age 1 up to age 18 next birthday, Yaqeen also covers **11 Child Critical Illnesses**, including:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Asthma",
+                    "Type 1 Diabetes",
+                    "Kawasaki Disease",
+                    "Juvenile Rheumatoid Arthritis",
+                    "Epilepsy",
+                    "Glomerulonephritis with Nephrotic Syndrome",
+                    "Intellectual Impairment due to Illness or Accident",
+                    "Adolescent Morbid Obesity",
+                    "Nephrotic Syndrome",
+                    "Cholangitis",
+                    "Aplastic Anaemia"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "For an eligible Child CI or eligible general CI occurring during this age range, the Total Payout is capped at **50% of Basic Sum Covered**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "After such a claim, the BSC and PIA are reduced accordingly. No further CI benefit is payable during childhood until the Person Covered reaches age 19 next birthday, when the remaining eligible CI coverage can apply."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🚑 Essential Care Benefit",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "If the Person Covered is hospitalised in an **Intensive Care Unit for at least 5 consecutive days** due to an eligible cause, **RM10,000 lump sum** is payable from the Tabarru' Fund."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This benefit can be claimed up to **2 times per lifetime**. For the second claim:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "It must occur at least **12 months after the first Essential Care claim event date**",
+                    "It must result from a **different event**"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Importantly, the Essential Care claim does **not reduce the Basic Sum Covered**."
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Simple Example"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Client is admitted to ICU for 6 consecutive days due to an eligible serious condition. They may receive **RM10,000 Essential Care Benefit** even if the condition does not result in a Critical Illness claim, subject to the plan terms."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🏁 Maturity Benefit",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "If the certificate reaches maturity, any amount remaining in the **Participant's Individual Account (PIA)** is payable."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The internal product document notes that the maturity benefit is **estimated to be at least the total contribution paid for entry age 50 and below**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Because the document uses the word **estimated**, agents should not present this as a blanket guaranteed return without checking the current Benefit Illustration and certificate terms."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📆 Coverage to Age 80",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Yaqeen provides coverage until **Age 80 next birthday**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The contribution payment term follows the same coverage period. This means Yaqeen is not a limited-pay product like some of the other plans in the Product Academy."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "👤 Entry Age",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The uploaded product document states:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**Minimum:** 14 days attained age",
+                    "**Maximum:** 60 years next birthday",
+                    "**Minimum Basic Sum Covered:** RM100,000"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Multiple certificates are allowed subject to applicable maximum limits."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🩻 Full Underwriting",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Yaqeen requires **full underwriting**. Health, occupation, avocation and other relevant risk factors may affect acceptance and contribution."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The product document also allows substandard cases to potentially be offered with additional loading depending on underwriting assessment."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How To Position Yaqeen"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Core Idea",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Don't Start With the List of 50 Illnesses.** Avoid: \"This covers 50 CI including cancer, stroke, heart attack...\" That's technically useful but commercially weak."
+          },
+          {
+            "type": "quote",
+            "text": "Start with: \"Your medical card pays the hospital. But if you're the one earning RM5,000 every month and you can't work for six months, where does that RM30,000 come from?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Now the client understands the financial problem. Then introduce Yaqeen."
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "💵 Position It as Income Protection During Illness",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"When you're seriously sick, the problem isn't only the hospital bill. Your income can stop while your normal bills don't.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Mortgage, rent, car instalments, food, children's expenses and the recovery period all continue. A spouse may also need time off work. **Yaqeen gives the client cash, not only medical reimbursement.**"
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "💼 For a Salaried Employee",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "Ask: \"How long would your company continue paying your full salary if you were seriously ill?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The answer may move from paid medical leave to hospitalisation leave, reduced income and eventually unpaid leave. Then calculate the potential income gap."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "👨‍👩‍👧 For Parents",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "For a parent buying Yaqeen for a child:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"With children, the financial impact isn't only their treatment. One parent may need to stop working temporarily to take care of them.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then explain the Child CI structure and the Essential Care Benefit."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "🏥 For Someone Who Already Has a Medical Card",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Don't tell them: \"Your medical card isn't enough.\""
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Your medical card already solves one problem: treatment cost. What I'm checking is whether you've solved the second problem: what happens to your income while you're recovering?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then ask: **\"If your doctor asked you to stop working for six months, could your savings comfortably cover everything?\"**"
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🏪 For a Business Owner or Self-Employed Client",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"If you're the person running the business, illness can affect both your personal income and the business itself.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A CI payout could help with household income replacement, business expenses, temporary help, loan commitments and the recovery period."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🗣️ Simple Client Explanation",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "\"A medical card pays the hospital bill directly, while i-Great Yaqeen pays cash directly to you when diagnosed with an eligible Critical Illness, starting from RM100,000 coverage up to age 80."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "It covers 50 Adult Critical Illnesses (plus 11 Child Critical Illnesses if taken for a child), and even includes a RM10,000 Essential Care Benefit if you are admitted to ICU for 5 consecutive days without reducing your main CI sum covered."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "That way, your family commitments, mortgage and recovery costs are taken care of even if you cannot work for months.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Sales Tools"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🧩 Recommended Concepts",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "[Father's Concept](#concept/fathers-concept) : understanding what happens when income stops during serious illness",
+                    "[Emergency Fund Vs Insurance](#concept/emergency-fund-vs-insurance) : when a client says savings can handle the risk",
+                    "[L.I.F.E - Four Needs](#concept/life-four-needs) : identifying whether income protection is the main gap",
+                    "[Circle Of Life](#concept/circle-of-life) : connecting CI protection to the client's wider financial plan"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧮 Useful Case Examples",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Salaried employee with limited paid medical / hospitalisation leave",
+                    "Self-employed client whose income stops when they stop working",
+                    "Client with a medical card but no Critical Illness cash protection",
+                    "Parent with major monthly commitments and dependants",
+                    "Client with strong savings who still wants to protect a long recovery period"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🎭 Conversation Practice Ideas",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "\"I already have a medical card.\"",
+                    "\"My company will still pay my salary.\"",
+                    "\"I have savings if I get sick.\"",
+                    "\"I'm young and healthy.\"",
+                    "Follow-up after a CI quotation"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common Objections"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Use these as conversation guides, not scripts to memorise word-for-word.**"
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“I already have a medical card.”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may actually mean:** \"I think medical and Critical Illness coverage do the same thing.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"That's good. Your medical card handles eligible treatment costs. CI protection handles a different problem: cash for you while you're sick.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"If your hospital bill was fully paid but you couldn't work for six months, would your finances still be okay?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Avoid saying:** \"Medical cards are useless without CI.\" Both solve different problems."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“My company pays me medical leave.”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may actually mean:** \"I think my income is already protected.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"That's useful. I'd just check how long the full salary continues. Serious illnesses can take longer than the company's paid medical-leave period.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"After your paid leave finishes, what happens to your salary?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“RM100,000 is enough.”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"It might be. Let's calculate what RM100,000 is supposed to replace instead of guessing.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Example: Monthly commitments = RM5,000. RM100,000 / RM5,000 = **20 months** before considering extra recovery expenses."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"How many months of income would you want protected if you couldn't work?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Why do I need RM200k or RM300k just because I'm sick?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may actually mean:** \"The number feels too big.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"The amount isn't for the illness itself. It's replacing the financial damage the illness can cause.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then calculate: **Monthly income x desired recovery period + major commitments**"
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Will every cancer diagnosis pay?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"No. The illness must meet the definition in the certificate. For example, the plan specifically describes cancer of specified severity and does not cover very early cancers under that definition.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Would you like me to show you the actual definition instead of just the illness name?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Avoid saying:** \"Cancer definitely pays.\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Can I claim more than once?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"It depends on the benefit and what has already been paid. Yaqeen isn't a simple unlimited multi-claim CI plan. Some partial claims, such as Angioplasty or eligible Child CI, reduce the remaining Basic Sum Covered. The Essential Care Benefit has its own separate two-claim structure.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Are you mainly looking for one strong lump-sum protection amount, or specifically a multi-stage/multiple-claim CI structure?\""
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Important Rules & Underwriting"
+      },
+      {
+        "type": "toggle",
+        "color": "red",
+        "title": "⚠️ Important Yaqeen Product, Underwriting & Entry Rules",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "**Entry age:** Minimum 14 days attained age; Maximum 60 years next birthday.",
+              "**Minimum Basic Sum Covered:** RM100,000. Multiple certificates are allowed subject to applicable maximum limits.",
+              "**Full underwriting:** Health, occupation, avocation and other relevant risk factors may affect acceptance and contribution. Substandard cases may potentially be offered with additional loading depending on underwriting assessment.",
+              "**Coverage & contribution term:** Coverage extends until age 80 next birthday, and the contribution payment term follows the same coverage period (not a limited-pay product).",
+              "**Waiting periods:** 30 days for most listed Critical Illnesses; 60 days for Cancer of specified severity, Coronary Artery By-Pass Surgery, Heart Attack of specified severity, Serious Coronary Artery Disease, and Angioplasty and Other Invasive Treatments for Coronary Artery Disease.",
+              "**Maturity Benefit:** Remaining PIA value is payable at maturity. Internal document notes the maturity benefit is *estimated* to be at least total contribution paid for entry age 50 and below; never present this as a blanket guaranteed return without checking the Benefit Illustration and certificate terms."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "CONTINUE LEARNING",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) : practise Father's Concept, Emergency Fund vs Insurance and L.I.F.E.",
+              "[Objection Handling](#module/objection-handling) : practise trust, budget and existing-coverage objections.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) : practise opening income-protection conversations and follow-up."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,3054 @@
+[
+  {
+    "id": "igreat-evo-evolusi",
+    "notionId": "3bf58ebd-2891-80fb-a0a8-ca78dcf98368",
+    "slug": "igreat-evo-evolusi",
+    "name": "i-Great Evo (Evolusi)",
+    "segment": "Medical",
+    "image": "./assets/notion/product-evo.png",
+    "summary": "Perlindungan perubatan had tahunan tinggi (OAL RM1.5J / RM2J) yang dibina berasaskan laluan rawatan berpandu The Great Journey dengan deduktibel setiap tahun sijil.",
+    "youtubeId": "R27Xb7LLb88",
+    "downloads": [
+      {
+        "label": "Slaid Latihan i-Great Evolusi",
+        "url": "https://drive.google.com/file/d/1liDerX74MTuHu8HwpcSjU1EAXi2hWFlf/view?usp=sharing",
+        "note": "Gunakan untuk belajar produk, penerangan rider dan ulang kaji dalaman."
+      },
+      {
+        "label": "Lembaran Pendedahan Produk (PDS)",
+        "url": "https://drive.google.com/file/d/1peUlYKrJn8Kb49Rb6GyXwG0xHBff-vwH/view?usp=sharing",
+        "note": "Gunakan semasa menyemak terma produk terkini, manfaat, pengecualian, caj dan perincian rider."
+      },
+      {
+        "label": "Risalah Produk (Brochure)",
+        "url": "https://drive.google.com/file/d/1t-MXfG5l49cfhBqEqHFWCyVmDCTTAx8i/view?usp=sharing",
+        "note": "Gunakan untuk ringkasan mudah manfaat produk dan contoh kes."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "Sekilas Pandang i-Great Evo (i-Medi Evolusi)",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Evo + Rider i-Medi Evolusi ialah pelan perlindungan perubatan had tinggi yang dibina berasaskan laluan penjagaan kesihatan berpandu yang dipanggil **The Great Journey**. Ia memberi ganjaran kepada pelanggan yang mengikut laluan rawatan disyorkan sambil tetap menyediakan perlindungan apabila rawatan hospital yang serius diperlukan, tertakluk kepada terma rider."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Spesifikasi Ringkas"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pelan / Peringkat",
+          "Bilik & Penginapan (R&B)",
+          "Had Tahunan / Perubatan",
+          "Deduktibel",
+          "Laluan / Struktur Utama"
+        ],
+        "rows": [
+          [
+            "**Plan 150**",
+            "RM150/hari (naik 20% setiap kitaran 5 tahun tanpa tuntutan, sehingga 5 kali)",
+            "**RM1,500,000** Had Tahunan Keseluruhan (tiada had seumur hidup keseluruhan)",
+            "**RM500 | RM3,000 | RM20,000** (dengan pilihan persaraan), setiap tahun sijil rider",
+            "**The Great Journey** (laluan klinik dan hospital berpandu; ko-takaful lebih rendah jika diikuti)"
+          ],
+          [
+            "**Plan 200**",
+            "RM200/hari (RM200 -> RM240 -> RM280 -> sehingga RM400 selepas 5 kenaikan)",
+            "**RM2,000,000** Had Tahunan Keseluruhan (tiada had seumur hidup keseluruhan)",
+            "**RM500 | RM3,000 | RM20,000** (dengan pilihan persaraan), setiap tahun sijil rider",
+            "**The Great Journey** (laluan klinik dan hospital berpandu; ko-takaful lebih rendah jika diikuti)"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Apa Itu i-Medi Evolusi",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Rider i-Medi Evolusi ialah rider perubatan yang boleh dilampirkan pada **i-Great Evo**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Perbezaan terbesar berbanding MediShield ialah Evolusi direka berasaskan **The Great Journey**, iaitu rangkaian dan laluan rawatan yang melibatkan klinik serta hospital terpilih."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Daripada terus menganggap masuk wad hospital sebagai langkah pertama setiap kali rasa tidak sihat, konsepnya ialah:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Rasa tidak sihat -> pergi ke klinik Great Journey -> dinilai doktor -> rawat awal jika boleh -> rujuk ke hospital jika perlu secara perubatan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Mengikut laluan ini boleh mengurangkan jumlah yang pelanggan perlu bayar bersama (ko-takaful)."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "green",
+              "title": "Paling Sesuai Untuk",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pertimbangkan Evolusi untuk pelanggan yang:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Mahukan **had perubatan tahunan yang lebih tinggi**",
+                    "Risau tentang bil hospital swasta yang besar",
+                    "Selesa menggunakan klinik dan hospital panel yang mengambil bahagian apabila sesuai",
+                    "Mahukan pendedahan deduktibel yang boleh dijangka sepanjang tahun",
+                    "Mahukan penyakit pesakit luar terpilih dilindungi sebelum perlu masuk wad",
+                    "Mahukan pelan perubatan yang direka untuk mengawal kos perubatan jangka panjang",
+                    "Boleh menerima beberapa peraturan tentang di mana dan bagaimana rawatan bukan kecemasan patut bermula"
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Saya tak kisah ikut proses yang betul. Saya cuma nak perlindungan kuat bila perkara serius berlaku.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "🛡️ Manfaat & Ciri Utama"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Tip:** Bahagian bertanda ▸ boleh diklik atau dibuka untuk perincian lanjut, penerangan jualan dan tip ejen."
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🏥 Had Tahunan Keseluruhan Tinggi",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Evolusi menyediakan:"
+                },
+                {
+                  "type": "table",
+                  "headers": ["Pelan", "Bilik & Penginapan", "Had Tahunan Keseluruhan"],
+                  "rows": [
+                    ["**Plan 150**", "RM150/hari", "**RM1,500,000**"],
+                    ["**Plan 200**", "RM200/hari", "**RM2,000,000**"]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tiada **had seumur hidup keseluruhan** dinyatakan dalam bahan latihan produk."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tidak seperti MediShield, Evolusi tidak menggunakan struktur Had Perubatan Keseluruhan (OML) yang sama sebelum beralih kepada ko-takaful."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "💰 Deduktibel Setiap Tahun Sijil Rider",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Salah satu perbezaan terbesar Evolusi ialah bagaimana deduktibelnya berfungsi."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Dengan Evolusi, deduktibel dikenakan **setiap tahun sijil rider**, bukan berasingan untuk setiap hilang upaya atau penyakit."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pilihan yang ada termasuk: **RM500 | RM3,000 | RM20,000 dengan pilihan persaraan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ini bermakna sebaik sahaja jumlah deduktibel berkenaan telah dicapai untuk tahun sijil rider tersebut, pelanggan tidak perlu terus membayar deduktibel baharu setiap kali tuntutan layak lain berlaku dalam tahun yang sama."
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Contoh Mudah"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pelanggan pilih **deduktibel RM500 setahun**. Tuntutan layak pertama: pelanggan bayar deduktibel RM500. Kemudian dalam tahun sijil rider yang sama, kemasukan hospital layak lain berlaku. Pelanggan **tidak terus mula deduktibel RM500 yang baharu semata-mata kerana ia penyakit lain**. Tuntutan tetap tertakluk kepada terma dan syarat rider."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🩺 Rawatan Pesakit Luar Terpilih",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Evolusi meluaskan rawatan pesakit luar untuk keadaan terpilih, termasuk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Demam Denggi (Dengue Fever)",
+                    "Virus Zika",
+                    "Demam Chikungunya",
+                    "Influenza A",
+                    "Influenza B",
+                    "Penyakit Tangan, Kaki dan Mulut (HFMD)",
+                    "Bronkitis",
+                    "Pneumonia",
+                    "Gastroenteritis Akut*",
+                    "Bronkiolitis Akut*",
+                    "Sinusitis Akut*",
+                    "Tonsilitis Akut*"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Bahan latihan menyatakan senarai keadaan ini boleh disemak, ditambah atau dikeluarkan dari semasa ke semasa."
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Kenapa ini penting"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pelanggan mungkin boleh menerima rawatan **sebelum kemasukan ke hospital menjadi perlu**."
+                },
+                {
+                  "type": "quote",
+                  "text": "Daripada: Sakit -> tunggu melarat -> hospital. Aliran yang dimaksudkan ialah: Sakit -> klinik -> rawatan awal -> hospital hanya jika perlu secara perubatan."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧭 The Great Journey",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "The Great Journey ialah laluan penjagaan kesihatan yang menggunakan klinik dan hospital terpilih yang bekerjasama dengan pendekatan kawalan kos GETB."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Untuk kes bukan kecemasan, pelanggan digalakkan untuk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": true,
+                  "items": [
+                    "Lawati klinik yang disenaraikan di bawah The Great Journey.",
+                    "Dapatkan penilaian dan rawatan.",
+                    "Jika kemasukan ke hospital diperlukan secara perubatan, dapatkan surat rujukan ke hospital yang disenaraikan di bawah The Great Journey."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tujuannya adalah untuk menggalakkan rawatan yang bersesuaian sambil memastikan kos penjagaan kesihatan kekal mampan."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧓 Deduktibel RM20,000 Dengan Pilihan Persaraan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Untuk pelanggan layak yang menyertai pada umur 50 tahun hari jadi berikutnya atau lebih muda, Evolusi menawarkan pilihan **deduktibel RM20,000 dengan ciri persaraan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sebelum ulang tahun sijil rider di mana Orang yang Dilindungi mencapai umur 60 tahun hari jadi berikutnya, deduktibel akan turun secara automatik kepada **RM500**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Bahan latihan menyatakan **tiada perubahan pada jumlah sumbangan semata-mata kerana deduktibel bertukar kepada RM500 pada waktu itu**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pilihan ini sesuai untuk pelanggan yang mampu menampung sendiri perbelanjaan perubatan lebih tinggi semasa bekerja tetapi mahukan deduktibel rendah menjelang persaraan."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🔄 Ko-Takaful Lebih Rendah Jika Ikut The Great Journey",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Untuk rawatan pesakit luar layak di **klinik Great Journey**: **ko-takaful 5% dikenakan, sehingga RM500 setiap tahun sijil rider.**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Untuk rawatan pesakit luar layak di klinik **di luar The Great Journey**: **ko-takaful 20% dikenakan.**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jika kemasukan hospital bukan kecemasan tidak mengikut laluan The Great Journey, tambahan **ko-takaful 20%, dihadkan pada RM20,000 setiap tahun sijil rider** boleh dikenakan ke atas tuntutan hospital, selepas deduktibel."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🚨 Rawatan Kecemasan Adalah Berbeza",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jika ia kecemasan yang tulen, pelanggan perlu **dapatkan rawatan dengan segera**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Bahan latihan menyatakan untuk rawatan kecemasan yang layak:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Pelanggan boleh terus pergi ke hospital.",
+                    "Deduktibel dan ko-takaful boleh dikecualikan."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Contoh yang diberikan termasuk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Serangan jantung",
+                    "Strok atau hilang kesedaran",
+                    "Trauma kepala yang teruk",
+                    "Pendarahan yang tidak terkawal",
+                    "Apendisitis akut yang memerlukan pembedahan kecemasan",
+                    "Masalah pernafasan serius atau saluran pernafasan tersumbat"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sama ada sesuatu kes layak sebagai kecemasan tertakluk kepada penilaian doktor."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🛡️ Pengecualian Deduktibel Lebih Meluas",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Deduktibel juga boleh dikecualikan untuk rawatan layak berikut:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Rawatan kecemasan",
+                    "Rawatan susulan pesakit luar akibat kanser",
+                    "Rawatan dialisis buah pinggang pesakit luar",
+                    "Rawatan di Fasiliti Kesihatan Kerajaan"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tertakluk kepada terma dan syarat."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📈 Bilik & Penginapan Boleh Meningkat",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bilik & Penginapan boleh meningkat sebanyak **20% selepas setiap kitaran 5 tahun lengkap**, tertakluk kepada syarat tiada tuntutan yang berkenaan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Contoh latihan menunjukkan: **RM200 -> RM240 -> RM280 -> terus meningkat -> sehingga RM400**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kenaikan boleh berlaku sehingga **5 kali daripada Bilik & Penginapan permulaan**."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cara Memposisikan Evo (Evolusi)"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Idea Teras",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Jangan buka dengan:** \"Kad perubatan ini bagi anda had tahunan RM2 juta.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Kad perubatan sekarang memang berubah sebab kos perubatan makin naik. Evolusi bagi anda had tahunan perubatan yang jauh lebih besar, tapi sebagai pulangan ada cara penggunaan sistem kesihatan yang disyorkan supaya kos tak terus melambung.\""
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "💬 Pelanggan Mahukan Perlindungan Perubatan Kuat",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Kalau kerisauan anda ialah bil hospital yang besar, kekuatan utama di sini ialah had tahunannya. Bergantung kepada pelan, kita tengok RM1.5 juta atau RM2 juta setahun.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian terangkan deduktibel dan laluan rawatan."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "💰 Pelanggan Ada Simpanan Kecemasan Kukuh",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pertimbangkan deduktibel lebih tinggi:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Memandangkan anda memang ada rizab tunai, kita boleh tengok cara guna simpanan anda untuk lapisan awal yang lebih kecil dan biar Takaful tanggung risiko bil hospital yang sangat besar.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jangan cadangkan RM20,000 semata-mata kerana sebut harganya lebih murah. Pelanggan mesti benar-benar mampu menanggung RM20,000."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "🧭 Pelanggan Risau Tentang The Great Journey",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jangan buat seolah-olah laluan itu tiada."
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Pertukarannya ialah untuk rawatan biasa yang bukan kecemasan, GETB mahu anda ikut laluan klinik dan hospitalnya. Kalau ikut, bayaran bersama anda lebih rendah. Kalau pilih untuk tak ikut, anda masih dilindungi tertakluk kepada terma, cuma mungkin ada ko-takaful tambahan.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian tanya: *\"Adakah proses itu mengganggu anda, atau anda okay ikut laluan panel kalau ia bantu kekalkan pelan pada harga yang lebih mampu milik?\"*"
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🗣️ Penerangan Mudah Untuk Pelanggan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "\"Evolusi pada asasnya ialah kad perubatan dengan had tahunan tinggi, sehingga RM1.5 juta atau RM2 juta bergantung kepada pelan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Beza utamanya ialah sesuatu yang dipanggil The Great Journey. Kalau anda sakit dan ia bukan kecemasan, anda biasanya mula dengan salah satu klinik panel mereka. Kalau perlu rawatan hospital, mereka akan rujuk anda ke rangkaian hospital yang mengambil bahagian."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kalau ikut laluan itu, bayaran bersama anda lebih rendah. Kalau betul-betul kecemasan, jangan buang masa cari klinik, terus ke hospital."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Satu lagi bahagian yang berguna ialah deduktibel. Daripada bayar deduktibel baharu untuk setiap penyakit berbeza, Evolusi kira mengikut tahun sijil rider.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Alat Jualan (Sales Tools)"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🧩 Konsep Disyorkan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pelajaran Concept Selling ini paling sesuai untuk perbualan Evolusi:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "[Medical Protection](#concept/medical-protection) : melindungi simpanan daripada kos perubatan",
+                    "[Emergency Fund Vs Insurance](#concept/emergency-fund-vs-insurance) : memisahkan simpanan kecemasan daripada risiko perubatan besar",
+                    "[Circle Of Life](#concept/circle-of-life) : membuka perbualan perancangan kewangan yang lebih luas"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧮 Contoh Kes Berguna",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Pelanggan yang mahukan had perubatan tahunan tinggi dan selesa mengikut laluan Great Journey",
+                    "Orang bekerja yang membandingkan pilihan deduktibel RM500 dan RM3,000",
+                    "Pelanggan dengan simpanan kecemasan kukuh yang mempertimbangkan struktur deduktibel tinggi",
+                    "Pelanggan kad perubatan sedia ada yang mahukan perlindungan lebih kuat untuk bil hospital besar",
+                    "Pelanggan yang risau tentang Great Journey dan mahu faham pertukarannya sebelum membuat keputusan"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🎭 Idea Latihan Perbualan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "\"Kenapa saya kena ikut Great Journey?\"",
+                    "\"Apa jadi kalau saya pergi hospital di luar laluan?\"",
+                    "\"Deduktibel mana yang patut saya pilih?\"",
+                    "\"Saya dah ada kad perubatan syarikat.\"",
+                    "Susulan selepas menerangkan ko-takaful dan laluan rawatan"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Bantahan Biasa (Common Objections)"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Gunakan ini sebagai panduan perbualan, bukan skrip untuk dihafal bulat-bulat.**"
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Kenapa saya mesti ikut The Great Journey?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka maksudkan:** \"Saya tak nak syarikat insurans kawal doktor mana yang saya boleh jumpa.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons semula jadi:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Itu memang adil. Tujuannya bukan nak halang anda daripada dapat rawatan. Laluan ini ada terutamanya untuk kawal kos perubatan yang tak perlu dan pastikan pelan perubatan lebih mampan. Anda masih boleh dapatkan rawatan di luar laluan, cuma ko-takaful tambahan mungkin dikenakan untuk kes bukan kecemasan.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Untuk rawatan biasa, adakah anda okay mula dengan klinik panel kalau ia mengurangkan kos keluar duit poket sendiri?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Elakkan cakap:** \"Anda mesti sentiasa pergi ke hospital mereka.\" Itu mengelirukan, terutamanya untuk kes kecemasan."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Macam mana kalau saya ada kecemasan?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons semula jadi:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Kecemasan lain. Kalau betul-betul serius, anda terus dapatkan rawatan. Garis panduan latihan memang membenarkan rawatan kecemasan terus di hospital, dengan bayaran bersama berkaitan dikecualikan tertakluk kepada penilaian doktor.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Kerisauan anda lebih kepada sama ada anda masih dilindungi kalau tak sempat ikut proses rujukan biasa, betul tak?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Deduktibel RM20,000 tu gila.”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka maksudkan:** \"Saya tak boleh tiba-tiba keluarkan RM20,000.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons semula jadi:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau macam tu kita tak patut pilih RM20,000. Pilihan itu hanya masuk akal untuk seseorang yang betul-betul selesa tanggung jumlah tersebut daripada simpanan atau manfaat sedia ada.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian tunjukkan RM500 atau RM3,000."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Elakkan cakap:** \"Tapi sumbangan bulanan anda jauh lebih murah.\" Sumbangan murah tidak menyelesaikan deduktibel yang tidak mampu dibayar masa tuntutan."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Kenapa saya masih kena bayar 5% di klinik?”",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Untuk keadaan pesakit luar terpilih, ada sedikit ko-takaful. Kalau anda guna klinik Great Journey, ia 5%, dihadkan pada RM500 setiap tahun sijil rider. Konsepnya GETB tanggung kebanyakan kos rawatan layak sambil masih berkongsi sebahagian kecil kos dengan pelanggan.\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“MediShield lebih bagus atau Evolusi lebih bagus?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons semula jadi:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Tak ada yang automatik lebih bagus. Kedua-duanya berfungsi secara berbeza. Evolusi bagi anda had tahunan yang jauh lebih besar dan guna The Great Journey. MediShield bagi anda lebih fleksibiliti pada struktur had perubatannya dan tidak guna The Great Journey dengan cara yang sama.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian bandingkan mengikut keperluan pelanggan, bukannya mengisytiharkan satu pemenang."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Peraturan Penting & Perbandingan"
+      },
+      {
+        "type": "toggle",
+        "color": "purple",
+        "title": "⚖️ Evolusi vs MediShield: Panduan Pantas Ejen",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": ["Ciri", "Evolusi", "MediShield"],
+            "rows": [
+              ["Struktur perubatan", "Had Tahunan Keseluruhan (OAL)", "Had Perubatan Keseluruhan (OML) + ko-takaful melebihi OML"],
+              ["Had", "OAL RM1.5j / RM2j", "OML RM100k / RM200k / RM250k (perniagaan baharu 2026: RM100k Plan 150)"],
+              ["R&B", "RM150 / RM200", "RM150 / RM200 / RM300 (perniagaan baharu 2026: RM150)"],
+              ["Deduktibel", "RM500 / RM3k / RM20k*", "RM500 / RM1k / RM2k / RM5k*"],
+              ["Kiraan deduktibel", "Setiap tahun sijil rider", "Setiap hilang upaya (per disability)"],
+              ["The Great Journey", "**Ya**", "Tidak"],
+              ["Penyakit pesakit luar terpilih", "Senarai lebih luas", "Terutamanya denggi di bawah rider utama"],
+              ["Booster", "Tidak berkaitan", "Shield Booster ada (lama; tiada lagi dalam perniagaan baharu 2026)"],
+              ["Kekuatan utama", "Had tahunan tinggi + penjagaan berstruktur", "Susunan perubatan tradisional yang lebih fleksibel"]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "*Tertakluk kepada kelayakan dan syarat pelan."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "TERUSKAN PEMBELAJARAN",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) : latih Medical Protection dan Emergency Fund vs Insurance.",
+              "[Objection Handling](#module/objection-handling) : latih soalan tentang harga, deduktibel, ko-takaful dan perlindungan sedia ada.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) : latih cara memulakan dan menggerakkan perbualan perubatan ke hadapan."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-evo-medishield",
+    "notionId": "3bf58ebd-2891-802c-97b8-f1724c8729c8",
+    "slug": "igreat-evo-medishield",
+    "name": "i-Great Evo (MediShield)",
+    "segment": "Medical",
+    "image": "./assets/notion/product-evo.png",
+    "summary": "Perlindungan perubatan teras yang fleksibel (Plan 150 struktur 2026: R&B RM150, OML RM100,000 + ko-takaful 20% melebihi OML) tanpa laluan klinik wajib.",
+    "youtubeId": "",
+    "downloads": [
+      {
+        "label": "Slaid Latihan i-Great Evo",
+        "url": "https://drive.google.com/file/d/1yKKCSGOsb0hRdfok5mAQGW1Z9lhkvTol/view?usp=sharing",
+        "note": "Gunakan untuk belajar produk, penerangan rider dan ulang kaji dalaman."
+      },
+      {
+        "label": "Lembaran Pendedahan Produk (PDS)",
+        "url": "https://drive.google.com/file/d/1KWmwKI9Gk39DIvimw4J2HU78U0yulLng/view?usp=sharing",
+        "note": "Gunakan semasa menyemak terma produk terkini, manfaat, pengecualian, caj dan perincian rider."
+      },
+      {
+        "label": "Risalah Produk (Brochure)",
+        "url": "https://drive.google.com/file/d/1nCeDtAHTx55QfsHt5QO6oswcBuw2SNXZ/view?usp=sharing",
+        "note": "Gunakan untuk ringkasan mudah manfaat produk dan contoh kes."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "Sekilas Pandang i-Great Evo (MediShield)",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Evo (MediShield) membantu menanggung perbelanjaan kemasukan hospital, pembedahan dan rawatan pesakit luar terpilih yang layak. Di bawah struktur 2026 terkini, MediShield ialah pilihan perubatan yang lebih asas dengan **Plan 150**, **Bilik & Penginapan RM150** dan **Had Perubatan Keseluruhan (OML) RM100,000**. Pelanggan masih boleh memilih deduktibel untuk mengimbangi sumbangan bulanan dan kos keluar poket masa tuntutan."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "📚",
+        "color": "yellow",
+        "title": "Nota Latihan Produk",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Belum ada video latihan khusus MediShield yang dibenamkan di sini lagi.** Buat masa ini, gunakan slaid latihan MediShield di atas sebagai pelajaran utama anda. Mulakan dengan memahami tujuan rider ini, bagaimana deduktibel berfungsi, dan cara menerangkan pertukaran antara sumbangan bulanan dengan jumlah yang pelanggan mungkin perlu bayar sendiri."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Spesifikasi Ringkas"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pelan / Peringkat",
+          "Bilik & Penginapan (R&B)",
+          "Had Tahunan / Perubatan",
+          "Deduktibel",
+          "Laluan / Struktur Utama"
+        ],
+        "rows": [
+          [
+            "**Plan 150** (Struktur Perniagaan Baharu 2026)",
+            "RM150/hari (naik 20% setiap 5 tahun sijil tanpa tuntutan, sehingga 5 kali kenaikan, maks RM300)",
+            "**Had Perubatan Keseluruhan (OML) RM100,000** (naik 10% setiap 2 tahun sijil tanpa tuntutan sehingga RM300,000; ko-takaful 20% melebihi OML; tiada had seumur hidup keseluruhan)",
+            "**RM500 | RM1,000 | RM2,000 | RM5,000** (setiap hilang upaya; struktur sumbangan Level atau Step Up di mana berkenaan; RM5,000 ada had pelan)",
+            "**Tiada laluan wajib The Great Journey** (struktur kad perubatan tradisional)"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Apa Itu i-Medi Shield",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Rider i-Medi Shield ialah **rider perubatan yang boleh dilampirkan pada i-Great Evo**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ia direka untuk membantu membayar perbelanjaan perubatan layak seperti kemasukan hospital, pembedahan, rawatan pakar dan rawatan pesakit luar terpilih."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Di bawah struktur 2026 terkini, rider ini ditawarkan sebagai **Plan 150** dengan:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**Bilik & Penginapan RM150**",
+                    "**Had Perubatan Keseluruhan (OML) RM100,000**",
+                    "Pilihan deduktibel **RM500 | RM1,000 | RM2,000 | RM5,000** bagi rider sumbangan mendatar (level), tertakluk kepada peraturan pelan",
+                    "Struktur sumbangan Level atau Step Up di mana berkenaan"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pilihan Plan 200 / Plan 300 sebelum ini dan **i-Medi Shield Booster Rider tiada lagi dalam struktur perniagaan baharu terkini**. Sentiasa semak PDS dan MPOS terkini sebelum membentangkan pilihan pelanggan sedia ada."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "green",
+              "title": "Paling Sesuai Untuk",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pertimbangkan i-Medi Shield untuk pelanggan yang:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Mahukan kad perubatan peribadi daripada hanya bergantung pada perlindungan majikan.",
+                    "Mahukan perlindungan hospital swasta.",
+                    "Mahukan kawalan ke atas sumbangan bulanan dengan memilih deduktibel.",
+                    "Sudah ada sedikit perlindungan perubatan tetapi mahukan perlindungan tambahan.",
+                    "Selesa membayar sebahagian bil hospital sendiri sebagai pertukaran untuk sumbangan lebih rendah.",
+                    "Mahukan perlindungan perubatan yang boleh berkembang dari masa ke masa jika syarat tuntutan dipenuhi."
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Deduktibel lebih tinggi** juga sesuai untuk pelanggan yang sudah mempunyai perlindungan perubatan syarikat dan terutamanya mahukan perlindungan peribadi untuk bil hospital yang besar."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "🛡️ Manfaat & Ciri Utama"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Tip:** Bahagian bertanda ▸ boleh diklik atau dibuka untuk perincian lanjut, penerangan jualan dan tip ejen."
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🏥 Perlindungan Hospital & Pembedahan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Rider ini menanggung perbelanjaan kemasukan hospital layak termasuk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Bilik & Penginapan Hospital",
+                    "Unit Rawatan Rapi (ICU)",
+                    "Bekalan dan perkhidmatan hospital",
+                    "Yuran pembedahan",
+                    "Bilik pembedahan",
+                    "Yuran pakar bius",
+                    "Lawatan doktor pakar di dalam hospital"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Manfaat tertakluk kepada terma rider, had perubatan dan deduktibel."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "💰 Deduktibel Fleksibel",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pilihan deduktibel yang ada termasuk: **RM500 | RM1,000 | RM2,000 | RM5,000**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Deduktibel yang lebih tinggi umumnya membolehkan pelanggan menanggung lebih banyak kos perubatan permulaan sendiri sambil menurunkan sumbangan yang diperlukan untuk rider ini."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Deduktibel RM5,000 mempunyai had pelan dan tidak tersedia untuk setiap konfigurasi."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📈 Bilik & Penginapan Boleh Meningkat",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bilik & Penginapan permulaan boleh meningkat sebanyak **20% setiap 5 tahun sijil**, tertakluk kepada syarat tiada tuntutan rider."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Risalah terkini menyatakan ia boleh meningkat sehingga **5 kali kenaikan daripada jumlah permulaan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Contoh Plan 150 terkini: **RM150 -> RM180 -> RM210 -> terus meningkat tertakluk kepada syarat, sehingga RM300**."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📊 Had Perubatan Keseluruhan (OML) Boleh Meningkat",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Had Perubatan Keseluruhan permulaan boleh meningkat sebanyak **10% setiap 2 tahun sijil**, tertakluk kepada syarat tiada tuntutan yang berkenaan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Plan 150 terkini bermula dengan **RM100,000 OML**. OML boleh meningkat 10% daripada OML permulaan setiap 2 tahun sijil, tertakluk kepada syarat tiada tuntutan yang berkenaan, sehingga maksimum **RM300,000 OML** di bawah risalah terkini."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🛡️ Perlindungan Melebihi OML",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Rider ini tidak berhenti begitu sahaja apabila OML dicapai."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Untuk tuntutan layak yang melebihi OML:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Pelanggan membayar **ko-takaful 20%**",
+                    "GETB membayar baki bahagian layak"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ini tertakluk kepada terma dan syarat rider."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "♾️ Tiada Had Seumur Hidup Keseluruhan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jadual manfaat menyatakan tiada **had seumur hidup keseluruhan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Namun, ejen tidak patut menggambarkan kad perubatan ini sekadar \"tiada had (unlimited)\" kerana struktur OML dan ko-takaful masih mempengaruhi bagaimana tuntutan dibayar."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🩺 Manfaat Pesakit Luar Terpilih",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Rider ini juga merangkumi manfaat layak seperti:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Ujian diagnostik pra-hospitalisasi",
+                    "Rundingan pakar pra-hospitalisasi",
+                    "Rawatan pasca-hospitalisasi",
+                    "Pembedahan harian (day surgery)",
+                    "Rawatan kanser pesakit luar",
+                    "Dialisis buah pinggang pesakit luar",
+                    "Rawatan denggi pesakit luar",
+                    "Rawatan pesakit luar kecemasan akibat kemalangan"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📱 Manfaat Berguna Lain",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bergantung kepada pelan, manfaat turut merangkumi:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Kad Perubatan Digital (e-Medical Card)",
+                    "Telekonsultasi dengan GP",
+                    "Elaun tunai harian di Hospital Kerajaan Malaysia",
+                    "Manfaat Penjaga Harian untuk kemasukan hospital anak yang layak",
+                    "Supreme Assist",
+                    "Executive Second Opinion"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cara Memposisikan Evo (MediShield)"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Idea Teras",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Tujuan utama pelan ini mudah: kalau anda perlukan rawatan hospital swasta, anda tak nak simpanan anda tiba-tiba jadi tabung hospital anda.**"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Jangan mula dengan:** \"Kad perubatan ini ada RM100,000 OML, RM150 Bilik & Penginapan, RM1,000 deduktibel...\" Itu kedengaran seperti orang membaca senarai harga. **Mulakan dengan masalah pelanggan.**"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "💬 Pelanggan tiada kad perubatan",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Tujuan utama pelan ini mudah: kalau anda perlukan rawatan hospital swasta, anda tak nak simpanan anda tiba-tiba jadi tabung hospital anda.\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🏢 Pelanggan ada kad perubatan syarikat",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Kad syarikat anda boleh uruskan lapisan perbelanjaan perubatan yang lebih kecil atau awal sementara pelan ini jadi sokongan peribadi anda, terutama sebab perlindungan syarikat biasanya bergantung pada anda masih bekerja dengan majikan tersebut.\""
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "💰 Pelanggan kata kad perubatan mahal",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Kita tak semestinya perlu kurangkan perlindungan anda serta-merta. Satu benda yang kita boleh laraskan ialah deduktibel. Kalau anda selesa bayar lebih sedikit sendiri masa masuk wad, kita mungkin boleh turunkan sumbangannya.\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🪙 Pelanggan mahukan pelan paling murah",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jangan terus pilih pilihan paling murah secara automatik."
+                },
+                {
+                  "type": "quote",
+                  "text": "Tanya: \"Anda cari bayaran bulanan yang paling rendah, atau jumlah paling rendah yang anda kena bayar sendiri bila sesuatu berlaku?\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "green",
+        "title": "🗣️ Penerangan Mudah Untuk Pelanggan",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "\"MediShield ialah kad perubatan peribadi asas kami yang dilampirkan pada i-Great Evo. Di bawah struktur Plan 150 terkini, anda bermula dengan Bilik & Penginapan RM150 dan Had Perubatan Keseluruhan (OML) RM100,000, dan kedua-duanya boleh meningkat dari masa ke masa jika tiada tuntutan."
+          },
+          {
+            "type": "paragraph",
+            "text": "Berbeza dengan Evolusi, ia tidak mewajibkan anda mengikut laluan klinik The Great Journey. Dan jika bil serius melebihi OML RM100,000, perlindungan tidak berhenti begitu sahaja, cuma bahagian lebihan itu memasuki susunan ko-takaful 20%."
+          },
+          {
+            "type": "paragraph",
+            "text": "Anda juga boleh memilih deduktibel daripada RM500 hingga RM5,000 supaya anda boleh seimbangkan bayaran bulanan dengan jumlah yang anda selesa tanggung masa kemasukan hospital.\""
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Alat Jualan (Sales Tools)"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🧩 Konsep Disyorkan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ini ialah pelajaran Concept Selling yang paling sesuai untuk perbualan kad perubatan:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "[Medical Protection](#concept/medical-protection) : melindungi simpanan daripada kos perubatan",
+                    "[Emergency Fund Vs Insurance](#concept/emergency-fund-vs-insurance) : bila pelanggan kata mereka boleh guna simpanan",
+                    "[Circle Of Life](#concept/circle-of-life) : membuka perbualan perancangan kewangan yang lebih besar"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧮 Contoh Kes Berguna",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Dewasa muda bekerja yang memilih kad perubatan peribadi pertama",
+                    "Pekerja yang menggunakan perlindungan perubatan syarikat sebagai lapisan pertama dengan deduktibel peribadi lebih tinggi",
+                    "Pelanggan yang membandingkan deduktibel lebih rendah berbanding sumbangan bulanan lebih rendah",
+                    "Pelanggan sedia ada yang menyemak sama ada had tahunan semasa masih mencukupi",
+                    "Keluarga yang mahukan perlindungan perubatan peribadi daripada hanya bergantung pada manfaat majikan"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🎭 Idea Latihan Perbualan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "\"Saya dah ada kad perubatan syarikat.\"",
+                    "\"Sumbangan bulanan terlalu mahal.\"",
+                    "\"Deduktibel mana yang patut saya pilih?\"",
+                    "Semakan perlindungan perubatan sedia ada",
+                    "Susulan selepas menghantar sebut harga perubatan"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Bantahan Biasa (Common Objections)"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Gunakan ini sebagai panduan perbualan, bukan skrip untuk dihafal bulat-bulat.**"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Kenapa saya masih kena bayar deduktibel?”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "\"Saya ingatkan insurans patut bayar semuanya.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Respons semula jadi:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Soalan yang wajar. Deduktibel itu pada asasnya bahagian yang anda setuju untuk uruskan sendiri. Sebagai pulangan, ia bantu kita susun perlindungan perubatan pada tahap sumbangan yang berbeza.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Soalan susulan:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Anda lebih suka bayar lebih sedikit setiap bulan untuk deduktibel kecil, atau jimat bulanan dan ketepikan sedikit duit untuk deduktibel?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Elakkan cakap:** \"Jangan risau, RM1,000 saja.\" RM1,000 mungkin kecil bagi ejen. Ia mungkin tidak kecil bagi pelanggan."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Had perubatan RM100,000 macam rendah.”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Apa yang mungkin mereka maksudkan:** \"Boleh ke ini tampung bil hospital yang serius?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Respons semula jadi:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Kerisauan itu memang wajar. Plan 150 terkini bermula dengan Had Perubatan Keseluruhan RM100,000. Tuntutan layak melebihi OML tidak berhenti begitu sahaja, tetapi lebihannya masuk ke susunan ko-takaful 20%, jadi pelanggan masih boleh ada pendedahan bayaran sendiri yang agak ketara untuk bil yang sangat besar.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian bandingkan secara jujur dengan Evolusi atau Signature jika pelanggan mahukan penampan perubatan tahunan yang lebih besar."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Saya dah ada kad perubatan syarikat.”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Respons semula jadi:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Itu sebenarnya bagus. Soalannya ialah sama ada anda mahu seluruh perlindungan perubatan anda terikat dengan pekerjaan anda. Kita juga boleh tengok sama ada perlindungan syarikat membenarkan kita reka pelan peribadi anda dengan deduktibel lebih tinggi.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Soalan susulan:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Anda tahu had tahunan syarikat anda dan apa jadi pada kad itu kalau anda berhenti kerja?\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Boleh saya ambil deduktibel paling murah saja?”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Betulkan salah faham dengan lembut:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Deduktibel yang lebih tinggi biasanya pilihan sumbangan bulanan yang lebih murah, sebab anda ambil tanggungjawab untuk lebih banyak kos hospital permulaan.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian bandingkan pilihan-pilihan yang ada dan bukannya memaksa satu pilihan."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Peraturan Penting & Nota Struktur 2026"
+      },
+      {
+        "type": "toggle",
+        "color": "red",
+        "title": "⚠️ Peraturan Penting Struktur MediShield 2026",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Di bawah struktur perniagaan baharu 2026 terkini, MediShield ditawarkan sebagai **Plan 150** (**Bilik & Penginapan RM150**, **OML RM100,000**).",
+              "Pilihan **Plan 200 / Plan 300** terdahulu dan **i-Medi Shield Booster Rider** tidak lagi menjadi sebahagian daripada struktur perniagaan baharu terkini.",
+              "**Deduktibel RM5,000** mempunyai sekatan pelan dan tidak tersedia untuk semua konfigurasi.",
+              "Jangan **sekali-kali** menggambarkan MediShield sebagai sekadar \"tiada had (unlimited)\" walaupun tiada had seumur hidup keseluruhan, kerana OML dan ko-takaful 20% melebihi OML masih menentukan cara tuntutan dibayar.",
+              "Sentiasa semak **PDS dan MPOS** terkini sebelum membentangkan pilihan pelanggan sedia ada atau membuat sebut harga perniagaan baharu."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "TERUSKAN PEMBELAJARAN",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) : latih Medical Protection dan Emergency Fund vs Insurance.",
+              "[Objection Handling](#module/objection-handling) : latih bantahan harga kad perubatan, deduktibel dan perlindungan sedia ada.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) : latih cara memulakan dan menggerakkan perbualan perubatan ke hadapan."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-evo-signature",
+    "notionId": "3d658ebd-2891-81f3-9d5e-d1a6dedf3900",
+    "slug": "igreat-evo-signature",
+    "name": "i-Great Evo (i-Medi Signature)",
+    "segment": "Medical",
+    "image": "./assets/notion/product-evo.png",
+    "summary": "Perlindungan perubatan had tinggi (OAL RM2J / RM3J, R&B RM250/RM400) yang memberi kebebasan penuh memilih hospital sambil memberi ganjaran deduktibel lebih rendah di hospital The Great Journey.",
+    "youtubeId": "",
+    "downloads": [],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "Sekilas Pandang i-Great Evo (i-Medi Signature)",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Evo + Rider i-Medi Signature ialah **pelan perlindungan perubatan had tinggi** yang direka untuk pelanggan yang mahukan perlindungan hospital swasta lebih kukuh, Bilik & Penginapan lebih tinggi dan lebih kebebasan dalam cara menggunakan kad perubatan mereka. Signature masih memberi ganjaran apabila menggunakan **The Great Journey (TGJ)** melalui deduktibel lebih rendah, tetapi mengikut laluan TGJ adalah **tidak wajib**."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "📚",
+        "color": "yellow",
+        "title": "Latihan & Rujukan Produk",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Belum ada video latihan khusus i-Medi Signature yang dibenamkan di sini lagi.** Buat masa ini, gunakan Product Info dan bahan rasmi syarikat terkini sebagai rujukan utama anda. Fokus dahulu pada peranan produk, struktur deduktibel, had tahunan dan bagaimana Signature berbeza daripada Evolusi."
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "**Product Info / Rujukan Agensi:** Gunakan Product Info i-Medi Signature terkini untuk perincian manfaat, umur penyertaan, tempoh menunggu, peraturan deduktibel, naik taraf (upgrade) dan pengunderaitan.",
+              "**Risalah / PDS:** Rujuk risalah rasmi pelanggan dan Lembaran Pendedahan Produk (PDS) yang diluluskan dalam folder sumber agensi sebaik sahaja tersedia."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Spesifikasi Ringkas"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pelan / Peringkat",
+          "Bilik & Penginapan (R&B)",
+          "Had Tahunan / Perubatan",
+          "Deduktibel",
+          "Laluan / Struktur Utama"
+        ],
+        "rows": [
+          [
+            "**Plan 250**",
+            "RM250/hari (naik 20% setiap kitaran 5 tahun tanpa tuntutan, sehingga 5 kali kenaikan, maks RM500)",
+            "**RM2,000,000** Had Tahunan Keseluruhan (tiada had seumur hidup keseluruhan)",
+            "Standard: **RM1,000 | RM3,000 | RM20,000** (Hospital TGJ: **RM500 | RM1,500 | RM15,000**) setiap tahun sijil",
+            "**TGJ TIDAK wajib** (kebebasan memilih hospital; TGJ beri deduktibel lebih rendah sebagai ganjaran)"
+          ],
+          [
+            "**Plan 400**",
+            "RM400/hari (naik 20% setiap kitaran 5 tahun tanpa tuntutan, sehingga 5 kali kenaikan, maks RM800)",
+            "**RM3,000,000** Had Tahunan Keseluruhan (tiada had seumur hidup keseluruhan)",
+            "Standard: **RM1,000 | RM3,000 | RM20,000** (Hospital TGJ: **RM500 | RM1,500 | RM15,000**) setiap tahun sijil",
+            "**TGJ TIDAK wajib** (kebebasan memilih hospital; TGJ beri deduktibel lebih rendah sebagai ganjaran)"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Apa Itu i-Medi Signature",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Rider i-Medi Signature ialah **rider Takaful Perubatan & Kesihatan** pilihan yang boleh dilampirkan pada **i-Great Evo**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tugas utamanya ialah menyediakan **jaring keselamatan perubatan tahunan yang besar** untuk kemasukan hospital, pembedahan dan rawatan pesakit luar terpilih yang layak."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Signature dibina berasaskan tiga idea:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**Had perubatan tahunan tinggi**",
+                    "**Deduktibel setiap tahun sijil**",
+                    "**Lebih fleksibiliti pemilihan hospital berbanding Evolusi**"
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Perlindungan perubatan had tinggi, dengan TGJ memberi anda deduktibel lebih baik bukannya bertindak sebagai laluan wajib."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "green",
+              "title": "Paling Sesuai Untuk",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pertimbangkan Signature untuk pelanggan yang:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Mahukan **had perubatan tahunan lebih tinggi**",
+                    "Mahukan **Bilik & Penginapan lebih tinggi** sejak awal",
+                    "Lebih suka kebebasan memilih tempat mereka menerima rawatan",
+                    "Mahukan pendedahan deduktibel yang boleh dijangka sepanjang tahun sijil",
+                    "Ada perlindungan perubatan syarikat dan mahukan sokongan peribadi yang kuat",
+                    "Merupakan golongan profesional, pemilik perniagaan atau keluarga yang risau tentang bil hospital sangat besar",
+                    "Mampu dengan selesa membayar penyelesaian perubatan yang lebih mantap"
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Saya nak perlindungan perubatan yang kuat, tapi saya tak nak perlindungan saya terlalu bergantung pada ikut satu laluan hospital sahaja.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "🛡️ Manfaat & Ciri Utama"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Tip:** Bahagian bertanda ▸ boleh diklik atau dibuka untuk perincian lanjut, penerangan jualan dan tip ejen."
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🏥 Had Tahunan Keseluruhan Tinggi",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Signature menyediakan dua pelan:"
+                },
+                {
+                  "type": "table",
+                  "headers": ["Pelan", "Bilik & Penginapan", "Had Tahunan Keseluruhan"],
+                  "rows": [
+                    ["**Plan 250**", "RM250/hari", "**RM2,000,000**"],
+                    ["**Plan 400**", "RM400/hari", "**RM3,000,000**"]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tiada **had seumur hidup keseluruhan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ini menjadikan Signature lebih mudah diposisikan kepada pelanggan yang risau bil hospital swasta yang besar menghabiskan perlindungan perubatan mereka."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "💰 Deduktibel Setiap Tahun Sijil",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Signature menggunakan deduktibel **setiap tahun sijil rider** bagi manfaat pesakit dalam dan manfaat berkaitan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pilihan deduktibel standard bukan TGJ ialah: **RM1,000 | RM3,000 | RM20,000**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sebarang deduktibel yang telah dibayar dalam tahun sijil yang sama akan terkumpul dan ditolak daripada deduktibel yang dikenakan untuk tuntutan kemasukan seterusnya dalam tahun itu."
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Contoh Mudah"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pelanggan pilih deduktibel RM1,000. Kemasukan hospital layak pertama: pelanggan bayar sehingga deduktibel berkenaan. Kemasukan hospital layak seterusnya dalam tahun sijil yang sama **tidak automatik mencipta deduktibel RM1,000 baharu dari sifar** jika deduktibel itu sudah dipenuhi."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧭 TGJ Memberi Deduktibel Lebih Rendah",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Mengikut laluan The Great Journey adalah **tidak wajib** di bawah Signature. Namun, apabila rawatan dijalankan di hospital TGJ, deduktibel mendapat diskaun:"
+                },
+                {
+                  "type": "table",
+                  "headers": ["Deduktibel Standard", "Deduktibel Hospital TGJ"],
+                  "rows": [
+                    ["RM1,000", "**RM500**"],
+                    ["RM3,000", "**RM1,500**"],
+                    ["RM20,000", "**RM15,000**"]
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Anggap TGJ di sini sebagai **ganjaran**, bukannya laluan wajib."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧓 Deduktibel RM20,000 Dengan Pengurangan Persaraan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Untuk umur penyertaan yang layak, deduktibel RM20,000 automatik berkurang kepada **RM1,000 pada umur tercapai 60 tahun**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jika rawatan dijalankan di hospital TGJ, deduktibel diskaun sepadan boleh menjadi **RM500**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Product Info menyatakan pengurangan deduktibel ini sendiri **tidak mengubah jumlah sumbangan rider**, walaupun potongan Tabarru' akan diselaraskan sewajarnya."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ini masuk akal untuk dewasa bekerja yang mempunyai manfaat perubatan majikan yang mahukan lapisan bencana peribadi yang kuat sekarang dan pendedahan lebih rendah masa tuntutan menjelang persaraan."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📈 Bilik & Penginapan Boleh Meningkat",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bilik & Penginapan meningkat sebanyak **20% selepas setiap kitaran 5 tahun lengkap**, tertakluk kepada syarat tiada tuntutan yang berkenaan, sehingga **5 kali kenaikan**."
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Plan 250 boleh meningkat sehingga **RM500**",
+                    "Plan 400 boleh meningkat sehingga **RM800**"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tuntutan boleh memulakan semula kitaran 5 tahun berkaitan berdasarkan peraturan rider."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🩺 Rawatan Pesakit Luar Terpilih",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Signature merangkumi rawatan pesakit luar untuk keadaan terpilih seperti:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Demam Denggi (Dengue Fever)",
+                    "Virus Zika",
+                    "Demam Chikungunya",
+                    "Influenza A",
+                    "Influenza B",
+                    "Penyakit Tangan, Kaki dan Mulut (HFMD)",
+                    "Bronkitis",
+                    "Pneumonia"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Senarai ini boleh dilanjutkan oleh GETB dari semasa ke semasa."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Untuk manfaat rawatan pesakit luar ini, **ko-takaful 5% dikenakan, dihadkan pada RM500 setiap tahun sijil**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ko-takaful yang telah dibayar di bawah manfaat pesakit luar ini dikira dahulu dan boleh menolak deduktibel yang perlu dibayar untuk tahun tersebut."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🚨 Bayaran Bersama Boleh Dikecualikan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bayaran bersama yang berkenaan boleh dikecualikan untuk rawatan layak berikut:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Rawatan Kecemasan",
+                    "Rawatan susulan pesakit luar akibat Kanser",
+                    "Dialisis Buah Pinggang Pesakit Luar",
+                    "Rawatan di Fasiliti Kesihatan Kerajaan"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sama ada kes layak sebagai kecemasan tertakluk kepada definisi rider dan penilaian GETB."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🏥 Perlindungan Hospital & Pembedahan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Signature menanggung perbelanjaan perubatan layak seperti:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Bilik & Penginapan Hospital",
+                    "Unit Rawatan Rapi (ICU)",
+                    "Bekalan dan perkhidmatan hospital",
+                    "Yuran pembedahan",
+                    "Bilik pembedahan",
+                    "Yuran pakar bius",
+                    "Lawatan doktor pakar di dalam hospital"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Manfaat ini umumnya dibayar balik seperti yang dicaj (as charged), tertakluk kepada had tahunan, caj munasabah dan biasa (reasonable and customary), deduktibel dan terma rider."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧪 Manfaat Pra & Pasca-Hospitalisasi",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Manfaat layak termasuk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Ujian diagnostik pra-hospitalisasi",
+                    "Rundingan pakar pra-hospitalisasi",
+                    "Ubat-ubatan & rawatan pra-hospitalisasi",
+                    "Rawatan pasca-hospitalisasi",
+                    "Pembedahan harian pesakit luar",
+                    "Rawatan kanser pesakit luar",
+                    "Rawatan dialisis buah pinggang pesakit luar"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧬 Rawatan Perubatan Lanjutan (Advanced Medical Treatments)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Product Info menyatakan Signature melindungi **19 keadaan di bawah Rawatan Perubatan Lanjutan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Senarai penuh disimpan dalam lampiran produk dan boleh disemak semula oleh GETB dari semasa ke semasa."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jangan janjikan rawatan lanjutan tertentu melainkan ia disahkan dalam rujukan syarikat terkini."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📱 Manfaat Berguna Lain",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Manfaat lain termasuk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Rawatan Kemalangan Kecemasan Pesakit Luar sehingga RM5,000 setiap tahun sijil",
+                    "Yuran Ambulans",
+                    "Pemindahan Organ sebagai penerima, sekali seumur hidup",
+                    "Kanta Intraokular (Intraocular Lens) sehingga RM4,000 sebelah mata / RM8,000 seumur hidup",
+                    "Elaun Tunai Harian di Hospital Kerajaan Malaysia",
+                    "Manfaat Penjaga Harian untuk kemasukan hospital anak yang layak",
+                    "Supreme Assist",
+                    "Executive Second Opinion",
+                    "Caj cukai Malaysia yang layak ke atas manfaat yang dilindungi"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cara Memposisikan Evo (Signature)"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Idea Teras",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Jangan mulakan dengan angka RM3 juta. Mulakan dengan masalah yang pelanggan benar-benar ambil peduli.**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau anda pernah perlukan rawatan hospital swasta yang serius, soalan utamanya ialah sama ada kad perubatan anda beri cukup ruang untuk pilih rawatan tanpa bil besar menjadi masalah keluarga anda.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian hubungkan Signature dengan kerisauan itu: **had perubatan tahunan yang besar, struktur deduktibel tahunan dan lebih kebebasan memilih hospital.**"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "💬 Pelanggan Mahukan Perlindungan Perubatan Kuat",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Kalau kerisauan anda ialah bil hospital yang besar, Signature beri sama ada RM2 juta atau RM3 juta perlindungan perubatan tahunan bergantung kepada pelan, tanpa had seumur hidup.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian terangkan deduktibel dan Bilik & Penginapan."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🏢 Pelanggan Ada Perlindungan Perubatan Syarikat",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Kad perubatan syarikat anda boleh jadi berguna sebagai lapisan pertama. Selepas itu kita boleh tengok sama ada deduktibel peribadi yang lebih tinggi masuk akal supaya pelan peribadi anda lindungi anda daripada bil hospital yang jauh lebih besar yang mungkin tak ditampung penuh oleh manfaat syarikat.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sentiasa sahkan had tahunan sebenar syarikat dan peraturan penyelarasan manfaat (coordination of benefits) sebelum mencadangkan deduktibel tinggi."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "🧭 Pelanggan Risau Tentang The Great Journey",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Signature berbeza daripada Evolusi di sini. Anda tidak diwajibkan ikut laluan penuh Great Journey. Anda masih boleh guna hospital layak lain tertakluk kepada terma rider. Kalau anda guna hospital Great Journey, deduktibel anda jadi lebih rendah.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian tanya: *\"Adakah kebebasan memilih hospital penting untuk anda, atau anda selesa ikut laluan berpandu kalau ia bantu jadikan pelan perubatan lebih cekap kos?\"*"
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "💰 Pelanggan Mahukan Sumbangan Paling Murah",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jangan terus melompat ke deduktibel RM20,000."
+                },
+                {
+                  "type": "quote",
+                  "text": "Tanya: \"Kalau anda masuk wad esok, berapa jumlah yang anda boleh bayar sendiri dengan selesa tanpa meminjam atau sentuh duit untuk komitmen lain?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Deduktibel mesti sepadan dengan kemampuan kewangan sebenar pelanggan, bukan sekadar menghasilkan sebut harga paling rendah."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "green",
+        "title": "🗣️ Penerangan Mudah Untuk Pelanggan",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "\"Signature ialah rider perubatan had lebih tinggi kami untuk Evo. Anda boleh pilih sama ada bilik RM250 dengan perlindungan tahunan RM2 juta, atau bilik RM400 dengan perlindungan tahunan RM3 juta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Deduktibel dikira merentasi tahun sijil, dan anda ada lebih kebebasan memilih hospital berbanding Evolusi. Kalau anda guna hospital Great Journey, deduktibel anda jadi lebih rendah."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jadi idea utamanya ialah perlindungan perubatan yang kuat, had tahunan tinggi dan lebih fleksibiliti dalam cara anda guna kad tersebut.\""
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Alat Jualan (Sales Tools)"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🧩 Konsep Disyorkan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pelajaran Concept Selling ini paling sesuai untuk perbualan Signature:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "[Medical Protection](#concept/medical-protection) : melindungi simpanan daripada kos perubatan",
+                    "[Emergency Fund Vs Insurance](#concept/emergency-fund-vs-insurance) : bila pelanggan kata mereka boleh guna simpanan",
+                    "[Circle Of Life](#concept/circle-of-life) : membuka perbualan perancangan kewangan yang lebih besar"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧮 Contoh Kes Berguna",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Golongan profesional yang mahukan perlindungan hospital swasta kuat dan fleksibiliti pilih hospital",
+                    "Pekerja yang guna perubatan syarikat sebagai lapisan pertama dengan deduktibel peribadi lebih tinggi",
+                    "Pemilik perniagaan yang mahukan jaring keselamatan perubatan besar tanpa bergantung pada manfaat majikan",
+                    "Ibu bapa yang mengunci perlindungan perubatan had tinggi untuk anak semasa sihat",
+                    "Pelanggan Evo sedia ada yang membandingkan Evolusi dengan Signature",
+                    "Pelanggan Shield sedia ada yang menyemak sama ada had perubatan semasa masih bersesuaian"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🎭 Idea Latihan Perbualan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Gunakan ini sebagai latihan main peranan selepas mempelajari produk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "\"Kenapa Signature lebih mahal daripada Evolusi?\"",
+                    "\"Adakah saya wajib guna hospital Great Journey?\"",
+                    "\"Kenapa saya masih perlukan deduktibel?\"",
+                    "\"Saya dah ada kad perubatan syarikat.\"",
+                    "\"Deduktibel RM20,000 bunyinya tak masuk akal.\"",
+                    "\"Betul ke perlu RM2 juta atau RM3 juta?\""
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Bantahan Biasa (Common Objections)"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Gunakan ini untuk memahami kerisauan di sebalik bantahan. Jangan hafal bulat-bulat.** Buka bahagian yang paling dekat dengan soalan pelanggan, kemudian jawab secara semula jadi."
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Adakah saya wajib ikut The Great Journey?”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Respons semula jadi:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Tidak. Signature tidak mewajibkan laluan penuh TGJ. Kelebihan menggunakan hospital TGJ ialah deduktibel anda menjadi lebih rendah.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Soalan susulan:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Adakah mempunyai lebih kebebasan dalam pilihan hospital penting untuk anda?\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Kenapa saya masih kena bayar deduktibel?”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Respons semula jadi:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Deduktibel ialah bahagian yang anda setuju untuk tanggung sendiri sebelum rider perubatan mengambil alih baki yang layak. Yang penting ialah memilih jumlah yang benar-benar selesa untuk anda.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Soalan susulan:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Anda lebih rela bayar lebih setiap bulan untuk deduktibel kecil, atau simpan lebih banyak duit dalam tangan setiap bulan dan terima jumlah lebih besar masa tuntutan?\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Deduktibel RM20,000 terlalu tinggi.”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Respons semula jadi:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Kalau macam tu kita tak patut pilih RM20,000. Pilihan itu hanya masuk akal kalau anda ada perlindungan perubatan syarikat yang cukup, rizab tunai atau kemampuan kewangan untuk serap jumlah itu dengan selesa.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jangan jual deduktibel tinggi semata-mata kerana sebut harganya lebih murah."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Saya dah ada kad perubatan syarikat.”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Respons semula jadi:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Itu bagus, sebab kita mungkin boleh guna kad syarikat sebagai lapisan pertama anda. Soalan lebih besarnya ialah sama ada anda mahu seluruh perlindungan perubatan anda terikat pada pekerjaan anda.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Soalan susulan:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Anda tahu had tahunan syarikat anda dan sama ada perlindungan itu bersambung kalau anda berhenti kerja atau bersara?\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“Kenapa Signature berbanding Evolusi?”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Respons semula jadi:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Evolusi lebih dibina sekitar laluan penjagaan berpandu dan kecekapan kos. Signature bagi anda Bilik & Penginapan lebih tinggi, had tahunan lebih tinggi dan lebih kebebasan dalam pilihan hospital. Yang mana lebih tepat bergantung sama ada anda lebih utamakan kemampuan dan laluan berpandu, atau perlindungan lebih tinggi dan fleksibiliti.\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "“RM2 juta atau RM3 juta bunyinya melampau.”",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Respons semula jadi:**"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Tujuannya bukan sebab kita jangka anda guna RM3 juta setiap tahun. Had tahunan itu ada supaya satu kejadian perubatan serius tidak memaksa anda buat keputusan rawatan berdasarkan sama ada baki kad masih cukup atau tidak.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Peraturan Penting & Perbandingan"
+      },
+      {
+        "type": "toggle",
+        "color": "purple",
+        "title": "⚖️ Signature vs Evolusi: Panduan Pantas Ejen",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": ["Ciri", "Signature", "Evolusi"],
+            "rows": [
+              ["Bilik & Penginapan", "RM250 / RM400", "RM150 / RM200"],
+              ["Had Tahunan Keseluruhan", "RM2j / RM3j", "RM1.5j / RM2j"],
+              ["Asas deduktibel", "Setiap tahun sijil", "Setiap tahun sijil"],
+              ["TGJ", "Tidak wajib; deduktibel lebih rendah di hospital TGJ", "Laluan berpandu; bayaran bersama lebih rendah apabila diikuti"],
+              ["Paling sesuai", "Perlindungan lebih tinggi + fleksibiliti", "Nilai kuat + kecekapan kos"]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "red",
+        "title": "⚠️ Peraturan Produk Penting",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "Signature ialah rider **pengunderaitan penuh (full-underwriting)**.",
+              "Manfaat penyakit umumnya mempunyai **tempoh menunggu 30 hari**.",
+              "Penyakit tertentu mempunyai **tempoh menunggu 120 hari**.",
+              "Kecederaan akibat kemalangan tidak mempunyai tempoh menunggu penyakit yang sama dari tarikh kuat kuasa risiko.",
+              "Signature tidak boleh wujud bersama MediShield, MediShield Step Up atau Evolusi pada sijil yang sama.",
+              "Menukar daripada MediShield kepada Signature dianggap sebagai **naik taraf (upgrade)** dan pengunderaitan dikenakan.",
+              "Naik taraf pelan perubatan menggunakan **umur tercapai semasa** pelanggan untuk sumbangan.",
+              "Tempoh menunggu 30 hari / 120 hari yang baharu dikenakan ke atas manfaat yang dinaik taraf bermula dari tarikh kuat kuasa naik taraf.",
+              "Umur penyertaan bergantung kepada umur tamat tempoh dan deduktibel. Umur penyertaan 61 hingga 70 tertakluk kepada pemeriksaan perubatan wajib di mana berkenaan.",
+              "Sentiasa semak Product Info, PDS dan MPOS terkini sebelum menjanjikan kelayakan atau jumlah sumbangan tepat."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "TERUSKAN PEMBELAJARAN",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Sebaik sahaja anda faham Signature, bergerak daripada ilmu produk ke latihan perbualan pelanggan sebenar:**"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) : latih Medical Protection dan Emergency Fund vs Insurance.",
+              "[Objection Handling](#module/objection-handling) : latih bantahan harga kad perubatan, deduktibel dan perlindungan sedia ada.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) : latih cara memulakan dan menggerakkan perbualan perubatan ke hadapan."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-yaqeen",
+    "notionId": "3bf58ebd-2891-80b1-b6a5-deee0eee2a13",
+    "slug": "igreat-yaqeen",
+    "name": "i-Great Yaqeen",
+    "segment": "Critical Illness",
+    "image": "./assets/notion/product-yaqeen.png",
+    "summary": "Perlindungan tunai sekaligus Penyakit Kritikal khusus (50 Penyakit Kritikal Dewasa + 11 Penyakit Kritikal Kanak-kanak) serta Manfaat Penjagaan Penting ICU RM10,000 sehingga umur 80 tahun.",
+    "youtubeId": "YmCwmB5exLg",
+    "downloads": [
+      {
+        "label": "Slaid Latihan i-Great Yaqeen",
+        "url": "https://drive.google.com/file/d/1vK4zgrDPdUCkl44rYfKc3wBe5b-vE1Cl/view?usp=sharing",
+        "note": "Gunakan untuk belajar produk, penerangan rider dan ulang kaji dalaman."
+      },
+      {
+        "label": "Lembaran Pendedahan Produk (PDS)",
+        "url": "https://drive.google.com/file/d/1ZK2KG4efgxM4q5-ywXZtdZuRM2GoZ2lD/view?usp=sharing",
+        "note": "Gunakan semasa menyemak terma produk terkini, manfaat, pengecualian, caj dan perincian rider."
+      },
+      {
+        "label": "Risalah Produk (Brochure)",
+        "url": "https://drive.google.com/file/d/1WBTH80kp0ACCSDyZrK9ObAPizZunxrrY/view?usp=sharing",
+        "note": "Gunakan untuk ringkasan mudah manfaat produk dan contoh kes."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "Sekilas Pandang i-Great Yaqeen",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Yaqeen ialah pelan Takaful Bertempoh Sumbangan yang direka untuk memberi pelanggan wang tunai sekaligus apabila penyakit serius berlaku: wang yang mereka boleh gunakan untuk kehidupan, pendapatan, pemulihan atau komitmen keluarga, bukan sekadar bil hospital."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Spesifikasi Ringkas"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Pelan / Peringkat",
+          "Bilik & Penginapan (R&B)",
+          "Had Tahunan / Perubatan",
+          "Deduktibel",
+          "Laluan / Struktur Utama"
+        ],
+        "rows": [
+          [
+            "**i-Great Yaqeen** (Pelan Bertempoh CI Khusus)",
+            "Tiada kaitan (Manfaat tunai sekaligus, bukan kad perubatan hospital)",
+            "**Min Jumlah Asas Dilindungi (BSC) RM100,000** (lebih tinggi antara BSC atau nilai PIA; Kanak-kanak umur 1-18 dihadkan 50% BSC; Angioplasti 10% sehingga RM25,000)",
+            "Tiada (Tempoh menunggu: **30 hari** umum / **60 hari** kanser & kardiovaskular)",
+            "Tempoh perlindungan & sumbangan hingga **umur 80 hari jadi berikutnya**; 50 CI Dewasa + 11 CI Kanak-kanak + **RM10,000** Manfaat Penjagaan Penting ICU (sehingga 2 kali)"
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Apa Itu Yaqeen",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Great Yaqeen ialah **pelan Takaful berfokuskan Penyakit Kritikal (Critical Illness)**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Manfaat utamanya ialah pembayaran tunai sekaligus apabila Orang yang Dilindungi didiagnosis dengan salah satu Penyakit Kritikal yang layak, tertakluk kepada definisi, tempoh menunggu dan terma sijil."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ini berbeza daripada kad perubatan. Kad perubatan terutamanya membantu membayar perbelanjaan perubatan yang layak. Yaqeen memberikan **wang tunai kepada pelanggan** apabila Penyakit Kritikal yang layak berlaku. Wang itu berpotensi digunakan untuk perkara seperti:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Menggantikan pendapatan yang hilang",
+                    "Perbelanjaan isi rumah",
+                    "Kos pemulihan",
+                    "Membayar komitmen bulanan",
+                    "Menyara ahli keluarga",
+                    "Mengambil cuti rehat daripada kerja"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pelan ini juga merangkumi Manfaat Penjagaan Penting (Essential Care Benefit) untuk kemasukan ICU yang layak."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "green",
+              "title": "Paling Sesuai Untuk",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pertimbangkan Yaqeen untuk pelanggan yang:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Sudah ada kad perubatan tetapi tiada perlindungan tunai Penyakit Kritikal",
+                    "Sangat bergantung kepada gaji atau pendapatan bulanan",
+                    "Akan terkesan kewangan teruk jika tidak dapat bekerja beberapa bulan",
+                    "Bekerja sendiri atau pemilik perniagaan",
+                    "Mempunyai tanggungan",
+                    "Mempunyai komitmen bulanan yang besar",
+                    "Mahukan perlindungan Penyakit Kritikal khusus berbanding melampirkan rider CI lebih kecil pada pelan lain",
+                    "Mahukan perlindungan berlanjutan sehingga umur 80 tahun hari jadi berikutnya",
+                    "Mahukan pelan yang turut melindungi Penyakit Kritikal kanak-kanak apabila diambil untuk anak"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Prospek Biasa"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Kad perubatan saya boleh bayar bil hospital, tapi kalau saya tak boleh kerja enam bulan, siapa nak bayar semua komitmen lain?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Itulah masalah yang Yaqeen direka untuk selesaikan."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "🛡️ Manfaat & Ciri Utama"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Tip:** Bahagian bertanda ▸ boleh diklik atau dibuka untuk perincian lanjut, penerangan jualan dan tip ejen."
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "❤️ Manfaat Penyakit Kritikal",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Apabila didiagnosis dengan Penyakit Kritikal yang layak, manfaat adalah berdasarkan **yang mana lebih tinggi antara Jumlah Asas Dilindungi (BSC) atau nilai akaun PIA**, tertakluk kepada peraturan bayaran khusus bagi Kejadian Dilindungi."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Untuk Orang yang Dilindungi dewasa berumur 19 tahun hari jadi berikutnya dan ke atas, kejadian Penyakit Kritikal penuh yang layak boleh menyediakan **100% daripada Jumlah Bayaran yang berkenaan**."
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Contoh Mudah Ejen"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pelanggan ada **Jumlah Asas Dilindungi RM200,000**. Jika pelanggan didiagnosis dengan Penyakit Kritikal penuh yang layak dan syarat-syarat berkaitan dipenuhi, pelan boleh menyediakan bayaran Penyakit Kritikal yang berkenaan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Wang itu dibayar sebagai **wang tunai sekaligus (lump sum)**, bukannya bayaran balik bil hospital. Jumlah tuntutan tepat tetap tertakluk kepada formula sijil dan nilai PIA."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🩺 50 Penyakit Kritikal",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Dokumen produk menyenaraikan **50 Penyakit Kritikal** untuk Orang yang Dilindungi yang layak dari umur 1 tahun hari jadi berikutnya ke atas. Contohnya termasuk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Kanser dengan tahap keterukan tertentu",
+                    "Serangan Jantung dengan tahap keterukan tertentu",
+                    "Strok yang menyebabkan defisit neurologi kekal",
+                    "Kegagalan Buah Pinggang yang memerlukan dialisis atau pemindahan",
+                    "Pembedahan Pintasan Arteri Koronari (CABG)",
+                    "Penyakit Alzheimer / Demensia Teruk",
+                    "Pembedahan Otak",
+                    "Pemindahan Organ Utama / Sumsum Tulang",
+                    "Penyakit Parkinson dengan tahap keterukan tertentu",
+                    "Sklerosis Berbilang (Multiple Sclerosis)",
+                    "Penyakit Terminal"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Definisi penyakit yang tepat sangat penting. Diagnosis pelanggan mesti memenuhi definisi kontrak, bukan sekadar mempunyai nama umum penyakit yang sama."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "⏳ Tempoh Menunggu Dikenakan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Dokumen produk memisahkan Penyakit Kritikal kepada tempoh menunggu yang berbeza."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kebanyakan keadaan yang disenaraikan mempunyai **tempoh menunggu 30 hari**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Keadaan kardiovaskular dan berkait kanser tertentu mempunyai **tempoh menunggu 60 hari**. Senarai 60 hari termasuk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Kanser dengan tahap keterukan tertentu",
+                    "Pembedahan Pintasan Arteri Koronari",
+                    "Serangan Jantung dengan tahap keterukan tertentu",
+                    "Penyakit Arteri Koronari Serius",
+                    "Angioplasti dan Rawatan Invasif Lain untuk Penyakit Arteri Koronari"
+                  ]
+                },
+                {
+                  "type": "quote",
+                  "text": "Ejen jangan sesekali beritahu prospek: \"Anda terus dilindungi untuk CI serta-merta.\""
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🫀 Manfaat Angioplasti",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Angioplasti dan Rawatan Invasif Lain untuk Penyakit Arteri Koronari **tidak** membayar penuh Jumlah Asas Dilindungi."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Bayaran dihadkan kepada **10% daripada Jumlah Asas Dilindungi**, tertakluk kepada maksimum **RM25,000 setiap Orang yang Dilindungi**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Selepas tuntutan Angioplasti, Jumlah Asas Dilindungi dan nilai PIA berkaitan akan dikurangkan mengikut peraturan pelan. Baki perlindungan CI yang layak boleh diteruskan."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "👶 Perlindungan Penyakit Kritikal Kanak-kanak",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Untuk Orang yang Dilindungi kanak-kanak dari umur 1 hingga 18 tahun hari jadi berikutnya, Yaqeen turut melindungi **11 Penyakit Kritikal Kanak-kanak**, termasuk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Asma",
+                    "Diabetes Jenis 1",
+                    "Penyakit Kawasaki",
+                    "Artritis Reumatoid Juvenil",
+                    "Epilepsi",
+                    "Glomerulonefritis dengan Sindrom Nefrotik",
+                    "Kecacatan Intelektual akibat Penyakit atau Kemalangan",
+                    "Obesiti Morbid Remaja",
+                    "Sindrom Nefrotik",
+                    "Kolangitis",
+                    "Anemia Aplastik"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Untuk CI Kanak-kanak yang layak atau CI umum yang layak berlaku dalam julat umur ini, Jumlah Bayaran dihadkan kepada **50% daripada Jumlah Asas Dilindungi**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Selepas tuntutan sedemikian, BSC dan PIA akan dikurangkan sewajarnya. Tiada lagi manfaat CI dibayar semasa zaman kanak-kanak sehingga Orang yang Dilindungi mencapai umur 19 tahun hari jadi berikutnya, di mana baki perlindungan CI yang layak boleh diguna pakai."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🚑 Manfaat Penjagaan Penting (Essential Care Benefit)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jika Orang yang Dilindungi dimasukkan ke **Unit Rawatan Rapi (ICU) selama sekurang-kurangnya 5 hari berturut-turut** disebabkan punca yang layak, **RM10,000 tunai sekaligus** akan dibayar daripada Dana Tabarru'."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Manfaat ini boleh dituntut sehingga **2 kali seumur hidup**. Untuk tuntutan kedua:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Ia mesti berlaku sekurang-kurangnya **12 bulan selepas tarikh kejadian tuntutan Penjagaan Penting pertama**",
+                    "Ia mesti berpunca daripada **kejadian yang berbeza**"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Penting: tuntutan Penjagaan Penting **tidak mengurangkan Jumlah Asas Dilindungi (BSC)**."
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Contoh Mudah"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pelanggan dimasukkan ke ICU selama 6 hari berturut-turut akibat keadaan serius yang layak. Mereka boleh menerima **RM10,000 Manfaat Penjagaan Penting** walaupun keadaan itu tidak berakhir dengan tuntutan Penyakit Kritikal, tertakluk kepada terma pelan."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🏁 Manfaat Kematangan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jika sijil mencapai kematangan, sebarang baki dalam **Akaun Individu Peserta (PIA)** akan dibayar."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Dokumen produk dalaman menyatakan manfaat kematangan adalah **dianggarkan sekurang-kurangnya bersamaan jumlah sumbangan yang dibayar untuk umur penyertaan 50 tahun ke bawah**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Oleh sebab dokumen menggunakan perkataan **dianggarkan (estimated)**, ejen tidak boleh membentangkan ini sebagai pulangan terjamin secara menyeluruh tanpa menyemak Ilustrasi Manfaat terkini dan terma sijil."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "📆 Perlindungan Hingga Umur 80 Tahun",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Yaqeen menyediakan perlindungan sehingga **Umur 80 tahun hari jadi berikutnya**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tempoh pembayaran sumbangan mengikut tempoh perlindungan yang sama. Ini bermakna Yaqeen bukan produk bayaran terhad (limited-pay) seperti sesetengah pelan lain dalam Product Academy."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "👤 Umur Penyertaan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Dokumen produk yang dimuat naik menyatakan:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**Minimum:** Umur tercapai 14 hari",
+                    "**Maksimum:** Umur 60 tahun hari jadi berikutnya",
+                    "**Jumlah Asas Dilindungi Minimum:** RM100,000"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sijil berganda dibenarkan tertakluk kepada had maksimum yang berkenaan."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🩻 Pengunderaitan Penuh",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Yaqeen memerlukan **pengunderaitan penuh**. Kesihatan, pekerjaan, hobi/aktiviti berisiko dan faktor risiko berkaitan lain boleh mempengaruhi penerimaan dan sumbangan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Dokumen produk juga membenarkan kes sub-standard berpotensi ditawarkan dengan caj tambahan (loading) bergantung kepada penilaian pengunderaitan."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cara Memposisikan Yaqeen"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Idea Teras",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Jangan Mula Dengan Senarai 50 Penyakit.** Elakkan: \"Pelan ini lindungi 50 CI termasuk kanser, strok, serangan jantung...\" Itu berguna secara teknikal tetapi lemah dari segi jualan."
+          },
+          {
+            "type": "quote",
+            "text": "Mulakan dengan: \"Kad perubatan anda bayar hospital. Tapi kalau anda yang bergaji RM5,000 setiap bulan dan anda tak boleh bekerja selama enam bulan, dari mana datangnya RM30,000 itu?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Sekarang barulah pelanggan faham masalah kewangan tersebut. Kemudian perkenalkan Yaqeen."
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "💵 Posisikan Sebagai Perlindungan Pendapatan Semasa Sakit",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Bila anda sakit teruk, masalahnya bukan bil hospital sahaja. Pendapatan anda boleh terhenti sedangkan bil biasa anda tidak berhenti.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ansuran rumah, sewa, ansuran kereta, makanan, belanja anak-anak dan tempoh pemulihan semuanya berjalan terus. Pasangan juga mungkin perlu ambil cuti kerja. **Yaqeen bagi pelanggan wang tunai, bukan sekadar bayaran balik perubatan.**"
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "💼 Untuk Pekerja Bergaji",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "Tanya: \"Berapa lama syarikat anda akan terus bayar gaji penuh anda kalau anda sakit serius?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jawapannya mungkin bergerak daripada cuti sakit bergaji kepada cuti hospitalisasi, gaji dikurangkan dan akhirnya cuti tanpa gaji. Kemudian kirakan jurang pendapatan yang berpotensi berlaku."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "👨‍👩‍👧 Untuk Ibu Bapa",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Untuk ibu bapa yang mengambil Yaqeen untuk anak:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Dengan anak-anak, kesan kewangannya bukan kos rawatan mereka sahaja. Salah seorang ibu atau bapa mungkin perlu berhenti kerja sementara untuk jaga mereka.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian terangkan struktur CI Kanak-kanak dan Manfaat Penjagaan Penting."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "blue",
+              "title": "🏥 Untuk Seseorang Yang Sudah Ada Kad Perubatan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jangan beritahu mereka: \"Kad perubatan anda tak cukup.\""
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Kad perubatan anda memang dah selesaikan satu masalah: kos rawatan. Apa yang saya semak ialah sama ada anda dah selesaikan masalah kedua: apa jadi pada pendapatan anda semasa anda sedang pulih?\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian tanya: **\"Kalau doktor minta anda berhenti bekerja enam bulan, bolehkah simpanan anda menampung semuanya dengan selesa?\"**"
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🏪 Untuk Pemilik Perniagaan atau Bekerja Sendiri",
+              "blocks": [
+                {
+                  "type": "quote",
+                  "text": "\"Kalau anda sendiri yang menggerakkan perniagaan itu, sakit boleh menjejaskan kedua-duanya: pendapatan peribadi anda dan perniagaan itu sendiri.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Bayaran tunai CI boleh membantu penggantian pendapatan isi rumah, perbelanjaan perniagaan, pengganti sementara, komitmen pinjaman dan tempoh pemulihan."
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "green",
+              "title": "🗣️ Penerangan Mudah Untuk Pelanggan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "\"Kad perubatan bayar bil hospital terus, manakala i-Great Yaqeen bayar wang tunai terus kepada anda apabila didiagnosis dengan Penyakit Kritikal yang layak, bermula dari perlindungan RM100,000 sehingga umur 80 tahun."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ia melindungi 50 Penyakit Kritikal Dewasa (serta 11 Penyakit Kritikal Kanak-kanak jika diambil untuk anak), malah ada Manfaat Penjagaan Penting RM10,000 jika dimasukkan ke ICU selama 5 hari berturut-turut tanpa mengurangkan jumlah perlindungan CI utama anda."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Dengan cara itu, komitmen keluarga, pinjaman rumah dan kos pemulihan tetap terjaga walaupun anda tak dapat bekerja berbulan-bulan.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Alat Jualan (Sales Tools)"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "title": "🧩 Konsep Disyorkan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "[Father's Concept](#concept/fathers-concept) : memahami apa yang berlaku apabila pendapatan terhenti semasa sakit serius",
+                    "[Emergency Fund Vs Insurance](#concept/emergency-fund-vs-insurance) : bila pelanggan kata simpanan boleh menampung risiko",
+                    "[L.I.F.E - Four Needs](#concept/life-four-needs) : mengenal pasti sama ada perlindungan pendapatan ialah jurang utama",
+                    "[Circle Of Life](#concept/circle-of-life) : menghubungkan perlindungan CI dengan pelan kewangan pelanggan yang lebih luas"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "title": "🧮 Contoh Kes Berguna",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Pekerja bergaji dengan cuti sakit / cuti hospitalisasi bergaji yang terhad",
+                    "Pelanggan bekerja sendiri yang pendapatannya berhenti apabila mereka berhenti bekerja",
+                    "Pelanggan yang ada kad perubatan tetapi tiada perlindungan tunai Penyakit Kritikal",
+                    "Ibu bapa dengan komitmen bulanan besar dan tanggungan",
+                    "Pelanggan dengan simpanan kukuh yang masih mahu melindungi tempoh pemulihan yang panjang"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "title": "🎭 Idea Latihan Perbualan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "\"Saya dah ada kad perubatan.\"",
+                    "\"Syarikat masih akan bayar gaji saya.\"",
+                    "\"Saya ada simpanan kalau sakit.\"",
+                    "\"Saya muda dan sihat lagi.\"",
+                    "Susulan selepas menghantar sebut harga CI"
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Bantahan Biasa (Common Objections)"
+      },
+      {
+        "type": "paragraph",
+        "text": "**Gunakan ini sebagai panduan perbualan, bukan skrip untuk dihafal bulat-bulat.**"
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Saya dah ada kad perubatan.”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka sebenarnya maksudkan:** \"Saya rasa perlindungan perubatan dan Penyakit Kritikal buat benda yang sama.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons semula jadi:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Bagus tu, kad perubatan anda uruskan kos rawatan yang layak. Perlindungan CI uruskan masalah yang berbeza: duit tunai untuk anda semasa anda sakit.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau bil hospital anda dibayar penuh tapi anda tak boleh kerja selama enam bulan, kewangan anda masih okay tak?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Elakkan cakap:** \"Kad perubatan tak guna tanpa CI.\" Kedua-duanya menyelesaikan masalah yang berbeza."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Syarikat saya bayar cuti sakit.”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka sebenarnya maksudkan:** \"Saya rasa pendapatan saya sudah dilindungi.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons semula jadi:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Itu berguna. Saya cuma nak semak berapa lama gaji penuh itu bersambung. Penyakit serius boleh makan masa lebih panjang daripada tempoh cuti sakit bergaji syarikat.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Lepas cuti bergaji anda habis, apa jadi pada gaji anda?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“RM100,000 sudah cukup.”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons semula jadi:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Mungkin cukup. Jom kita kira apa yang RM100,000 tu patut gantikan daripada meneka.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Contoh: Komitmen bulanan = RM5,000. RM100,000 / RM5,000 = **20 bulan** sebelum mengambil kira kos pemulihan tambahan."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Berapa bulan pendapatan yang anda nak lindungi kalau anda tak boleh bekerja?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Kenapa saya perlukan RM200k atau RM300k semata-mata sebab sakit?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka sebenarnya maksudkan:** \"Angka tu rasa terlalu besar.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons semula jadi:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Jumlah itu bukan untuk penyakit tu sendiri. Ia menggantikan kerosakan kewangan yang penyakit itu boleh sebabkan.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian kira: **Pendapatan bulanan x tempoh pemulihan diingini + komitmen utama**"
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Adakah setiap diagnosis kanser akan dibayar?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons semula jadi:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Tidak. Penyakit itu mesti memenuhi definisi di dalam sijil. Contohnya, pelan ini secara khusus menerangkan kanser dengan tahap keterukan tertentu dan tidak melindungi kanser peringkat sangat awal di bawah definisi tersebut.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Anda nak saya tunjukkan definisi sebenar berbanding sekadar nama penyakit sahaja?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Elakkan cakap:** \"Kanser memang confirm bayar.\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "“Boleh ke saya tuntut lebih daripada sekali?”",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons semula jadi:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Ia bergantung pada manfaat dan apa yang sudah dibayar. Yaqeen bukan pelan CI tuntutan berganda tanpa had yang ringkas. Sesetengah tuntutan separa, seperti Angioplasti atau CI Kanak-kanak yang layak, mengurangkan baki Jumlah Asas Dilindungi. Manfaat Penjagaan Penting pula ada struktur dua tuntutan tersendiri yang berasingan.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Anda terutamanya cari satu jumlah perlindungan tunai sekaligus yang kuat, atau memang cari struktur CI pelbagai peringkat / tuntutan berganda?\""
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Peraturan Penting & Pengunderaitan"
+      },
+      {
+        "type": "toggle",
+        "color": "red",
+        "title": "⚠️ Peraturan Penting Produk, Pengunderaitan & Penyertaan Yaqeen",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "**Umur penyertaan:** Minimum umur tercapai 14 hari; Maksimum umur 60 tahun hari jadi berikutnya.",
+              "**Jumlah Asas Dilindungi (BSC) Minimum:** RM100,000. Sijil berganda dibenarkan tertakluk kepada had maksimum yang berkenaan.",
+              "**Pengunderaitan penuh:** Kesihatan, pekerjaan, hobi/aktiviti dan faktor risiko berkaitan lain boleh mempengaruhi penerimaan dan sumbangan. Kes sub-standard berpotensi ditawarkan dengan caj tambahan (loading) bergantung kepada penilaian pengunderaitan.",
+              "**Tempoh perlindungan & sumbangan:** Perlindungan berlanjutan hingga umur 80 tahun hari jadi berikutnya, dan tempoh bayaran sumbangan mengikut tempoh perlindungan yang sama (bukan produk bayaran terhad / limited-pay).",
+              "**Tempoh menunggu:** 30 hari untuk kebanyakan Penyakit Kritikal tersenarai; 60 hari untuk Kanser tahap keterukan tertentu, Pembedahan Pintasan Arteri Koronari, Serangan Jantung tahap keterukan tertentu, Penyakit Arteri Koronari Serius, serta Angioplasti dan Rawatan Invasif Lain untuk Penyakit Arteri Koronari.",
+              "**Manfaat Kematangan:** Baki nilai PIA dibayar semasa matang. Dokumen dalaman menyatakan manfaat kematangan adalah *dianggarkan* sekurang-kurangnya jumlah sumbangan dibayar untuk umur penyertaan 50 tahun ke bawah; jangan sekali-kali membentangkannya sebagai pulangan terjamin tanpa menyemak Ilustrasi Manfaat dan terma sijil."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "TERUSKAN PEMBELAJARAN",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) : latih Father's Concept, Emergency Fund vs Insurance dan L.I.F.E.",
+              "[Objection Handling](#module/objection-handling) : latih bantahan kepercayaan, bajet dan perlindungan sedia ada.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) : latih cara memulakan perbualan perlindungan pendapatan dan susulan."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

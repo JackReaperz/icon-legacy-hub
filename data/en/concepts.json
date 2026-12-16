@@ -1,0 +1,3412 @@
+[
+  {
+    "id": "circle-of-life",
+    "notionId": "9b858ebd-2891-8399-93a7-81849c0f9536",
+    "slug": "circle-of-life",
+    "name": "Circle Of Life",
+    "image": "./assets/notion/concept-circle-of-life.png",
+    "bestFor": "Universal Concept",
+    "keyQuestion": "How many years do we actually have to earn?",
+    "category": "Start Here",
+    "isStarter": true,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🌍",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Best For:** Universal / Full Financial Planning"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Key Question:** How many of your years are actually income-earning years?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Source:** Adapted from Dr. Sanjay Tolani's 28,000 Days / Circle of Life concept."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**If you are new, start here:** do not try to memorise the whole presentation. First understand the idea. Once the idea makes sense to you, the words become much easier to say naturally."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Learn the Concept"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "The Big Idea",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A person may live for roughly **28,000 days**, but only part of those days are normally spent actively earning an income."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Here is the important part: the money we earn during those working years has a lot of jobs to do. It supports **our life today, our family, medical needs, future goals and eventually retirement**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "So financial planning is not only about how much somebody earns. It is about helping that income keep doing its job throughout the different stages of life."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Why Use This Concept?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "This is a good concept when you want to start with the **big picture** instead of jumping straight into a product."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "It helps the client think about what their income is supporting now, what they still want to achieve later, and which areas may need more attention."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Understand the Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Draw it in four stages",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Age 0-20 -> Learn**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Age 20-40 -> Earn & Build**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Age 40-60 -> Earn & Grow**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Age 60-80 -> Retire & Enjoy**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Highlight the middle portion as the main working years."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "What should you understand?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Do not get stuck on whether every person starts work at exactly 20 or retires at exactly 60."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The ages are only there to make the picture easy to understand."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**The real lesson is simple:** our earning years are limited, but our financial responsibilities can continue before, during and after them."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. How to Present It"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before you practise the words, remember the goal: **show the idea, involve the client, then ask questions.** You are not giving a five-minute speech while the client watches quietly."
+      },
+      {
+        "type": "toggle",
+        "title": "Example Presentation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Start**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Can I show you something simple about how our earning years actually work? Let's use 80 years as an easy example. That works out to roughly 28,000 days.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Draw / Show**"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Draw one large circle.",
+              "Divide it into the four life stages.",
+              "Highlight the working years.",
+              "Ask what the client's income currently supports.",
+              "Add the responsibilities and goals they mention around the circle."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "**Explain**"
+          },
+          {
+            "type": "quote",
+            "text": "\"If we break 80 years into four parts, each 20-year section is roughly 7,000 days. But those four parts of life are not equal when it comes to earning money.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"The first part is mostly about growing and learning. The last part is where many of us hope to slow down and enjoy retirement. That means a lot of the money that supports our whole life has to be earned somewhere in the middle.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"And that income has a lot of jobs. It pays for life today, family, medical needs, children, future goals and eventually retirement.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"So when we talk about financial planning, we are really asking: how do we help the income you earn during your working years keep doing its job even when life changes?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Then stop and ask.** Do not introduce a product yet."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** If the client starts talking about their family, medical worries, children or retirement while you are drawing, that is good. You do not need to finish every line of the presentation. Follow the conversation."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Ask & Connect"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Questions You Can Ask",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "You do not need all four. Pick the ones that fit the conversation."
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Which stage of life are you in right now?",
+                    "What are the biggest things your income supports today?",
+                    "Which responsibilities would continue if your income suddenly stopped?",
+                    "What future goals are you already preparing for?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Where to Go Next",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Let the client's answers guide you into the next conversation:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Medical -> Income Protection -> Hibah / Family Protection -> Education -> Retirement**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A natural transition can be:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Now that we can see what your income is supporting, let's look at which areas are already taken care of and which ones may still need attention.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Finish the Lesson"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Watch Out For",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Turning the concept into a long lecture.",
+                    "Treating 80 years as a guaranteed lifespan.",
+                    "Rushing from the picture straight into a product.",
+                    "Trying to solve every financial need in one conversation."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Practise It",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Your challenge:** explain the Circle of Life in **under 5 minutes**, then ask at least **3 fact-finding questions**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Do it once while looking at the page, then try again using only the picture. If you can explain the idea without remembering the exact words, you understand the concept."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "medical-protection",
+    "notionId": "3c058ebd-2891-8062-94e6-cf95e3455d80",
+    "slug": "medical-protection",
+    "name": "Medical Protection",
+    "image": "./assets/notion/concept-medical-protection.png",
+    "bestFor": "Medical / Savings Protection",
+    "keyQuestion": "If a large medical bill happened tomorrow, which pool of money would pay for it?",
+    "category": "Start Here",
+    "isStarter": true,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🏥",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Best For:** Medical / Savings Protection conversations"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Key Question:** If a large medical bill happened tomorrow, which pool of money would pay for it?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Source:** Icon Legacy adaptation inspired by medical-expense and financial-reserve planning concepts."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**If you are new, remember this:** medical protection is not only about whether someone *can* pay a hospital bill. It is also about **what happens to the rest of their financial plan if they have to use their own savings to pay it**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Learn the Concept"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "The Big Idea",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A client may be a good saver and still have years of progress disrupted by one large medical expense."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Money that was meant for **emergencies, a home, children, retirement or future goals** can suddenly become hospital money."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "So medical protection can also help protect the **purpose of the savings the client has already built**, subject to the actual benefits, limits, exclusions and cost-sharing of the plan."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Why Use This Concept?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Some clients say, **\"It's okay, I can pay from savings.\"**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "That may be true."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The useful follow-up question is: **what was that savings supposed to do before the medical bill arrived?**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Understand the Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🫙",
+              "color": "blue",
+              "title": "Draw three money pots",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Emergency Fund**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Medical Costs**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Future Goals**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Without suitable protection, draw a large medical bill pulling money from the Future Goals pot."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "With suitable medical protection, show another layer helping with eligible medical costs."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "What should you understand?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Medical coverage and savings still do **different jobs**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Coverage does not mean every medical expense is automatically paid. The actual plan may have **limits, exclusions, deductibles, co-takaful or other conditions**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "That is why you still need a proper coverage review."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Simple Numbers Example",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Draw:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Savings: RM50,000**"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Medical bill: - RM40,000**"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Savings remaining: RM10,000**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Then ask what that RM50,000 was originally meant for."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** The numbers are only an illustration. Do not use dramatic hospital-bill figures as if they are guaranteed or typical for every client."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. How to Present It"
+      },
+      {
+        "type": "toggle",
+        "title": "Example Presentation",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"You may already have savings, which is a good thing. The question is what those savings are meant for.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"If a large medical expense suddenly had to come from that money, which goal would lose the funds?\""
+          },
+          {
+            "type": "quote",
+            "text": "\"That is one of the jobs of medical protection: helping one health event avoid taking money away from everything else you are building.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "A shorter version can be:"
+          },
+          {
+            "type": "quote",
+            "text": "\"The question isn't only whether you can pay a hospital bill. It's whether you want your savings to become your hospital account.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then ask about what coverage they already have."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** Start by respecting what the client already has. Savings, company medical benefits and existing policies are all part of the picture. Your job is to find the gap, not pretend nothing counts unless it came from you."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Ask & Connect"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Questions You Can Ask",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Do you already have personal or company medical coverage?",
+                    "Do you roughly know the limits and major conditions?",
+                    "How much emergency cash do you normally keep?",
+                    "If a medical cost was not fully covered, where would the remaining money come from?",
+                    "Which savings goal would be affected first?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Where to Go Next",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Move into:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Existing coverage review -> Medical gap -> Affordability / case design -> Suitable medical solution**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Depending on the client, this may lead you back to Product Academy for **i-Great Evo MediShield or Evolusi**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A natural transition can be:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Let's first see what your current coverage already handles, then we can decide whether there is actually a gap worth solving.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Finish the Lesson"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Watch Out For",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Saying medical coverage pays every medical expense.",
+                    "Ignoring exclusions, limits, deductibles or co-takaful.",
+                    "Acting as if an emergency fund is unnecessary once someone has medical protection.",
+                    "Recommending a medical plan before reviewing what the client already has."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Practise It",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Explain in under **2 minutes** why **medical protection and savings have different jobs**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then practise asking three questions about the client's existing coverage before you mention a product."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emergency-fund-vs-insurance",
+    "notionId": "3c058ebd-2891-8084-aa99-e1be4c2a347a",
+    "slug": "emergency-fund-vs-insurance",
+    "name": "Emergency Fund Vs Insurance",
+    "image": "./assets/notion/concept-emergency-fund.png",
+    "bestFor": "Savings / Protection",
+    "keyQuestion": "Which risks should your savings handle, and which risks could overwhelm your savings?",
+    "category": "Start Here",
+    "isStarter": true,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🛟",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Best For:** Clients who say \"I already have savings\" / Protection conversations"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Key Question:** Which risks should your savings handle, and which risks could overwhelm your savings?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Source:** Icon Legacy adaptation built around the idea that emergency savings and protection solve different-sized problems."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**If you are new, remember this:** savings and protection are not enemies. A good financial plan can need both. Your job is to help the client decide **which problems they are comfortable paying for themselves and which problems are too large to leave entirely to savings**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Learn the Concept"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "The Big Idea",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "An emergency fund is useful for **manageable, short-term financial shocks**, such as repairs, temporary income disruption or smaller unexpected bills."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Protection is there for risks that could be **too large or too disruptive** to comfortably pay from savings alone."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "So the question is not \"savings or Takaful?\" It is **what job should each one do?**"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Why Use This Concept?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "When a client says, **\"I have savings, so I don't need protection,\"** they may really be saying they plan to use the same pool of money for every possible emergency."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This concept helps them decide whether that is actually what they want."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Understand the Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💰",
+              "color": "green",
+              "title": "Emergency Fund",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Think:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Smaller / Short-term / Manageable**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Examples may include:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Repairs",
+                    "Temporary loss of income",
+                    "Urgent family expenses",
+                    "Smaller unexpected costs"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The amount that counts as \"manageable\" is different for every client."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🛡️",
+              "color": "blue",
+              "title": "Protection",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Think:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Large / Severe / Financially disruptive**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Examples may include major eligible medical expenses, serious illness, death or other covered events that could overwhelm the client's own reserves."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then write:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**BOTH = FINANCIAL SAFETY NET**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🧠",
+        "color": "purple",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What should you understand?** There is no magic RM amount where savings suddenly becomes \"too small.\" The right question is how much financial damage the client is genuinely comfortable absorbing themselves."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. How to Present It"
+      },
+      {
+        "type": "toggle",
+        "title": "Example Presentation",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Having emergency savings is a really good thing. I wouldn't want you to replace that.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"The question is simply what size of problem you want those savings responsible for.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"A smaller emergency and a major financial event probably should not have to depend on the exact same pool of money.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then ask:"
+          },
+          {
+            "type": "quote",
+            "text": "\"At what size of financial problem would you stop feeling comfortable paying entirely from your own savings?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Let the client answer before you introduce a solution."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Simple Example",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "You can draw two columns:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Savings:** RM1,000 / RM3,000 / RM5,000 type problems"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Protection:** RM50,000 / RM200,000 / larger financial events"
+          },
+          {
+            "type": "paragraph",
+            "text": "Use the numbers only to show **scale**, not as fixed rules."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** Never insult the client's savings. If they have built a good emergency fund, that is a strength. Your job is to protect that good habit from risks that could overwhelm it."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Ask & Connect"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Questions You Can Ask",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "How many months of expenses does your emergency fund cover?",
+                    "What situations is that money meant for?",
+                    "What size of financial event would seriously damage that fund?",
+                    "Which larger risks are already covered through existing protection?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Where to Go Next",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Move into:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Emergency fund adequacy -> Existing protection -> Medical / CI / family protection gap -> Suitable solution**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A natural transition can be:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Your savings are doing one job well. Let's check whether there are any bigger risks you would rather not make that same savings account responsible for.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Finish the Lesson"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Watch Out For",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Telling clients that savings are inferior to Takaful.",
+                    "Suggesting protection replaces the need for cash reserves.",
+                    "Using exaggerated claim or medical-cost examples.",
+                    "Treating your example amounts as universal rules."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Practise It",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Give one example of an **emergency-fund problem** and one example of a **protection-sized problem**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Explain in under **2 minutes** why the two problems may need different financial tools."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fathers-concept",
+    "notionId": "3c058ebd-2891-80bc-b484-c30f0d5f57b5",
+    "slug": "fathers-concept",
+    "name": "Father's Concept",
+    "image": "./assets/notion/concept-fathers-concept.png",
+    "bestFor": "Breadwinners / Families",
+    "keyQuestion": "If your income stopped, who would take over its job?",
+    "category": "Family & Income",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "👨‍👩‍👧",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Best For:** Breadwinners / Families / Income Protection conversations"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Key Question:** If your income stopped, who would take over its job?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Source:** Adapted from Sanjay Tolani's Father's Concept, a presentation he describes as having been used by his father to explain income protection."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**If you are new, remember this:** despite the name, this concept is not only for fathers. Use it for **anyone whose income supports other people or important commitments**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Learn the Concept"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "The Big Idea",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A family does not depend on a breadwinner only because that person is there. A lot of everyday life depends on **what their income is paying for**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Food, housing, bills, children, commitments and future plans still need money even if illness, disability or death stops the income."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "So the thing we are really discussing is the **job that income is doing for the family**."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Why Use This Concept?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Clients can easily understand the value of a house, car or savings account because they can see it."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This concept helps them see that their **future income also has financial value**, especially when other people depend on it."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Understand the Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Draw the income flow",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Draw:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Breadwinner -> Income -> Family**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Under Family, add things like:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Home | Food | Bills | Children | Future Goals**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then break the Income arrow and ask:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**\"What replaces it?\"**"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "What should you understand?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Do not jump straight to a coverage amount."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "First help the client see **what the income is responsible for**. Once that is clear, you can start working out how much of that responsibility needs protection."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. How to Present It"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before you practise the words, keep the goal simple: **help the client recognise the financial job their income is doing.**"
+      },
+      {
+        "type": "toggle",
+        "title": "Example Presentation",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"A lot of your family's everyday life is being funded by the income you produce now.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"If that income stopped, the expenses would not stop at the same time. The house still needs to be paid for. Food, bills, children and other commitments still continue.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"So when we talk about income protection, we are really asking: if your income could not do its job anymore, what would take over?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then stop and let the client answer."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Alternate Method - Show the Value of Future Income",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If the client understands numbers well, you can make the idea more concrete."
+          },
+          {
+            "type": "paragraph",
+            "text": "Example only:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**RM5,000/month x 12 = RM60,000/year**"
+          },
+          {
+            "type": "paragraph",
+            "text": "If there are 25 working years left:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**RM60,000 x 25 = RM1.5 million of future income**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Then explain:"
+          },
+          {
+            "type": "quote",
+            "text": "\"You may not feel like a millionaire, but over the rest of your working life, a lot of money is still expected to flow through you.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Your family does not depend only on the savings you already have. They also depend on income you have not earned yet.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** This is a simple illustration, not a precise financial valuation. Use it to open the conversation, not to force a coverage figure."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** If the client starts talking about their spouse, children, monthly commitments or existing protection, follow that conversation. You do not need to finish every line above."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Ask & Connect"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Questions You Can Ask",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pick the questions that fit the client."
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Who currently depends on your income?",
+                    "What are the main things your income pays for every month?",
+                    "How long could the household continue comfortably without your income?",
+                    "What existing protection would help replace it?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Where to Go Next",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Let the answers guide you into:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Income replacement -> Critical illness / disability -> Family protection / Hibah -> Existing coverage review**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A natural transition can be:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Now that we know what your income is responsible for, let's see how much of that job is already protected.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Finish the Lesson"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Watch Out For",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Using fear to pressure the client.",
+                    "Assuming only fathers can be breadwinners.",
+                    "Treating the simple future-income calculation as an exact coverage recommendation.",
+                    "Jumping from \"you have a family\" straight into a quotation."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Practise It",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Choose a fictional household and write down **five things the breadwinner's income is paying for**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then explain the concept in under **3 minutes** without mentioning a product."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "debt-cancellation",
+    "notionId": "3c058ebd-2891-8096-b131-f23f0a83b31b",
+    "slug": "debt-cancellation",
+    "name": "Debt Cancellation",
+    "image": "./assets/notion/concept-debt-cancellation.png",
+    "bestFor": "Families / Debt",
+    "keyQuestion": "If your income disappeared, what would happen to the debts that remain?",
+    "category": "Family & Income",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🏠",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Best For:** Mortgage holders / Families / Business owners"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Key Question:** If your income disappeared, what would happen to the debts that remain?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Source:** Icon Legacy adaptation using life-protection and liability-planning principles."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**If you are new, remember this:** the point is not to scare clients with debt. Most working adults have commitments. The job is to understand **what is still owed, what resources already exist, and what burden the family would face if the income paying those commitments stopped**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Learn the Concept"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "The Big Idea",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Owning an asset and owning it **debt-free** are not always the same thing."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A house may be worth RM500,000, but if RM350,000 is still owed, the family's financial position looks very different."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "So when we look at what a client owns, we should also look at **what is still owed against it and which repayments depend on their income**."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Why Use This Concept?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Clients often focus on assets because assets feel positive and visible."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This concept helps them see the other side of the balance sheet without making debt sound shameful."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The question becomes: **if income stops, which commitments still need to be dealt with?**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Understand the Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Simple picture",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Write:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Assets: RM500,000**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Less debt: RM350,000**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Net position: RM150,000**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then ask what happens if the repayments still need to continue after the client's income stops."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "What should you understand?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Protection is not there to pretend the debt never existed."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "It can provide **liquidity** so the family has more choices: settle a liability, continue repayments, protect an asset, or buy time while other arrangements are made."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Example Debt Table",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              "Commitment",
+              "Amount Owed"
+            ],
+            "rows": [
+              [
+                "House loan",
+                "RM350,000"
+              ],
+              [
+                "Car loan",
+                "RM60,000"
+              ],
+              [
+                "Other debt",
+                "RM20,000"
+              ],
+              [
+                "**Total liabilities**",
+                "**RM430,000**"
+              ],
+              [
+                "Existing liquid protection",
+                "RM100,000"
+              ],
+              [
+                "**Gap for discussion**",
+                "**RM330,000**"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** This is only an example. A real case needs the client's actual liabilities, ownership structure, existing assets and protection."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. How to Present It"
+      },
+      {
+        "type": "toggle",
+        "title": "Example Presentation",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"When we look at what someone owns, it also helps to look at what is still owed.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"The problem is not having debt. Most working adults have debt. The question is what happens to those commitments if the income paying them suddenly stops.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Which of your current commitments would still need to be settled or continued, and where would that money come from?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "If it fits the conversation, you can also ask:"
+          },
+          {
+            "type": "quote",
+            "text": "\"Which assets would you most want your family to be able to keep?\""
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** Keep the conversation practical. You are helping the client see the numbers, not trying to frighten them with the idea of death or debt."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Ask & Connect"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Questions You Can Ask",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "What major loans or commitments do you currently have?",
+                    "Which of those repayments depend heavily on your income?",
+                    "Are any debts jointly held or guaranteed?",
+                    "Which assets would you want your family to keep?",
+                    "What existing savings or protection could help with those liabilities?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Where to Go Next",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Move into:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Debt fact-find -> Existing resources -> Liability gap -> Family protection / Hibah -> Suitable solution**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A natural transition can be:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Now that we know which commitments would remain, let's see how much of that burden is already covered and what may still need attention.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Finish the Lesson"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Watch Out For",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Saying children automatically \"inherit\" their parents' debts.",
+                    "Ignoring existing assets, savings or coverage.",
+                    "Recommending a number before calculating the actual liability.",
+                    "Giving legal advice about estates or debt responsibility outside your role."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Practise It",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Create one fictional client with a house loan, car loan and existing protection."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Work out the **liability gap for discussion**, then explain the concept in under **3 minutes** without jumping straight to a product."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "life-four-needs",
+    "notionId": "afd58ebd-2891-8258-8835-8119a1d643a1",
+    "slug": "life-four-needs",
+    "name": "L.I.F.E - Four Needs",
+    "image": "./assets/notion/concept-life-four-needs.png",
+    "bestFor": "Universal / Needs Overview",
+    "keyQuestion": "Which part of your financial L.I.F.E. feels least prepared right now?",
+    "category": "Family & Income",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🌿",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Best For:** Universal / Quick Financial Needs Overview"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Key Question:** Which part of your financial L.I.F.E. feels least prepared right now?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Source:** Adapted from Sanjay Tolani's L.I.F.E. framework for exploring four broad planning needs."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**If you are new, think of L.I.F.E. as a map, not a checklist of products.** It helps you scan four important areas, then follow the one that matters most to the client."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Learn the Concept"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❤️",
+              "color": "pink",
+              "title": "L - Life",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "If the client dies, **who still depends financially on them?**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Think family income, dependants, debts and responsibilities that continue."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "icon": "🌅",
+              "color": "yellow",
+              "title": "F - Future",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "If life goes well and the client lives a long time, **what future still needs funding?**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Think retirement, long-term goals and financial independence."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "💼",
+              "color": "blue",
+              "title": "I - Income",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "If illness or disability affects the client's ability to work, **what replaces the income?**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Think income interruption, serious illness and the commitments that still continue."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "icon": "🎓",
+              "color": "green",
+              "title": "E - Education",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "If the client has children, **how will future education be funded?**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Think the amount needed, time available and whether the goal can survive an interruption."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "purple",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**The Big Idea:** the purpose is not to sell four products. It is to find **which area deserves attention first**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Understand the Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Draw four simple boxes",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**LIFE | INCOME**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**FUTURE | EDUCATION**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "You can draw them as a square, four circles, or four sections around the client. Keep it easy enough to reproduce on a blank piece of paper."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "What should you understand?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A client may already be strong in one area and weak in another."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "You are not trying to make all four boxes look empty. **Let the client show you where the real gap is.**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. How to Present It"
+      },
+      {
+        "type": "toggle",
+        "title": "Example Presentation",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Instead of starting with a product, I normally look at four parts of your financial life first.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"If something happens to you, what happens to the people who depend on you? If illness stops your income, what takes over? If everything goes well, what future are you preparing for? And if you have children, how are you preparing for their education?\""
+          },
+          {
+            "type": "quote",
+            "text": "\"You may already have some of these taken care of. Which one feels least prepared right now?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then let the client choose where the conversation goes."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** You do not need to explain every box equally. If the client immediately says, \"Actually retirement is the one I'm worried about,\" great, go there."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Ask & Connect"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Questions You Can Ask",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "You do not need all four. Use the ones that fit."
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**Life:** Who depends financially on you today?",
+                    "**Income:** How long could your commitments continue if your income stopped?",
+                    "**Future:** What long-term goal matters most to you?",
+                    "**Education:** If you have children, what are you already doing for their education fund?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Where to Go Next",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Follow the strongest need revealed:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Life -> Hibah / family protection**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Income -> CI / income protection**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Future -> retirement / savings planning**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Education -> education funding**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A natural transition can be:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Okay, let's focus on that one first instead of trying to solve everything at once.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Finish the Lesson"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Watch Out For",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Presenting the four areas like four compulsory products.",
+                    "Assuming the client has the same gap everywhere.",
+                    "Talking through all four boxes without giving the client room to answer.",
+                    "Choosing the area you want to sell instead of the area the client actually cares about."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Practise It",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Explain L.I.F.E. in **under 2 minutes**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then imagine the client chooses one box. Practise asking **two follow-up questions** before you mention a product."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roots-and-trees",
+    "notionId": "56e58ebd-2891-834b-b05e-810ca9aa9166",
+    "slug": "roots-and-trees",
+    "name": "Roots & Trees",
+    "image": "./assets/notion/concept-roots-and-trees.png",
+    "bestFor": "Retirement / Beginner",
+    "keyQuestion": "When you retire, what will support the lifestyle you want every month?",
+    "category": "Retirement",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🌳",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Best For:** Retirement / Beginner Retirement Conversations"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Key Question:** When you retire, what will support the lifestyle you want every month?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Source:** Adapted from Sanjay Tolani's Roots & Tree retirement concept."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**If you are new, this is the retirement concept to learn before the Technical Retirement Concept.** The picture is simple: while you are working, you build the tree. Later, the tree needs to help support your retirement lifestyle."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Learn the Concept"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "The Big Idea",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Think of retirement planning like growing a tree."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The **roots** are the sources you are building from now, such as EPF, savings, investments and other assets."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The **trunk** is the retirement capital those roots help build."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The **fruit** is the income and lifestyle that capital can support later."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Why Use This Concept?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A lot of clients understand the idea of **saving for retirement**, but have not thought about what happens after retirement starts."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This concept shifts the question from **\"How much money will I have?\"** to **\"How will that money support me every month?\"**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Understand the Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Draw the tree",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Roots:** EPF | Savings | Investments | Property / other assets"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Trunk:** Retirement capital"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Fruit:** Retirement income / lifestyle"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "You can write things the client wants above the tree: **Travel | Home | Healthcare | Family | Freedom**."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "What should you understand?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Building retirement capital and turning that capital into a sustainable retirement income are **two different planning questions**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The metaphor does not mean the client must never spend capital. It simply helps them think about **how long their money needs to support them**."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. How to Present It"
+      },
+      {
+        "type": "toggle",
+        "title": "Example Presentation",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Imagine your retirement plan is a tree. While you're working, your job is to grow the roots and build the tree.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Those roots could be EPF, savings, investments, property or other assets you are building over time.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"When retirement arrives, the question changes. The tree now needs to support your lifestyle. So where does your monthly retirement income actually come from?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then ask:"
+          },
+          {
+            "type": "quote",
+            "text": "\"Right now, what retirement roots have you already started building?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "If EPF is the main answer, you can continue:"
+          },
+          {
+            "type": "quote",
+            "text": "\"EPF is an important root. The next question is whether you are comfortable depending mainly on that one source, or whether you want other roots beside it.\""
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** Do not turn this into an investment lecture. The tree is there to make the retirement question easier to see, not to explain every retirement strategy at once."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Ask & Connect"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Questions You Can Ask",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "What kind of monthly lifestyle would you want in retirement?",
+                    "What retirement roots have you already started building?",
+                    "Where do you expect your monthly retirement income to come from?",
+                    "Are you comfortable relying mainly on one source?",
+                    "At what age would you like work to become optional?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Where to Go Next",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Move into:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Retirement fact-find -> Existing roots / assets -> Expected income sources -> Retirement gap -> Suitable solution**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "If the client wants more numbers, that may be a good time to move into the **Technical Retirement Concept**."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Finish the Lesson"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Watch Out For",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Saying the client should never spend retirement capital.",
+                    "Promising returns or guaranteed income that the actual solution does not guarantee.",
+                    "Treating EPF as \"bad\" just because you want to recommend something else.",
+                    "Turning a simple tree metaphor into a 30-minute economics class."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Practise It",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Draw the tree from memory and explain **roots -> capital -> retirement income** in under **3 minutes**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then ask two questions that help you learn what the client already has before suggesting anything new."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "technical-retirement",
+    "notionId": "3c058ebd-2891-80ac-9492-f485cd87535a",
+    "slug": "technical-retirement",
+    "name": "Technical Retirement Concept",
+    "image": "./assets/notion/concept-technical-retirement.png",
+    "bestFor": "Analytical / Retirement",
+    "keyQuestion": "How much monthly income will your retirement lifestyle actually require?",
+    "category": "Retirement",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧠",
+        "color": "purple",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Best For:** Analytical / Investment-aware clients"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Key Question:** How much monthly income will your retirement lifestyle actually require?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Source:** Adapted from Sanjay Tolani's Technical Concept Presentation / retirement-planning material."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Level:** Advanced - learn Roots & Trees first if retirement planning is still new to you."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**If you are new, do not be scared by the word \"technical.\"** The core idea is simple: retirement is not really about chasing one big number. It is about working out **what lifestyle needs to be funded, for how long, and what income sources will support it**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Learn the Concept"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "The Big Idea",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A client saying **\"I want RM1 million for retirement\"** does not tell us much by itself."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A better starting point is:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Lifestyle -> Monthly Income Needed -> Years in Retirement -> Existing Income Sources -> Gap**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The lump sum matters because of the lifestyle and income it can support."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Why Use This Concept?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Some clients are comfortable with numbers and want to understand how a retirement target is built."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This concept gives the conversation a logical order instead of throwing out a random large figure and hoping it sounds convincing."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Understand the Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "📊",
+              "color": "blue",
+              "title": "Build the retirement ladder",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Draw:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Desired Lifestyle**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "↓"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Monthly Retirement Income**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "↓"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Years in Retirement**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "↓"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Existing Income Sources**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "↓"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**RETIREMENT GAP**"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Important",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A simple multiplication is only a starting illustration."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A proper retirement calculation may also need to consider **inflation, investment return, longevity, existing assets and how those assets are used**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Do not present a rough example as a precise projection."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. How to Present It"
+      },
+      {
+        "type": "toggle",
+        "title": "Example Presentation",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Instead of starting with a random retirement amount, let's start with the lifestyle.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"If you stopped working today, roughly how much per month would let you live comfortably?\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Then we can look at how long that income may be needed, what sources you already expect to have, and what gap is still left.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then let the client answer before you start calculating."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Simple Illustration",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Example only:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**RM5,000/month x 12 = RM60,000/year**"
+          },
+          {
+            "type": "paragraph",
+            "text": "If you use a simple 20-year retirement period:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**RM60,000 x 20 = RM1,200,000**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Then subtract or account for things the client already expects, such as:"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "EPF",
+              "Investments",
+              "Rental or business income",
+              "Other retirement income"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Then explain:"
+          },
+          {
+            "type": "quote",
+            "text": "\"RM1.2 million sounds huge when we say it all at once. But we are not trying to find RM1.2 million tomorrow. We are asking what needs to be built gradually while you are still earning.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** This is a teaching example, not a final retirement recommendation."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** Keep the client involved. Ask for their lifestyle, retirement age and existing sources first. The concept becomes much easier when the numbers come from them instead of from you."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Ask & Connect"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Questions You Can Ask",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "What monthly lifestyle would feel comfortable in retirement?",
+                    "At what age would you like work to become optional?",
+                    "What income sources do you already expect to have?",
+                    "Which of those are stable and which may change?",
+                    "How much have you already built toward retirement?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Where to Go Next",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Move into:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Retirement fact-find -> Existing assets / income -> Gap calculation -> Suitable planning solution**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A natural transition can be:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Now that we know the lifestyle you want and what you already have, we can start working out what still needs to be built.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Finish the Lesson"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Watch Out For",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Using simple multiplication as the final retirement calculation.",
+                    "Ignoring inflation or longevity.",
+                    "Promising investment returns.",
+                    "Talking about a product before understanding the desired lifestyle and existing resources."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Practise It",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Choose three fictional monthly retirement targets and practise turning each one into a **retirement-income conversation**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Your goal is to explain the steps clearly, not to calculate a perfect solution from memory."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "education-funding",
+    "notionId": "3c058ebd-2891-80f5-b4ef-d6eac5e555e2",
+    "slug": "education-funding",
+    "name": "Education Funding",
+    "image": "./assets/notion/concept-education-funding.png",
+    "bestFor": "Parents / Education",
+    "keyQuestion": "Would you rather prepare for education gradually, or depend on finding the money later?",
+    "category": "Education",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🎓",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Best For:** Parents / Education Planning"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Key Question:** Would you rather prepare for education gradually, or depend on finding the money later?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Source:** Adapted from Sanjay Tolani's Education Planning concept."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**If you are new, keep this simple:** you are not trying to predict the exact future cost of university. You are helping the parent see that education has a **deadline**, so planning earlier gives them more choices."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Learn the Concept"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "The Big Idea",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Education is one of those goals where we roughly know **when the money will be needed**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A child will reach university age whether the fund is ready or not."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "That leaves two broad choices:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**prepare the money while there is still time**, or **reach the deadline and find the money then**."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Why Use This Concept?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Parents often understand the goal emotionally but have not turned it into a number, timeline or monthly plan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "This concept helps them move from **\"I want to provide education\"** to **\"How are we actually preparing for it?\"**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Understand the Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🛣️",
+              "color": "blue",
+              "title": "The Two Roads",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Draw:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**START EARLY -> SAVE / BUILD -> AGE 18 -> EDUCATION FUND**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "versus"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**WAIT -> AGE 18 -> FIND / BORROW MONEY**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The picture is not saying borrowing is always wrong. It simply shows that starting earlier gives the parent more time and flexibility."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "Add the Parent to the Picture",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "You can also draw:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**TODAY -> AGE 18 -> UNIVERSITY**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then show a savings journey and put an interruption halfway."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ask: **\"If the parent cannot continue saving, what happens to the goal?\"**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "That turns the conversation from savings alone into **protecting the education plan itself**."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. How to Present It"
+      },
+      {
+        "type": "toggle",
+        "title": "Example Presentation",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Education is a little different from many other expenses because we roughly know when the bill is coming.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"So we can either build towards it slowly while we still have time, or reach that date and then work out where the money has to come from.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Which situation would you rather be in?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "If the client is interested, continue:"
+          },
+          {
+            "type": "quote",
+            "text": "\"And there's one more question. If you are the person building this fund, what happens to the education plan if you cannot continue contributing?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then stop and listen."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Optional Numbers Example",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Use a simple target only as an illustration."
+          },
+          {
+            "type": "paragraph",
+            "text": "For example:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Target: RM100,000**"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Today -> RM20k -> RM40k -> RM60k -> RM80k -> RM100k -> University**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Then ask where the family is today and what resources already exist."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** Do not present RM100,000 as the \"correct\" education amount. The real target depends on the child, timeline, education choice, inflation and the client's own plan."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** Parents usually already care about this goal. You do not need to make them feel guilty. Your job is to help turn a good intention into a clearer plan."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Ask & Connect"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Questions You Can Ask",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "How old is your child now?",
+                    "Around what age will the money probably be needed?",
+                    "What kind of education would you like to provide?",
+                    "Have you already started a fund for it?",
+                    "What happens to that goal if you cannot continue contributing?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Where to Go Next",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Use the answers to move into:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Education goal -> Time available -> Existing savings -> Funding gap -> Protection of the person funding the goal -> Suitable solution**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A natural transition can be:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Okay, now we know the goal and how much time you have. Let's see what is already prepared and what still needs to be built.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Finish the Lesson"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Watch Out For",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Assuming every child will attend an expensive university.",
+                    "Quoting future education costs without explaining your assumptions.",
+                    "Forgetting that the parent is the person funding the goal.",
+                    "Turning the conversation into a savings-product pitch too early."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Practise It",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Explain the **Prepare Earlier vs Find the Money Later** idea in under **2 minutes**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then practise asking one question about the education goal and one question about protecting the parent who is funding it."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flow-of-water",
+    "notionId": "e0258ebd-2891-8343-a394-81ec52a126c6",
+    "slug": "flow-of-water",
+    "name": "Flow of Water",
+    "image": "./assets/notion/concept-flow-of-water.png",
+    "bestFor": "Legacy / High Net Worth",
+    "keyQuestion": "Can your wealth reach the right people at the right time?",
+    "category": "Advanced / Wealth",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🌊",
+        "color": "purple",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Best For:** Higher-income / Asset-rich / Legacy conversations"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Key Question:** Can your wealth reach the right people at the right time?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Source:** Adapted from Sanjay Tolani's Flow of Water concept."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Level:** Advanced - use this when the client already has meaningful assets and the conversation is moving beyond basic protection."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**If you are new, the idea is simpler than it sounds:** having a lot of wealth and having **cash available exactly when the family needs it** are not always the same thing."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Learn the Concept"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "The Big Idea",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A client may own property, businesses, investments and other valuable assets, but those assets may not all be easy to turn into cash quickly."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "So the question is not only **\"How much wealth do you have?\"**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "It is also **\"How easily can that wealth move when money is suddenly needed?\"**"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Why Use This Concept?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Asset-rich clients may not need a basic conversation about \"creating wealth.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "They may need a conversation about **liquidity, timing and how money reaches the family or next generation without forcing important assets to be sold at the wrong time**."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Understand the Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Draw the flow",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Draw a tank labelled:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**YOUR WEALTH**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then draw pipes flowing toward things like:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Spouse | Children | Parents | Debts | Business | Estate | Charity**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Now add possible blocks:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Illiquidity | Debt | Timing | Forced Sale**"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "What should you understand?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "A RM1 million property may be valuable, but it does not automatically pay tomorrow morning's household expenses."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The concept is about **flow**, not just total net worth."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Protection may be one part of a broader liquidity strategy, not a replacement for the client's other assets."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. How to Present It"
+      },
+      {
+        "type": "toggle",
+        "title": "Example Presentation",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"You've already done the difficult part: you've built assets.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"The next question is not only how much you own. It's what happens when money needs to move quickly.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Property may be valuable. A business may be valuable. Investments may be valuable. But if cash were needed immediately, which part of your wealth could respond immediately?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then you can ask:"
+          },
+          {
+            "type": "quote",
+            "text": "\"If something happened to you, where would the first money for your family actually come from?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Or, using the water idea:"
+          },
+          {
+            "type": "quote",
+            "text": "\"While you are here, you decide where the water flows. If you are no longer the person directing it, where would it flow first?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then stop and listen."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Coach tip:** Do not assume a wealthy client has a liquidity problem. The concept is there to **discover** whether one exists, not to manufacture one."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Ask & Connect"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Questions You Can Ask",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Which of your assets are immediately liquid?",
+                    "Which assets would you never want your family forced to sell?",
+                    "If cash were suddenly needed, where would it come from first?",
+                    "Are there debts or business commitments that need liquidity?",
+                    "How do you want wealth to reach the people you care about?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Where to Go Next",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Depending on the client, move into:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Legacy / estate discussion -> Liquidity need -> Hibah / protection -> Professional estate planning where required**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "A natural transition can be:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"It looks like the issue is not creating more assets. It's making sure enough value is available in the right form, at the right time.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Finish the Lesson"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Watch Out For",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Assuming wealthy clients automatically have liquidity problems.",
+                    "Giving legal or tax advice outside your role.",
+                    "Treating Takaful as a replacement for the client's investments, property or business assets.",
+                    "Using complex estate language when the client only needs a simple liquidity conversation."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Practise It",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Explain the difference between **wealth and liquidity** in under **2 minutes** without mentioning a product."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Then draw the water tank and ask one question that helps you discover whether a real liquidity gap exists."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  }
+]

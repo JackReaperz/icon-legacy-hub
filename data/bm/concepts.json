@@ -1,0 +1,3422 @@
+[
+  {
+    "id": "circle-of-life",
+    "notionId": "9b858ebd-2891-8399-93a7-81849c0f9536",
+    "slug": "circle-of-life",
+    "name": "Circle Of Life (Pusingan Hidup)",
+    "image": "./assets/notion/concept-circle-of-life.png",
+    "bestFor": "Konsep Universal",
+    "keyQuestion": "Berapa tahun sebenarnya kita ada untuk cari pendapatan?",
+    "category": "Start Here",
+    "categoryLabel": "Mula Di Sini",
+    "isStarter": true,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🌍",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Sesuai Untuk:** Perancangan Kewangan Menyeluruh / Universal"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan Utama:** Berapa tahun daripada hidup anda yang sebenarnya merupakan tahun bekerja mencari pendapatan?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Sumber:** Diadaptasi daripada konsep 28,000 Days / Circle of Life oleh Dr. Sanjay Tolani."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Kalau anda masih baru, mula di sini:** jangan cuba hafal keseluruhan skrip pembentangan. Fahamkan dulu ideanya. Bila idea itu sendiri masuk akal pada anda, ayatnya akan keluar dengan lebih natural."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Fahami Konsep"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "Idea Utama",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seseorang mungkin hidup sekitar **28,000 hari**, tetapi hanya sebahagian daripada hari-hari itu yang biasanya digunakan untuk aktif mencari pendapatan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ini bahagian yang penting: duit yang kita cari sepanjang tahun bekerja itu ada banyak kerja yang perlu dibuat. Ia menanggung **kehidupan kita hari ini, keluarga, kos perubatan, matlamat masa depan dan akhirnya persaraan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jadi perancangan kewangan bukan semata-mata tentang berapa banyak seseorang itu bergaji. Ia tentang macam mana nak pastikan pendapatan itu terus jalankan tugasnya merentasi setiap fasa kehidupan."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Kenapa Guna Konsep Ini?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Konsep ini sangat sesuai bila anda nak mulakan perbualan dengan **gambaran besar** berbanding terus melompat ke produk."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ia membantu klien fikir tentang apa yang gaji mereka sedang tanggung sekarang, apa yang mereka masih nak capai nanti, dan bahagian mana yang mungkin perlukan lebih perhatian."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Fahami Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Lukis dalam empat fasa",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Umur 0-20 -> Belajar**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Umur 20-40 -> Kerja & Bina**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Umur 40-60 -> Kerja & Kembang**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Umur 60-80 -> Bersara & Nikmati**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Highlight bahagian tengah sebagai tahun-tahun utama mencari pendapatan."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "Apa Yang Anda Perlu Faham?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jangan tersangkut pada soal sama ada semua orang mula kerja tepat umur 20 atau bersara tepat umur 60."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Angka umur itu sekadar nak bagi gambaran mudah difahami."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Pengajaran sebenarnya mudah:** tempoh kita mencari pendapatan itu terhad, tetapi tanggungjawab kewangan kita berjalan sebelum, semasa dan selepas tempoh itu."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. Cara Bentangkan"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sebelum berlatih ayatnya, ingat matlamat utama: **tunjuk idea, libatkan klien, kemudian tanya soalan.** Anda bukan nak bagi ceramah lima minit sementara klien duduk diam memerhati."
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Pembentangan",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Mula**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Boleh saya tunjukkan satu benda mudah tentang macam mana tempoh kita cari pendapatan sebenarnya berfungsi? Kita guna 80 tahun sebagai contoh senang. Itu lebih kurang 28,000 hari.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Lukis / Tunjuk**"
+          },
+          {
+            "type": "list",
+            "ordered": true,
+            "items": [
+              "Lukis satu bulatan besar.",
+              "Bahagikan kepada empat fasa kehidupan.",
+              "Highlight tahun-tahun bekerja di bahagian tengah.",
+              "Tanya apa yang pendapatan klien sedang tanggung sekarang.",
+              "Tulis tanggungjawab dan matlamat yang mereka sebut di sekeliling bulatan."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "**Terangkan**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau kita pecahkan 80 tahun kepada empat bahagian, setiap fasa 20 tahun itu lebih kurang 7,000 hari. Tapi keempat-empat fasa hidup ini tak sama dari segi mencari duit.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Fasa pertama banyak tentang membesar dan belajar. Fasa terakhir pula tempat ramai antara kita harap dapat perlahankan rentak dan nikmati persaraan. Maknanya, sebahagian besar duit yang menanggung seluruh hidup kita kena dicari di fasa tengah-tengah ini.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Dan pendapatan itu ada banyak kerja. Ia bayar kos hidup hari ini, keluarga, keperluan perubatan, anak-anak, impian masa depan dan akhirnya persaraan.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Jadi bila kita sembang pasal perancangan kewangan, kita sebenarnya tanya: macam mana nak pastikan pendapatan yang anda cari masa bekerja ini terus jalankan tugasnya walaupun keadaan hidup berubah?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Kemudian berhenti dan tanya.** Jangan perkenalkan produk lagi."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Kalau klien mula cerita pasal keluarga, kerisauan bil hospital, anak-anak atau persaraan masa anda tengah melukis, itu petanda bagus. Tak perlu habiskan semua baris skrip. Ikut aliran perbualan mereka."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Tanya & Hubungkan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Soalan Yang Boleh Anda Tanya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Tak perlu tanya keempat-empat sekali. Pilih mana yang kena dengan perbualan."
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Sekarang anda berada di fasa hidup yang mana?",
+                    "Apakah benda paling besar yang pendapatan anda tanggung hari ini?",
+                    "Tanggungjawab mana yang tetap berjalan kalau pendapatan anda tiba-tiba berhenti?",
+                    "Apakah matlamat masa depan yang anda sudah mula sediakan?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Langkah Seterusnya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Biarkan jawapan klien pandu anda ke topik seterusnya:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Perubatan -> Perlindungan Pendapatan -> Hibah / Perlindungan Keluarga -> Pendidikan -> Persaraan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ayat peralihan yang natural boleh berbunyi:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Sekarang kita dah nampak apa yang gaji anda sedang tanggung, jom kita tengok bahagian mana yang dah terjaga dan bahagian mana yang mungkin masih perlukan perhatian.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Lengkapkan Modul"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Perkara Yang Perlu Dielakkan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Menjadikan konsep ini satu ceramah panjang.",
+                    "Melayan 80 tahun seolah-olah jangka hayat yang dijamin.",
+                    "Terus melompat daripada lukisan ke produk tanpa fact-finding.",
+                    "Cuba selesaikan semua keperluan kewangan dalam satu perjumpaan."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Latih Sekarang",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Cabaran anda:** terangkan Circle of Life dalam **bawah 5 minit**, kemudian tanya sekurang-kurangnya **3 soalan fact-finding**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Buat sekali sambil tengok nota, kemudian cuba sekali lagi hanya guna gambar rajah. Kalau anda boleh terangkan ideanya tanpa perlu ingat ayat sebiji-sebiji, maknanya anda sudah faham konsep ini."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "medical-protection",
+    "notionId": "3c058ebd-2891-8062-94e6-cf95e3455d80",
+    "slug": "medical-protection",
+    "name": "Medical Protection (Perlindungan Perubatan)",
+    "image": "./assets/notion/concept-medical-protection.png",
+    "bestFor": "Perubatan / Lindungi Simpanan",
+    "keyQuestion": "Kalau bil hospital besar datang esok, duit dari tabung mana yang akan membayarnya?",
+    "category": "Start Here",
+    "categoryLabel": "Mula Di Sini",
+    "isStarter": true,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🏥",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Sesuai Untuk:** Perbualan Perubatan / Perlindungan Simpanan"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan Utama:** Kalau bil hospital besar datang esok, duit dari tabung mana yang akan membayarnya?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Sumber:** Adaptasi Icon Legacy yang diinspirasikan daripada konsep kos perubatan dan perancangan rizab kewangan."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Kalau anda masih baru, ingat perkara ini:** perlindungan perubatan bukan sekadar soal sama ada seseorang *mampu* bayar bil hospital. Ia juga tentang **apa yang jadi pada pelan kewangan mereka yang lain kalau mereka terpaksa korek simpanan sendiri untuk bayar bil itu**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Fahami Konsep"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "Idea Utama",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang klien mungkin seorang penyimpan yang berdisiplin, tapi usaha bertahun-tahun masih boleh terganggu oleh satu bil perubatan yang besar."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Duit yang asalnya dikumpul untuk **kecemasan, beli rumah, anak-anak, persaraan atau impian masa depan** tiba-tiba bertukar menjadi duit hospital."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jadi perlindungan perubatan juga boleh membantu melindungi **tujuan asal simpanan yang klien sudah bina**, tertakluk kepada manfaat sebenar, had, pengecualian dan perkongsian kos dalam pelan tersebut."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Kenapa Guna Konsep Ini?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sesetengah klien kata, **\"Tak apa, saya boleh bayar guna simpanan.\"**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Mungkin betul dia mampu."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Soalan susulan yang berguna ialah: **sebelum bil hospital itu datang, simpanan itu sebenarnya dikumpul untuk tujuan apa?**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Fahami Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🫙",
+              "color": "blue",
+              "title": "Lukis tiga tabung duit",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Dana Kecemasan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Kos Perubatan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Matlamat Masa Depan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tanpa perlindungan yang sesuai, lukis satu bil perubatan besar yang menyedut duit keluar daripada tabung Matlamat Masa Depan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Dengan perlindungan perubatan yang sesuai, tunjukkan ada satu lagi lapisan yang membantu menanggung kos perubatan yang layak."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "Apa Yang Anda Perlu Faham?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Perlindungan perubatan dan simpanan tetap menjalankan **tugas yang berbeza**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ada perlindungan tidak bermaksud setiap sen perbelanjaan perubatan automatik dibayar. Pelan sebenar mungkin ada **had, pengecualian, deduktibel, ko-takaful atau syarat lain**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sebab itu anda tetap perlukan semakan perlindungan (coverage review) yang betul."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Kiraan Mudah",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Lukis:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Simpanan: RM50,000**"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Bil hospital: - RM40,000**"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Baki simpanan: RM10,000**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian tanya duit RM50,000 itu asalnya dikumpul untuk apa."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Angka ini hanyalah ilustrasi. Jangan guna angka bil hospital yang melampau seolah-olah ia dijamin berlaku atau sama untuk setiap klien."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. Cara Bentangkan"
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Pembentangan",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Anda mungkin dah ada simpanan, dan itu satu benda yang sangat bagus. Soalannya, simpanan itu sebenarnya untuk tujuan apa?\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau satu bil perubatan besar tiba-tiba kena ambil daripada duit itu, matlamat mana yang terpaksa dikorbankan?\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Itulah salah satu tugas perlindungan perubatan: mengelakkan satu kejadian kesihatan daripada menyedut duit untuk benda lain yang anda tengah bina.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Versi yang lebih pendek:"
+          },
+          {
+            "type": "quote",
+            "text": "\"Soalannya bukan cuma sama ada anda mampu bayar bil hospital. Soalannya sama ada anda nak simpanan anda jadi akaun hospital anda.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian tanya tentang perlindungan yang mereka sudah ada sekarang."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Mulakan dengan menghormati apa yang klien sudah ada. Simpanan, manfaat perubatan syarikat dan polisi sedia ada semuanya sebahagian daripada gambaran keseluruhan. Tugas anda ialah mencari jurang (gap), bukan berlagak macam semua pelan lain tak berguna."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Tanya & Hubungkan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Soalan Yang Boleh Anda Tanya",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Adakah anda sudah ada perlindungan perubatan peribadi atau daripada syarikat?",
+                    "Adakah anda tahu secara kasar had tahunan dan syarat utamanya?",
+                    "Berapa banyak tunai kecemasan yang biasanya anda simpan?",
+                    "Kalau kos perubatan tidak ditanggung sepenuhnya, baki bayaran akan datang dari mana?",
+                    "Matlamat simpanan mana yang akan terkesan dulu?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Langkah Seterusnya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bawa perbualan ke:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Semakan perlindungan sedia ada -> Jurang perubatan -> Kemampuan / reka bentuk kes -> Solusi perubatan yang sesuai**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Bergantung kepada klien, ini mungkin membawa anda kembali ke Product Academy untuk **i-Great Evo MediShield atau Evolusi**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ayat peralihan yang natural:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Jom kita tengok dulu apa yang pelan anda sekarang dah cover, lepas tu baru kita nilai sama ada betul-betul ada jurang yang perlu diselesaikan.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Lengkapkan Modul"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Perkara Yang Perlu Dielakkan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Cakap kad perubatan akan bayar semua kos perubatan tanpa gagal.",
+                    "Mengabaikan pengecualian, had, deduktibel atau ko-takaful.",
+                    "Berlagak seolah-olah dana kecemasan tak perlu bila dah ada pelan perubatan.",
+                    "Mencadangkan pelan perubatan sebelum menyemak apa yang klien sudah miliki."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Latih Sekarang",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Terangkan dalam bawah **2 minit** kenapa **perlindungan perubatan dan simpanan ada tugas yang berbeza**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian latih tanya tiga soalan tentang perlindungan sedia ada klien sebelum anda sebut nama produk."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emergency-fund-vs-insurance",
+    "notionId": "3c058ebd-2891-8084-aa99-e1be4c2a347a",
+    "slug": "emergency-fund-vs-insurance",
+    "name": "Emergency Fund Vs Insurance (Dana Kecemasan Vs Takaful)",
+    "image": "./assets/notion/concept-emergency-fund.png",
+    "bestFor": "Simpanan / Perlindungan",
+    "keyQuestion": "Risiko mana yang patut diurus oleh simpanan anda, dan risiko mana yang boleh melumpuhkan simpanan itu?",
+    "category": "Start Here",
+    "categoryLabel": "Mula Di Sini",
+    "isStarter": true,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🛟",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Sesuai Untuk:** Klien yang kata \"Saya dah ada simpanan\" / Perbualan perlindungan"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan Utama:** Risiko mana yang patut diurus oleh simpanan anda, dan risiko mana yang boleh melumpuhkan simpanan itu?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Sumber:** Adaptasi Icon Legacy yang dibina di atas idea bahawa dana kecemasan dan perlindungan menyelesaikan masalah bersaiz berbeza."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Kalau anda masih baru, ingat ini:** simpanan dan perlindungan bukan musuh. Pelan kewangan yang baik perlukan kedua-duanya. Tugas anda ialah bantu klien putuskan **masalah mana yang mereka selesa bayar sendiri, dan masalah mana yang terlalu besar untuk diserahkan sepenuhnya kepada simpanan**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Fahami Konsep"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "Idea Utama",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Dana kecemasan sangat berguna untuk **kejutan kewangan jangka pendek yang boleh diurus**, contohnya baiki kereta atau rumah, gangguan pendapatan sementara atau bil kecil yang tak dijangka."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Perlindungan pula wujud untuk risiko yang **terlalu besar atau terlalu mengganggu** untuk dibayar dengan selesa daripada simpanan semata-mata."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jadi soalannya bukan \"simpanan atau Takaful?\" Soalannya ialah **apa kerja yang patut dibuat oleh setiap satu?**"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Kenapa Guna Konsep Ini?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bila klien kata, **\"Saya ada simpanan, jadi saya tak perlukan perlindungan,\"** mereka sebenarnya mungkin bermaksud mereka bercadang nak guna tabung duit yang sama untuk setiap jenis kecemasan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Konsep ini bantu mereka fikir sama ada itu betul-betul apa yang mereka mahukan."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Fahami Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💰",
+              "color": "green",
+              "title": "Dana Kecemasan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Fikir:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Lebih kecil / Jangka pendek / Boleh diurus**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Contoh termasuk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Kos baik pulih",
+                    "Kehilangan pendapatan sementara",
+                    "Perbelanjaan keluarga segera",
+                    "Kos kecil yang tidak dijangka"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jumlah yang dikira \"boleh diurus\" berbeza bagi setiap klien."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🛡️",
+              "color": "blue",
+              "title": "Perlindungan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Fikir:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Besar / Serius / Mengganggu kewangan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Contoh termasuk kos perubatan besar yang layak, penyakit kritikal, kematian atau kejadian dilindungi lain yang boleh melumpuhkan rizab simpanan klien sendiri."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian tulis:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**KEDUA-DUANYA = JARING KESELAMATAN KEWANGAN**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🧠",
+        "color": "purple",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang anda perlu faham?** Tak ada satu jumlah RM ajaib di mana simpanan tiba-tiba dikira \"terlalu kecil.\" Soalan yang tepat ialah berapa banyak kesan kewangan yang klien betul-betul selesa tanggung sendiri."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. Cara Bentangkan"
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Pembentangan",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Ada simpanan kecemasan itu memang benda yang sangat bagus. Saya pun tak nak anda gantikan tabiat itu.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Soalannya cuma saiz masalah macam mana yang anda nak simpanan itu pikul.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Kecemasan kecil dan musibah kewangan besar sepatutnya tak perlu bergantung pada tabung duit yang sama.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian tanya:"
+          },
+          {
+            "type": "quote",
+            "text": "\"Pada saiz masalah kewangan macam mana anda mula rasa tak selesa kalau nak bayar sepenuhnya guna simpanan sendiri?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Biar klien jawab dulu sebelum anda perkenalkan sebarang solusi."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Mudah",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Anda boleh lukis dua lajur:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Simpanan:** Masalah jenis RM1,000 / RM3,000 / RM5,000"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Perlindungan:** Kejadian kewangan RM50,000 / RM200,000 / lebih besar"
+          },
+          {
+            "type": "paragraph",
+            "text": "Guna angka ini hanya untuk tunjuk **skala**, bukan sebagai peraturan tetap."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Jangan sesekali merendahkan simpanan klien. Kalau mereka dah bina dana kecemasan yang baik, itu satu kekuatan. Tugas anda ialah melindungi tabiat baik itu daripada risiko yang boleh memusnahkannya."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Tanya & Hubungkan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Soalan Yang Boleh Anda Tanya",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Dana kecemasan anda sekarang cukup untuk tampung perbelanjaan berapa bulan?",
+                    "Duit itu sebenarnya disediakan untuk situasi apa?",
+                    "Kejadian kewangan saiz macam mana yang boleh jejaskan teruk tabung itu?",
+                    "Risiko besar yang mana sudah pun dilindungi oleh pelan sedia ada?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Langkah Seterusnya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bawa perbualan ke:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Kecukupan dana kecemasan -> Perlindungan sedia ada -> Jurang perubatan / penyakit kritikal / keluarga -> Solusi yang sesuai**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ayat peralihan yang natural:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Simpanan anda dah jalankan satu tugas dengan baik. Jom kita semak kalau ada risiko lebih besar yang anda lebih rela tak bebankan pada akaun simpanan yang sama.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Lengkapkan Modul"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Perkara Yang Perlu Dielakkan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Cakap pada klien yang simpanan lebih lemah daripada Takaful.",
+                    "Memberi gambaran bahawa perlindungan menggantikan keperluan simpanan tunai.",
+                    "Guna contoh tuntutan atau bil hospital yang melampau.",
+                    "Melayan angka contoh anda seolah-olah peraturan mutlak untuk semua orang."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Latih Sekarang",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Berikan satu contoh **masalah skala dana kecemasan** dan satu contoh **masalah skala perlindungan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Terangkan dalam bawah **2 minit** kenapa dua masalah ini perlukan alat kewangan yang berbeza."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fathers-concept",
+    "notionId": "3c058ebd-2891-80bc-b484-c30f0d5f57b5",
+    "slug": "fathers-concept",
+    "name": "Father's Concept",
+    "image": "./assets/notion/concept-fathers-concept.png",
+    "bestFor": "Pencari Nafkah / Keluarga",
+    "keyQuestion": "Kalau pendapatan anda berhenti, siapa yang akan ambil alih tugasnya?",
+    "category": "Family & Income",
+    "categoryLabel": "Keluarga & Pendapatan",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "👨‍👩‍👧",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Sesuai Untuk:** Pencari Nafkah / Keluarga / Perbualan Perlindungan Pendapatan"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan Utama:** Kalau pendapatan anda berhenti, siapa yang akan ambil alih tugasnya?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Sumber:** Diadaptasi daripada Father's Concept oleh Sanjay Tolani, satu pembentangan yang beliau ceritakan pernah digunakan oleh bapanya untuk menerangkan perlindungan pendapatan."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Kalau anda masih baru, ingat ini:** walaupun namanya Father's Concept, konsep ini bukan untuk bapa sahaja. Gunakannya untuk **sesiapa sahaja yang pendapatannya menyara orang lain atau komitmen penting**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Fahami Konsep"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "Idea Utama",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sesebuah keluarga tidak bergantung kepada pencari nafkah semata-mata kerana orang itu ada di situ. Banyak kehidupan harian bergantung pada **apa yang pendapatan dia sedang bayarkan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Makanan, rumah, bil, anak-anak, komitmen dan pelan masa depan tetap perlukan duit walaupun sakit, hilang upaya atau kematian menghentikan pendapatan itu."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jadi perkara yang sebenarnya kita bincangkan ialah **tugas yang pendapatan itu sedang jalankan untuk keluarga**."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Kenapa Guna Konsep Ini?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Klien mudah faham nilai sebuah rumah, kereta atau akaun simpanan sebab mereka boleh nampak benda itu."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Konsep ini bantu mereka nampak bahawa **pendapatan masa depan mereka juga ada nilai kewangan**, lebih-lebih lagi bila ada orang lain bergantung padanya."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Fahami Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Lukis aliran pendapatan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Lukis:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Pencari Nafkah -> Pendapatan -> Keluarga**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Di bawah Keluarga, tambah perkara seperti:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Rumah | Makanan | Bil | Anak-anak | Matlamat Masa Depan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian potong anak panah Pendapatan dan tanya:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**\"Apa yang menggantikannya?\"**"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "Apa Yang Anda Perlu Faham?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jangan terus melompat ke jumlah perlindungan (sum covered)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Bantu klien nampak dulu **apa yang pendapatan itu tanggung**. Bila itu sudah jelas, barulah anda boleh mula kira berapa banyak daripada tanggungjawab itu yang perlu dilindungi."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. Cara Bentangkan"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sebelum berlatih ayatnya, pastikan matlamatnya mudah: **bantu klien sedar tugas kewangan yang sedang dipikul oleh pendapatan mereka.**"
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Pembentangan",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Banyak kehidupan seharian keluarga anda sekarang dibiayai oleh pendapatan yang anda hasilkan hari ini.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau pendapatan itu berhenti, perbelanjaan takkan berhenti pada masa yang sama. Rumah tetap kena bayar. Makanan, bil, anak-anak dan komitmen lain tetap jalan.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Jadi bila kita sembang pasal perlindungan pendapatan, kita sebenarnya tanya: kalau gaji anda dah tak boleh buat kerja dia lagi, apa yang akan ambil alih?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian berhenti dan biar klien jawab."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Kaedah Alternatif - Tunjuk Nilai Pendapatan Masa Depan",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Kalau klien selesa dengan angka, anda boleh buat idea ini lebih nampak."
+          },
+          {
+            "type": "paragraph",
+            "text": "Contoh sahaja:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**RM5,000/bulan x 12 = RM60,000/setahun**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Kalau masih ada 25 tahun bekerja:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**RM60,000 x 25 = RM1.5 juta pendapatan masa depan**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian terangkan:"
+          },
+          {
+            "type": "quote",
+            "text": "\"Anda mungkin tak rasa macam seorang jutawan, tapi sepanjang baki tahun bekerja anda, banyak duit yang dijangka akan mengalir melalui anda.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Keluarga anda bukan bergantung pada simpanan yang anda dah ada sahaja. Mereka juga bergantung pada pendapatan yang anda belum sempat cari lagi.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Ini ilustrasi mudah, bukan penilaian kewangan yang tepat. Gunakannya untuk buka perbualan, bukan untuk paksa satu angka perlindungan."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Kalau klien mula bercerita tentang pasangan, anak-anak, komitmen bulanan atau perlindungan sedia ada mereka, ikut perbualan itu. Anda tak perlu habiskan semua baris skrip di atas."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Tanya & Hubungkan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Soalan Yang Boleh Anda Tanya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pilih soalan yang sesuai dengan klien."
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Siapa yang bergantung pada pendapatan anda sekarang?",
+                    "Apakah benda utama yang pendapatan anda bayar setiap bulan?",
+                    "Berapa lama isi rumah boleh teruskan hidup dengan selesa tanpa pendapatan anda?",
+                    "Perlindungan sedia ada apa yang dapat bantu menggantikannya?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Langkah Seterusnya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Biarkan jawapan membawa anda ke:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Penggantian pendapatan -> Penyakit kritikal / hilang upaya -> Perlindungan keluarga / Hibah -> Semakan perlindungan sedia ada**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ayat peralihan yang natural:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Sekarang kita dah tahu apa yang pendapatan anda tanggung, jom kita tengok berapa banyak daripada tugas itu yang sudah dilindungi.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Lengkapkan Modul"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Perkara Yang Perlu Dielakkan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Guna rasa takut untuk mendesak klien.",
+                    "Menganggap cuma bapa sahaja yang jadi pencari nafkah.",
+                    "Melayan kiraan mudah pendapatan masa depan sebagai cadangan jumlah perlindungan yang tepat.",
+                    "Terus melompat daripada ayat \"anda ada keluarga\" ke sebut harga (quotation)."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Latih Sekarang",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pilih satu isi rumah rekaan dan tulis **lima perkara yang pendapatan pencari nafkah itu bayar**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian terangkan konsep ini dalam bawah **3 minit** tanpa menyebut mana-mana produk."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "debt-cancellation",
+    "notionId": "3c058ebd-2891-8096-b131-f23f0a83b31b",
+    "slug": "debt-cancellation",
+    "name": "Debt Cancellation (Pelupusan Hutang)",
+    "image": "./assets/notion/concept-debt-cancellation.png",
+    "bestFor": "Keluarga / Hutang",
+    "keyQuestion": "Kalau pendapatan anda hilang, apa yang akan jadi pada hutang yang masih berbaki?",
+    "category": "Family & Income",
+    "categoryLabel": "Keluarga & Pendapatan",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🏠",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Sesuai Untuk:** Pemilik pinjaman rumah / Keluarga / Pemilik perniagaan"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan Utama:** Kalau pendapatan anda hilang, apa yang akan jadi pada hutang yang masih berbaki?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Sumber:** Adaptasi Icon Legacy menggunakan prinsip perlindungan hayat dan perancangan liabiliti."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Kalau anda masih baru, ingat ini:** tujuannya bukan nak takut-takutkan klien dengan hutang. Kebanyakan orang dewasa yang bekerja memang ada komitmen. Tugas kita ialah faham **apa yang masih berbaki, sumber apa yang sudah ada, dan beban apa yang keluarga terpaksa hadap kalau pendapatan yang membayar komitmen itu berhenti**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Fahami Konsep"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "Idea Utama",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Memiliki aset dan memilikinya secara **bebas hutang** tidak selalunya sama."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sebuah rumah mungkin bernilai RM500,000, tapi kalau RM350,000 masih berhutang, kedudukan kewangan keluarga kelihatan sangat berbeza."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jadi bila kita tengok apa yang klien miliki, kita juga perlu tengok **apa yang masih terhutang ke atasnya dan bayaran balik mana yang bergantung pada pendapatan mereka**."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Kenapa Guna Konsep Ini?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Klien selalunya fokus pada aset sebab aset nampak positif dan jelas."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Konsep ini bantu mereka nampak sebelah lagi penyata kewangan tanpa membuatkan hutang kedengaran memalukan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Soalannya jadi: **kalau pendapatan berhenti, komitmen mana yang masih perlu diuruskan?**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Fahami Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Gambaran mudah",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Tulis:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Aset: RM500,000**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Tolak hutang: RM350,000**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Kedudukan bersih: RM150,000**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian tanya apa yang berlaku kalau ansuran masih perlu diteruskan selepas pendapatan klien berhenti."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "Apa Yang Anda Perlu Faham?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Perlindungan bukan ada untuk berlagak seolah-olah hutang tak pernah wujud."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ia boleh beri **kecairan tunai (liquidity)** supaya keluarga ada lebih banyak pilihan: selesaikan liabiliti, teruskan bayaran ansuran, lindungi aset, atau beri masa sementara urusan lain diselesaikan."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Jadual Hutang",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              "Komitmen",
+              "Baki Hutang"
+            ],
+            "rows": [
+              [
+                "Pinjaman rumah",
+                "RM350,000"
+              ],
+              [
+                "Pinjaman kereta",
+                "RM60,000"
+              ],
+              [
+                "Hutang lain",
+                "RM20,000"
+              ],
+              [
+                "**Jumlah liabiliti**",
+                "**RM430,000**"
+              ],
+              [
+                "Perlindungan tunai sedia ada",
+                "RM100,000"
+              ],
+              [
+                "**Jurang untuk dibincangkan**",
+                "**RM330,000**"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Ini sekadar contoh. Kes sebenar perlukan senarai liabiliti sebenar klien, struktur pemilikan, aset sedia ada dan perlindungan yang mereka miliki."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. Cara Bentangkan"
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Pembentangan",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Bila kita tengok apa yang seseorang miliki, elok juga kita tengok apa yang masih terhutang.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Masalahnya bukan sebab ada hutang. Kebanyakan orang bekerja memang ada hutang. Soalannya ialah apa yang jadi pada komitmen itu kalau pendapatan yang membayarnya tiba-tiba berhenti.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Komitmen anda sekarang yang mana masih perlu diselesaikan atau diteruskan, dan dari mana duit itu akan datang?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kalau sesuai dengan perbualan, anda juga boleh tanya:"
+          },
+          {
+            "type": "quote",
+            "text": "\"Aset mana yang paling anda nak pastikan keluarga anda dapat kekalkan?\""
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Kekalkan perbualan yang praktikal. Anda sedang bantu klien nampak angka sebenar, bukan cuba menakut-nakutkan mereka dengan isu kematian atau hutang."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Tanya & Hubungkan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Soalan Yang Boleh Anda Tanya",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Apakah pinjaman atau komitmen besar yang anda ada sekarang?",
+                    "Bayaran balik mana yang sangat bergantung pada pendapatan anda?",
+                    "Adakah mana-mana hutang yang dipegang bersama (joint) atau dijamin?",
+                    "Aset mana yang anda nak keluarga anda kekalkan?",
+                    "Simpanan atau perlindungan sedia ada apa yang boleh bantu tampung liabiliti itu?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Langkah Seterusnya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bawa perbualan ke:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Fact-find hutang -> Sumber sedia ada -> Jurang liabiliti -> Perlindungan keluarga / Hibah -> Solusi yang sesuai**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ayat peralihan yang natural:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Sekarang kita dah tahu komitmen mana yang akan kekal, jom kita tengok berapa banyak daripada beban itu yang dah dilindungi dan apa yang masih perlukan perhatian.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Lengkapkan Modul"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Perkara Yang Perlu Dielakkan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Cakap anak-anak automatik \"mewarisi\" hutang ibu bapa.",
+                    "Mengabaikan aset, simpanan atau perlindungan sedia ada.",
+                    "Mencadangkan satu angka sebelum mengira liabiliti sebenar.",
+                    "Memberi nasihat guaman tentang pusaka atau tanggungjawab hutang di luar bidang tugas anda."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Latih Sekarang",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Cipta satu profil klien rekaan yang ada pinjaman rumah, pinjaman kereta dan perlindungan sedia ada."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kira **jurang liabiliti untuk dibincangkan**, kemudian terangkan konsep ini dalam bawah **3 minit** tanpa terus melompat ke produk."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "life-four-needs",
+    "notionId": "afd58ebd-2891-8258-8835-8119a1d643a1",
+    "slug": "life-four-needs",
+    "name": "L.I.F.E - Four Needs (Empat Keperluan)",
+    "image": "./assets/notion/concept-life-four-needs.png",
+    "bestFor": "Universal / Gambaran Keperluan",
+    "keyQuestion": "Bahagian mana dalam L.I.F.E. kewangan anda yang rasa paling kurang bersedia sekarang?",
+    "category": "Family & Income",
+    "categoryLabel": "Keluarga & Pendapatan",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🌿",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Sesuai Untuk:** Universal / Imbasan Pantas Keperluan Kewangan"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan Utama:** Bahagian mana dalam L.I.F.E. kewangan anda yang rasa paling kurang bersedia sekarang?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Sumber:** Diadaptasi daripada rangka kerja L.I.F.E. oleh Sanjay Tolani untuk meneroka empat keperluan perancangan utama."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Kalau anda masih baru, anggap L.I.F.E. sebagai peta, bukan senarai semak produk.** Ia bantu anda imbas empat bahagian penting, kemudian ikut bahagian yang paling bermakna buat klien."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Fahami Konsep"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❤️",
+              "color": "pink",
+              "title": "L - Life (Kehidupan / Keluarga)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jika klien meninggal dunia, **siapa yang masih bergantung secara kewangan kepada mereka?**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Fikirkan pendapatan keluarga, tanggungan, hutang dan tanggungjawab yang tetap berjalan."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "icon": "🌅",
+              "color": "yellow",
+              "title": "F - Future (Masa Depan)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jika hidup berjalan lancar dan klien panjang umur, **masa depan macam mana yang masih perlukan dana?**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Fikirkan persaraan, matlamat jangka panjang dan kebebasan kewangan."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "💼",
+              "color": "blue",
+              "title": "I - Income (Pendapatan)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jika sakit atau hilang upaya menjejaskan keupayaan klien untuk bekerja, **apa yang menggantikan pendapatan mereka?**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Fikirkan gangguan pendapatan, penyakit serius dan komitmen yang masih berjalan."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "icon": "🎓",
+              "color": "green",
+              "title": "E - Education (Pendidikan)",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Jika klien ada anak-anak, **macam mana pendidikan masa depan mereka akan dibiayai?**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Fikirkan jumlah yang diperlukan, masa yang ada dan sama ada matlamat itu boleh bertahan kalau berlaku gangguan."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "purple",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Idea Utama:** tujuannya bukan untuk jual empat produk. Tujuannya untuk cari **bahagian mana yang patut diberi perhatian dulu**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Fahami Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Lukis empat kotak mudah",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**LIFE | INCOME**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**FUTURE | EDUCATION**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Anda boleh lukis sebagai segi empat, empat bulatan, atau empat bahagian di sekeliling klien. Pastikan ia cukup mudah untuk dilukis semula di atas kertas kosong."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "Apa Yang Anda Perlu Faham?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang klien mungkin sudah kuat di satu bahagian dan lemah di bahagian lain."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Anda bukan cuba buat keempat-empat kotak nampak kosong. **Biar klien tunjuk pada anda di mana jurang sebenar.**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. Cara Bentangkan"
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Pembentangan",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Daripada terus mula dengan produk, saya biasanya tengok empat bahagian hidup kewangan anda dulu.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau jadi apa-apa pada anda, apa jadi pada orang yang bergantung pada anda? Kalau sakit hentikan pendapatan anda, apa yang ambil alih? Kalau semua berjalan lancar, masa depan macam mana yang anda tengah sediakan? Dan kalau anda ada anak, macam mana anda sediakan dana pendidikan mereka?\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Anda mungkin dah selesaikan sebahagian daripada ini. Yang mana satu rasa paling kurang bersedia sekarang?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian biar klien pilih ke mana arah perbualan seterusnya."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Tak perlu terangkan setiap kotak sama rata. Kalau klien terus kata, \"Sebenarnya persaraan yang paling saya risau sekarang,\" bagus, terus pergi ke situ."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Tanya & Hubungkan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Soalan Yang Boleh Anda Tanya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Tak perlu tanya keempat-empat. Guna mana yang sesuai."
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**Life:** Siapa yang bergantung secara kewangan pada anda hari ini?",
+                    "**Income:** Berapa lama komitmen anda boleh berjalan kalau pendapatan berhenti?",
+                    "**Future:** Matlamat jangka panjang apa yang paling penting untuk anda?",
+                    "**Education:** Kalau anda ada anak, apa yang anda sudah mula buat untuk dana pendidikan mereka?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Langkah Seterusnya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ikut keperluan paling kuat yang ditemui:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Life -> Hibah / perlindungan keluarga**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Income -> Penyakit kritikal (CI) / perlindungan pendapatan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Future -> Perancangan persaraan / simpanan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Education -> Dana pendidikan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ayat peralihan yang natural:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Okay, jom kita fokus pada satu bahagian itu dulu daripada cuba selesaikan semua sekali gus.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Lengkapkan Modul"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Perkara Yang Perlu Dielakkan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Membentangkan empat bahagian ini macam empat produk wajib beli.",
+                    "Menganggap klien ada jurang yang sama di semua bahagian.",
+                    "Bercakap tentang keempat-empat kotak tanpa bagi ruang klien menjawab.",
+                    "Memilih bahagian yang anda nak jual dan bukannya bahagian yang klien betul-betul kisah."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Latih Sekarang",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Terangkan L.I.F.E. dalam **bawah 2 minit**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian bayangkan klien pilih satu kotak. Latih tanya **dua soalan susulan** sebelum anda sebut nama produk."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roots-and-trees",
+    "notionId": "56e58ebd-2891-834b-b05e-810ca9aa9166",
+    "slug": "roots-and-trees",
+    "name": "Roots & Trees (Akar & Pokok)",
+    "image": "./assets/notion/concept-roots-and-trees.png",
+    "bestFor": "Persaraan / Permulaan",
+    "keyQuestion": "Bila anda bersara nanti, apa yang akan menampung gaya hidup yang anda mahu setiap bulan?",
+    "category": "Retirement",
+    "categoryLabel": "Persaraan",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🌳",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Sesuai Untuk:** Persaraan / Perbualan Persaraan Peringkat Awal"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan Utama:** Bila anda bersara nanti, apa yang akan menampung gaya hidup yang anda mahu setiap bulan?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Sumber:** Diadaptasi daripada konsep persaraan Roots & Tree oleh Sanjay Tolani."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Kalau anda masih baru, ini konsep persaraan yang patut dipelajari sebelum Technical Retirement Concept.** Gambarannya ringkas: masa anda bekerja, anda tanam dan besarkan pokok. Nanti, pokok itu yang kena bantu menyokong gaya hidup persaraan anda."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Fahami Konsep"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "Idea Utama",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bayangkan perancangan persaraan macam menanam sebatang pokok."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Akar (roots)** ialah sumber yang anda bina dari sekarang, contohnya KWSP (EPF), simpanan, pelaburan dan aset lain."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Batang pokok (trunk)** ialah modal persaraan yang akar-akar itu bantu kumpulkan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Buah (fruit)** ialah pendapatan dan gaya hidup yang modal itu dapat tanggung kemudian hari."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Kenapa Guna Konsep Ini?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ramai klien faham idea **menyimpan untuk bersara**, tapi belum fikir tentang apa yang berlaku selepas persaraan bermula."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Konsep ini mengalihkan soalan daripada **\"Berapa banyak duit saya akan ada?\"** kepada **\"Macam mana duit itu akan menyara saya setiap bulan?\"**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Fahami Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Lukis pokok",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "**Akar:** EPF (KWSP) | Simpanan | Pelaburan | Hartanah / aset lain"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Batang:** Modal persaraan"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Buah:** Pendapatan / gaya hidup persaraan"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Di bahagian atas pokok, anda boleh tulis benda yang klien mahu: **Melancong | Rumah | Kesihatan | Keluarga | Kebebasan**."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "Apa Yang Anda Perlu Faham?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Mengumpul modal persaraan dan menukarkan modal itu kepada pendapatan persaraan yang mampan adalah **dua soalan perancangan yang berbeza**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Metafora ini bukan bermakna klien tak boleh sentuh modal langsung. Ia sekadar bantu mereka fikir **berapa lama duit mereka perlu menyokong mereka**."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. Cara Bentangkan"
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Pembentangan",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Bayangkan pelan persaraan anda macam sebatang pokok. Masa anda bekerja, tugas anda ialah besarkan akar dan bina pokok itu.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Akar itu boleh jadi KWSP (EPF), simpanan, pelaburan, hartanah atau aset lain yang anda kumpul dari semasa ke semasa.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Bila tiba masa bersara, soalannya berubah. Pokok itu sekarang kena tanggung gaya hidup anda. Jadi dari mana sebenarnya pendapatan bulanan persaraan anda datang?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian tanya:"
+          },
+          {
+            "type": "quote",
+            "text": "\"Sekarang ini, akar persaraan apa yang anda sudah mula bina?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kalau jawapan utama ialah EPF (KWSP), anda boleh sambung:"
+          },
+          {
+            "type": "quote",
+            "text": "\"EPF memang satu akar yang penting. Soalan seterusnya ialah sama ada anda selesa bergantung pada satu sumber itu sahaja, atau anda nak ada akar lain di sebelahnya.\""
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Jangan tukar ini jadi kuliah pelaburan. Pokok itu ada untuk mudahkan klien nampak persoalan persaraan, bukan untuk terangkan semua strategi persaraan sekali gus."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Tanya & Hubungkan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Soalan Yang Boleh Anda Tanya",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Gaya hidup bulanan macam mana yang anda mahu bila bersara nanti?",
+                    "Akar persaraan apa yang anda sudah mula bina?",
+                    "Dari mana anda jangka pendapatan bulanan persaraan anda akan datang?",
+                    "Adakah anda selesa bergantung terutamanya pada satu sumber?",
+                    "Pada umur berapa anda mahu kerja menjadi satu pilihan, bukan paksaan?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Langkah Seterusnya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bawa perbualan ke:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Fact-find persaraan -> Akar / aset sedia ada -> Sumber pendapatan jangkaan -> Jurang persaraan -> Solusi yang sesuai**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kalau klien nak lebih banyak angka, itu masa yang baik untuk masuk ke **Technical Retirement Concept**."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Lengkapkan Modul"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Perkara Yang Perlu Dielakkan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Cakap klien langsung tak boleh sentuh modal persaraan.",
+                    "Menjanjikan pulangan atau pendapatan terjamin yang tidak dijamin oleh pelan sebenar.",
+                    "Menganggap EPF (KWSP) \"tak bagus\" semata-mata sebab anda nak cadangkan pelan lain.",
+                    "Menjadikan metafora pokok yang ringkas sebagai kelas ekonomi 30 minit."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Latih Sekarang",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Lukis pokok dari ingatan dan terangkan **akar -> modal -> pendapatan persaraan** dalam bawah **3 minit**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian tanya dua soalan yang bantu anda tahu apa yang klien sudah ada sebelum mencadangkan apa-apa yang baru."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "technical-retirement",
+    "notionId": "3c058ebd-2891-80ac-9492-f485cd87535a",
+    "slug": "technical-retirement",
+    "name": "Technical Retirement Concept",
+    "image": "./assets/notion/concept-technical-retirement.png",
+    "bestFor": "Analitikal / Persaraan",
+    "keyQuestion": "Berapa banyak pendapatan bulanan yang sebenarnya diperlukan oleh gaya hidup persaraan anda?",
+    "category": "Retirement",
+    "categoryLabel": "Persaraan",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧠",
+        "color": "purple",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Sesuai Untuk:** Klien Analitikal / Celik Pelaburan"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan Utama:** Berapa banyak pendapatan bulanan yang sebenarnya diperlukan oleh gaya hidup persaraan anda?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Sumber:** Diadaptasi daripada Technical Concept Presentation / bahan perancangan persaraan oleh Sanjay Tolani."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Tahap:** Lanjutan - pelajari Roots & Trees dulu jika perancangan persaraan masih baru bagi anda."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Kalau anda masih baru, jangan takut dengan perkataan \"technical.\"** Idea terasnya mudah: persaraan bukan tentang mengejar satu angka besar semata-mata. Ia tentang mengira **gaya hidup apa yang perlu dibiayai, untuk berapa lama, dan sumber pendapatan apa yang akan menampungnya**."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Fahami Konsep"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "Idea Utama",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Klien yang kata **\"Saya nak RM1 juta untuk bersara\"** sebenarnya belum beritahu banyak perkara lagi."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Titik mula yang lebih baik ialah:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Gaya Hidup -> Pendapatan Bulanan Diperlukan -> Tahun Dalam Persaraan -> Sumber Pendapatan Sedia Ada -> Jurang**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jumlah sekali gus (lump sum) itu bermakna hanya kerana gaya hidup dan pendapatan bulanan yang ia mampu tanggung."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Kenapa Guna Konsep Ini?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Sesetengah klien selesa dengan nombor dan nak faham macam mana sasaran persaraan itu dibina."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Konsep ini bagi susunan yang logik pada perbualan, daripada sekadar menyebut satu angka besar secara rawak dan berharap ia nampak meyakinkan."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Fahami Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "📊",
+              "color": "blue",
+              "title": "Bina tangga persaraan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Lukis:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Gaya Hidup Diingini**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "↓"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Pendapatan Persaraan Bulanan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "↓"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Tahun Dalam Persaraan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "↓"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Sumber Pendapatan Sedia Ada**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "↓"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**JURANG PERSARAAN**"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Penting",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pendaraban mudah hanyalah ilustrasi permulaan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kiraan persaraan yang betul juga mungkin perlu mengambil kira **inflasi, pulangan pelaburan, jangka hayat, aset sedia ada dan cara aset itu digunakan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jangan bentangkan contoh kasar sebagai unjuran yang tepat."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. Cara Bentangkan"
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Pembentangan",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Daripada kita mula dengan satu jumlah persaraan yang rawak, jom kita mula dengan gaya hidup.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau anda berhenti kerja hari ini, agak-agak berapa sebulan yang membolehkan anda hidup dengan selesa?\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Lepas itu baru kita tengok berapa lama pendapatan itu diperlukan, sumber apa yang anda dah jangka akan ada, dan jurang apa yang masih tinggal.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian biar klien jawab sebelum anda mula mengira."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Ilustrasi Mudah",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Contoh sahaja:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**RM5,000/bulan x 12 = RM60,000/setahun**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Kalau anda guna tempoh persaraan mudah 20 tahun:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**RM60,000 x 20 = RM1,200,000**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian tolak atau ambil kira perkara yang klien sudah jangka ada, seperti:"
+          },
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "EPF (KWSP)",
+              "Pelaburan",
+              "Pendapatan sewa atau perniagaan",
+              "Pendapatan persaraan lain"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian terangkan:"
+          },
+          {
+            "type": "quote",
+            "text": "\"RM1.2 juta bunyinya besar bila kita sebut sekali gus. Tapi kita bukan nak cari RM1.2 juta esok. Kita tanya apa yang perlu dibina secara beransur-ansur sementara anda masih mencari pendapatan.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Ini contoh pembelajaran, bukan cadangan persaraan muktamad."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Libatkan klien. Tanya gaya hidup mereka, umur bersara dan sumber sedia ada dulu. Konsep ini jadi jauh lebih mudah bila angkanya datang daripada mereka sendiri, bukan daripada anda."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Tanya & Hubungkan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Soalan Yang Boleh Anda Tanya",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Gaya hidup bulanan macam mana yang rasa selesa bila bersara nanti?",
+                    "Pada umur berapa anda mahu kerja jadi pilihan?",
+                    "Apakah sumber pendapatan yang anda sudah jangka akan ada?",
+                    "Yang mana satu stabil dan yang mana mungkin berubah?",
+                    "Berapa banyak yang anda sudah bina ke arah persaraan?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Langkah Seterusnya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bawa perbualan ke:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Fact-find persaraan -> Aset / pendapatan sedia ada -> Kiraan jurang -> Solusi perancangan yang sesuai**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ayat peralihan yang natural:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Sekarang kita dah tahu gaya hidup yang anda mahu dan apa yang anda dah ada, kita boleh mula kira apa yang masih perlu dibina.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Lengkapkan Modul"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Perkara Yang Perlu Dielakkan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Menggunakan darab mudah sebagai kiraan persaraan muktamad.",
+                    "Mengabaikan inflasi atau jangka hayat (longevity).",
+                    "Menjanjikan pulangan pelaburan.",
+                    "Bercakap tentang produk sebelum faham gaya hidup diingini dan sumber sedia ada."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Latih Sekarang",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pilih tiga sasaran persaraan bulanan rekaan dan latih tukarkan setiap satu menjadi **perbualan pendapatan persaraan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Matlamat anda ialah menerangkan langkahnya dengan jelas, bukan mengira solusi sempurna daripada ingatan."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "education-funding",
+    "notionId": "3c058ebd-2891-80f5-b4ef-d6eac5e555e2",
+    "slug": "education-funding",
+    "name": "Education Funding (Dana Pendidikan)",
+    "image": "./assets/notion/concept-education-funding.png",
+    "bestFor": "Ibu Bapa / Pendidikan",
+    "keyQuestion": "Anda lebih rela sediakan dana pendidikan secara beransur-ansur, atau bergantung pada cari duit nanti?",
+    "category": "Education",
+    "categoryLabel": "Pendidikan",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🎓",
+        "color": "blue",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Sesuai Untuk:** Ibu Bapa / Perancangan Pendidikan"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan Utama:** Anda lebih rela sediakan dana pendidikan secara beransur-ansur, atau bergantung pada cari duit nanti?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Sumber:** Diadaptasi daripada konsep Perancangan Pendidikan oleh Sanjay Tolani."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Kalau anda masih baru, pastikan ia mudah:** anda bukan cuba ramal kos sebenar universiti masa depan. Anda sedang bantu ibu bapa nampak bahawa pendidikan ada **tarikh akhir (deadline)**, jadi merancang lebih awal memberi mereka lebih banyak pilihan."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Fahami Konsep"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "Idea Utama",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pendidikan ialah salah satu matlamat di mana kita tahu secara kasar **bila duit itu akan diperlukan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Seorang anak tetap akan sampai umur masuk universiti sama ada dananya sudah siap atau belum."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Itu meninggalkan dua pilihan utama:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**sediakan duit sementara masih ada masa**, atau **sampai tarikh akhir nanti baru cari duit itu**."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Kenapa Guna Konsep Ini?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Ibu bapa selalunya faham matlamat ini dari segi emosi, tapi belum tukarkannya kepada angka, garis masa atau pelan bulanan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Konsep ini bantu mereka bergerak daripada **\"Saya nak bagi pendidikan untuk anak\"** kepada **\"Macam mana kita sebenarnya nak sediakan dana itu?\"**"
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Fahami Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🛣️",
+              "color": "blue",
+              "title": "Dua Laluan",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Lukis:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**MULA AWAL -> SIMPAN / BINA -> UMUR 18 -> DANA PENDIDIKAN**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "berbanding"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**TUNGGU -> UMUR 18 -> CARI / PINJAM DUIT**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Gambar ini bukan bermakna meminjam itu sentiasa salah. Ia sekadar tunjuk bahawa bermula lebih awal memberi ibu bapa lebih banyak masa dan fleksibiliti."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "Masukkan Ibu Bapa Dalam Gambar",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Anda juga boleh lukis:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**HARI INI -> UMUR 18 -> UNIVERSITI**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian tunjuk perjalanan simpanan dan letakkan satu gangguan di tengah jalan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tanya: **\"Kalau ibu bapa tak dapat teruskan menyimpan, apa jadi pada matlamat ini?\"**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Itu menukarkan perbualan daripada simpanan semata-mata kepada **melindungi pelan pendidikan itu sendiri**."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. Cara Bentangkan"
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Pembentangan",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Pendidikan agak berbeza daripada banyak perbelanjaan lain sebab kita tahu secara kasar bila bil itu akan datang.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Jadi kita boleh sama ada kumpul perlahan-lahan sementara masih ada masa, atau tunggu sampai tarikh itu dan fikir dari mana duit kena datang.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Situasi mana yang anda lebih suka berada?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kalau klien berminat, sambung:"
+          },
+          {
+            "type": "quote",
+            "text": "\"Dan ada satu lagi soalan. Kalau anda orang yang membina dana ini, apa jadi pada pelan pendidikan itu kalau anda tak dapat teruskan caruman?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian berhenti dan dengar."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Angka Pilihan",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Guna sasaran mudah sekadar sebagai ilustrasi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Contohnya:"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Sasaran: RM100,000**"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Hari ini -> RM20k -> RM40k -> RM60k -> RM80k -> RM100k -> Universiti**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian tanya di mana keluarga berada hari ini dan sumber apa yang sudah ada."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Jangan bentangkan RM100,000 sebagai jumlah pendidikan yang \"betul\". Sasaran sebenar bergantung pada anak, tempoh masa, pilihan pengajian, inflasi dan pelan klien sendiri."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Ibu bapa biasanya memang sudah peduli tentang matlamat ini. Anda tak perlu buat mereka rasa bersalah. Tugas anda ialah bantu tukarkan niat yang baik menjadi pelan yang lebih jelas."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Tanya & Hubungkan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Soalan Yang Boleh Anda Tanya",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Berapa umur anak anda sekarang?",
+                    "Sekitar umur berapa duit itu mungkin akan diperlukan?",
+                    "Jenis pendidikan macam mana yang anda nak sediakan?",
+                    "Sudah mula bina dana untuknya ke belum?",
+                    "Apa jadi pada matlamat itu kalau anda tak dapat teruskan menyumbang?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Langkah Seterusnya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Guna jawapan untuk bergerak ke:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Matlamat pendidikan -> Masa yang ada -> Simpanan sedia ada -> Jurang dana -> Perlindungan kepada orang yang membiayai matlamat -> Solusi yang sesuai**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ayat peralihan yang natural:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Okay, sekarang kita dah tahu matlamatnya dan berapa banyak masa yang ada. Jom kita tengok apa yang dah tersedia dan apa yang masih perlu dibina.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Lengkapkan Modul"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Perkara Yang Perlu Dielakkan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Menganggap setiap anak akan masuk universiti yang mahal.",
+                    "Menyebut kos pendidikan masa depan tanpa menerangkan andaian anda.",
+                    "Terlupa bahawa ibu bapa ialah orang yang membiayai matlamat tersebut.",
+                    "Menjadikan perbualan terus kepada jualan pelan simpanan terlalu awal."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Latih Sekarang",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Terangkan idea **Sedia Lebih Awal vs Cari Duit Kemudian** dalam bawah **2 minit**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian latih tanya satu soalan tentang matlamat pendidikan dan satu soalan tentang melindungi ibu bapa yang membiayainya."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flow-of-water",
+    "notionId": "e0258ebd-2891-8343-a394-81ec52a126c6",
+    "slug": "flow-of-water",
+    "name": "Flow of Water (Aliran Air)",
+    "image": "./assets/notion/concept-flow-of-water.png",
+    "bestFor": "Legasi / Individu Berharta",
+    "keyQuestion": "Adakah harta anda dapat sampai kepada orang yang betul pada masa yang betul?",
+    "category": "Advanced / Wealth",
+    "categoryLabel": "Lanjutan / Harta",
+    "isStarter": false,
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🌊",
+        "color": "purple",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Sesuai Untuk:** Berpendapatan tinggi / Kaya aset / Perbualan legasi"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan Utama:** Adakah harta anda dapat sampai kepada orang yang betul pada masa yang betul?"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Sumber:** Diadaptasi daripada konsep Flow of Water oleh Sanjay Tolani."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Tahap:** Lanjutan - gunakan konsep ini bila klien sudah memiliki aset yang bermakna dan perbualan bergerak melampaui perlindungan asas."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🌱",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Kalau anda masih baru, ideanya lebih mudah daripada bunyinya:** memiliki banyak harta dan memiliki **tunai yang tersedia tepat pada masa keluarga memerlukannya** bukan benda yang sama."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "1. Fahami Konsep"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💡",
+              "color": "blue",
+              "title": "Idea Utama",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Seorang klien mungkin memiliki hartanah, perniagaan, pelaburan dan aset bernilai lain, tetapi tidak semua aset itu mudah ditukar menjadi tunai dengan cepat."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Jadi soalannya bukan sahaja **\"Berapa banyak harta anda ada?\"**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Soalannya juga **\"Semudah mana harta itu boleh bergerak bila duit tiba-tiba diperlukan?\"**"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "yellow",
+              "title": "Kenapa Guna Konsep Ini?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Klien yang kaya aset mungkin tak perlukan perbualan asas tentang \"cara membina harta.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Mereka mungkin perlukan perbualan tentang **kecairan tunai (liquidity), masa (timing) dan macam mana duit sampai kepada keluarga atau generasi seterusnya tanpa memaksa aset penting dijual pada masa yang salah**."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "2. Fahami Visual"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "✏️",
+              "color": "blue",
+              "title": "Lukis aliran air",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Lukis sebuah tangki berlabel:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**HARTA ANDA**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian lukis paip yang mengalir ke arah perkara seperti:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Pasangan | Anak-anak | Ibu Bapa | Hutang | Perniagaan | Pusaka | Kebajikan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sekarang tambah kemungkinan sekatan:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Tiada Kecairan | Hutang | Masa / Kelewatan | Jualan Terpaksa**"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧠",
+              "color": "green",
+              "title": "Apa Yang Anda Perlu Faham?",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Hartanah bernilai RM1 juta memang berharga, tapi ia tak automatik bayar belanja rumah pagi esok."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Konsep ini tentang **aliran (flow)**, bukan jumlah nilai bersih (net worth) semata-mata."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Perlindungan boleh jadi satu bahagian dalam strategi kecairan yang lebih luas, bukan pengganti kepada aset klien yang lain."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "3. Cara Bentangkan"
+      },
+      {
+        "type": "toggle",
+        "title": "Contoh Pembentangan",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "\"Anda dah buat bahagian yang paling susah: anda dah bina aset.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Soalan seterusnya bukan cuma berapa banyak yang anda miliki. Soalannya apa jadi bila duit perlu bergerak dengan cepat.\""
+          },
+          {
+            "type": "quote",
+            "text": "\"Hartanah bernilai. Perniagaan bernilai. Pelaburan bernilai. Tapi kalau tunai diperlukan serta-merta, bahagian mana daripada harta anda yang boleh bertindak balas serta-merta?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian anda boleh tanya:"
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau sesuatu berlaku pada anda, dari mana sebenarnya duit pertama untuk keluarga anda akan datang?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Atau, guna idea aliran air:"
+          },
+          {
+            "type": "quote",
+            "text": "\"Selagi anda ada di sini, anda tentukan ke mana air itu mengalir. Kalau anda bukan lagi orang yang mengarahkannya, ke mana ia akan mengalir dulu?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian berhenti dan dengar."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "💬",
+        "color": "pink",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Tip Coach:** Jangan andaikan klien kaya mesti ada masalah kecairan. Konsep ini ada untuk **mengenal pasti** sama ada ia wujud, bukan untuk mereka-reka masalah."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "4. Tanya & Hubungkan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "blue",
+              "title": "Soalan Yang Boleh Anda Tanya",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Aset anda yang mana paling cepat cair menjadi tunai?",
+                    "Aset mana yang anda langsung tak nak keluarga anda terpaksa jual?",
+                    "Kalau tunai tiba-tiba diperlukan, dari mana ia akan datang dulu?",
+                    "Adakah hutang atau komitmen perniagaan yang perlukan kecairan?",
+                    "Macam mana anda mahu harta anda sampai kepada orang yang anda sayang?"
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧭",
+              "color": "green",
+              "title": "Langkah Seterusnya",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Bergantung pada klien, bawa perbualan ke:"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "**Perbincangan legasi / pusaka -> Keperluan kecairan -> Hibah / perlindungan -> Perancangan pusaka profesional jika diperlukan**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Ayat peralihan yang natural:"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Nampaknya isunya bukan nak cipta lebih banyak aset. Isunya nak pastikan nilai yang cukup tersedia dalam bentuk yang betul, pada masa yang betul.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "5. Lengkapkan Modul"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "⚠️",
+              "color": "yellow",
+              "title": "Perkara Yang Perlu Dielakkan",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Menganggap klien kaya automatik ada masalah kecairan.",
+                    "Memberi nasihat undang-undang atau cukai di luar bidang tugas anda.",
+                    "Melayan Takaful sebagai pengganti kepada pelaburan, hartanah atau aset perniagaan klien.",
+                    "Menggunakan istilah pusaka yang rumit sedangkan klien hanya perlukan perbualan kecairan yang mudah."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "purple",
+              "title": "Latih Sekarang",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Terangkan perbezaan antara **harta dan kecairan (wealth vs liquidity)** dalam bawah **2 minit** tanpa menyebut produk."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kemudian lukis tangki air dan tanya satu soalan yang bantu anda tahu sama ada jurang kecairan sebenar wujud."
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  }
+]

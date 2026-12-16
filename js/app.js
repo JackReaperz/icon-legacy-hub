@@ -1,16 +1,19 @@
 import { APP_META } from "./config.js";
 import { portalService, isLiveFirebaseConfigured } from "./firebase-service.js";
-import { QUIZZES } from "./quiz-data.js";
-import { escapeHtml, formatInline, renderBlocks } from "./notion-renderer.js";
+import { getQuizzes } from "./quiz-data.js";
+import { getStrings, formatStr } from "./i18n.js";
+import { escapeHtml, formatInline, renderBlocks, extractYouTubeId } from "./notion-renderer.js";
 
 const THEME_KEY = "il_hub_theme";
 const SIDEBAR_KEY = "il_hub_sidebar_collapsed";
+const LANG_KEY = "il_hub_lang";
+const HIDE_WELCOME_VIDEO_KEY = "il_hub_hide_welcome_video";
 
 const THEMES = [
-  { id: "midnight", label: "Midnight" },
-  { id: "emerald", label: "Emerald" },
-  { id: "alabaster", label: "Alabaster" },
-  { id: "sand", label: "Paper" }
+  { id: "midnight", labelKey: "midnight" },
+  { id: "emerald", labelKey: "emerald" },
+  { id: "alabaster", labelKey: "alabaster" },
+  { id: "sand", labelKey: "sand" }
 ];
 
 function getSavedTheme() {
@@ -32,6 +35,22 @@ function getSavedSidebarCollapsed() {
   }
 }
 
+function getSavedLang() {
+  try {
+    return localStorage.getItem(LANG_KEY) === "bm" ? "bm" : "en";
+  } catch {
+    return "en";
+  }
+}
+
+function getSavedHideWelcomeVideo() {
+  try {
+    return localStorage.getItem(HIDE_WELCOME_VIDEO_KEY) === "true";
+  } catch {
+    return false;
+  }
+}
+
 function applyTheme(themeId) {
   const next = THEMES.some((t) => t.id === themeId) ? themeId : "midnight";
   document.documentElement.setAttribute("data-theme", next);
@@ -44,6 +63,9 @@ function applyTheme(themeId) {
 const state = {
   user: null,
   hub: null,
+  lang: getSavedLang(),
+  langLoading: false,
+  hideWelcomeVideo: getSavedHideWelcomeVideo(),
   theme: getSavedTheme(),
   sidebarCollapsed: getSavedSidebarCollapsed(),
   mobileDrawerOpen: false,
@@ -61,6 +83,10 @@ const rootEl = document.getElementById("app");
 const lightboxRoot = document.getElementById("lightbox-root");
 const toastRoot = document.getElementById("toast-root");
 
+function S() {
+  return getStrings(state.lang);
+}
+
 function showToast(msg) {
   const el = document.createElement("div");
   el.className = "toast";
@@ -69,14 +95,77 @@ function showToast(msg) {
   setTimeout(() => el.remove(), 2600);
 }
 
-function openLightbox(src, alt = "Visual") {
+async function loadHubData(lang) {
+  const safeLang = lang === "bm" ? "bm" : "en";
+  const urls = [
+    `./data/${safeLang}/core.json`,
+    `./data/${safeLang}/products-part1.json`,
+    `./data/${safeLang}/products-part2.json`,
+    `./data/${safeLang}/concepts.json`
+  ];
+  try {
+    const [coreRes, p1Res, p2Res, conRes] = await Promise.all(
+      urls.map((url) => fetch(url))
+    );
+    if (coreRes.ok && p1Res.ok && p2Res.ok && conRes.ok) {
+      const [core, p1, p2, con] = await Promise.all([
+        coreRes.json(),
+        p1Res.json(),
+        p2Res.json(),
+        conRes.json()
+      ]);
+      const products1 = Array.isArray(p1) ? p1 : (p1.products || []);
+      const products2 = Array.isArray(p2) ? p2 : (p2.products || []);
+      const concepts = Array.isArray(con) ? con : (con.concepts || []);
+      return {
+        ...core,
+        products: [...products1, ...products2],
+        concepts
+      };
+    }
+  } catch {
+    // Fall back to monolithic seed if split files are not yet deployed
+  }
+
+  const fallbackRes = await fetch("./data/hub-content.json");
+  if (!fallbackRes.ok) {
+    throw new Error("Could not load Knowledge Hub data files.");
+  }
+  return await fallbackRes.json();
+}
+
+async function switchLanguage(nextLang) {
+  const target = nextLang === "bm" ? "bm" : "en";
+  if (target === state.lang || state.langLoading) return;
+  state.langLoading = true;
+  try {
+    const nextHub = await loadHubData(target);
+    state.lang = target;
+    state.hub = nextHub;
+    try {
+      localStorage.setItem(LANG_KEY, target);
+    } catch {}
+    document.documentElement.setAttribute("lang", target === "bm" ? "ms" : "en");
+    const strings = S();
+    showToast(target === "bm" ? strings.langSwitcher.switchedBm : strings.langSwitcher.switchedEn);
+    render();
+  } catch (err) {
+    showToast(err.message || "Language switch failed.");
+  } finally {
+    state.langLoading = false;
+  }
+}
+
+function openLightbox(src, alt) {
+  const s = S();
+  const safeAlt = alt || s.lightbox.defaultAlt;
   if (!lightboxRoot || !src) return;
   lightboxRoot.innerHTML = `
     <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true">
-      <img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" />
+      <img src="${escapeHtml(src)}" alt="${escapeHtml(safeAlt)}" />
       <div class="lightbox-bar">
-        <span>${escapeHtml(alt)}</span>
-        <button type="button" class="btn btn-secondary btn-sm" id="lightbox-close">Close (Esc)</button>
+        <span>${escapeHtml(safeAlt)}</span>
+        <button type="button" class="btn btn-secondary btn-sm" id="lightbox-close">${escapeHtml(s.lightbox.closeBtn)}</button>
       </div>
     </div>
   `;
@@ -96,23 +185,55 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
-function renderThemeSwitcher() {
+function renderLangSwitcher() {
+  const s = S();
   return `
-    <div class="theme-switcher" role="group" aria-label="Color theme">
-      ${THEMES.map(
-        (t) => `
-        <button
-          type="button"
-          class="theme-pill ${state.theme === t.id ? "active" : ""}"
-          data-theme-pick="${escapeHtml(t.id)}"
-          title="Switch to ${escapeHtml(t.label)} palette"
-          aria-pressed="${state.theme === t.id}"
-        >
-          <span class="theme-swatch ${escapeHtml(t.id)}" aria-hidden="true"></span>
-          <span class="theme-pill-label">${escapeHtml(t.label)}</span>
-        </button>
-      `
-      ).join("")}
+    <div class="lang-switcher" role="group" aria-label="${escapeHtml(s.langSwitcher.ariaLabel)}">
+      <button
+        type="button"
+        class="lang-pill ${state.lang === "en" ? "active" : ""}"
+        data-lang-pick="en"
+        title="${escapeHtml(s.langSwitcher.enTitle)}"
+        aria-pressed="${state.lang === "en"}"
+      >EN</button>
+      <button
+        type="button"
+        class="lang-pill ${state.lang === "bm" ? "active" : ""}"
+        data-lang-pick="bm"
+        title="${escapeHtml(s.langSwitcher.bmTitle)}"
+        aria-pressed="${state.lang === "bm"}"
+      >BM</button>
+    </div>
+  `;
+}
+
+function wireLangSwitcher() {
+  document.querySelectorAll("[data-lang-pick]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      switchLanguage(btn.dataset.langPick);
+    });
+  });
+}
+
+function renderThemeSwitcher() {
+  const s = S();
+  return `
+    <div class="theme-switcher" role="group" aria-label="${escapeHtml(s.themes.ariaLabel)}">
+      ${THEMES.map((t) => {
+        const label = s.themes[t.labelKey] || t.id;
+        return `
+          <button
+            type="button"
+            class="theme-pill ${state.theme === t.id ? "active" : ""}"
+            data-theme-pick="${escapeHtml(t.id)}"
+            title="${escapeHtml(formatStr(s.themes.switchTitle, { label }))}"
+            aria-pressed="${state.theme === t.id}"
+          >
+            <span class="theme-swatch ${escapeHtml(t.id)}" aria-hidden="true"></span>
+            <span class="theme-pill-label">${escapeHtml(label)}</span>
+          </button>
+        `;
+      }).join("")}
     </div>
   `;
 }
@@ -183,13 +304,14 @@ function isBookmarked(key) {
 
 async function toggleLessonComplete(key, label) {
   if (!state.user) return;
+  const s = S();
   const next = { ...(state.user.completedLessons || {}) };
   if (next[key]) {
     delete next[key];
-    showToast(`Unmarked "${label}"`);
+    showToast(formatStr(s.toasts.unmarked, { label }));
   } else {
     next[key] = new Date().toISOString();
-    showToast(`Marked "${label}" complete!`);
+    showToast(formatStr(s.toasts.marked, { label }));
   }
   state.user = await portalService.updateOwnProgress(state.user.uid, {
     completedLessons: next
@@ -199,13 +321,14 @@ async function toggleLessonComplete(key, label) {
 
 async function toggleBookmark(key, label) {
   if (!state.user) return;
+  const s = S();
   const current = new Set(state.user.bookmarks || []);
   if (current.has(key)) {
     current.delete(key);
-    showToast(`Removed bookmark: ${label}`);
+    showToast(formatStr(s.toasts.bookmarkRemoved, { label }));
   } else {
     current.add(key);
-    showToast(`Saved bookmark: ${label}`);
+    showToast(formatStr(s.toasts.bookmarkSaved, { label }));
   }
   state.user = await portalService.updateOwnProgress(state.user.uid, {
     bookmarks: Array.from(current)
@@ -215,17 +338,19 @@ async function toggleBookmark(key, label) {
 
 async function toggleDayCheck(dayKey, checked) {
   if (!state.user) return;
+  const s = S();
   const next = { ...(state.user.first7Days || {}), [dayKey]: checked };
   state.user = await portalService.updateOwnProgress(state.user.uid, {
     first7Days: next
   });
-  showToast(checked ? "Day milestone checked off!" : "Day milestone unchecked");
+  showToast(checked ? s.toasts.dayChecked : s.toasts.dayUnchecked);
   render();
 }
 
 function buildSearchResults(query) {
   const q = query.trim().toLowerCase();
   if (!q || !state.hub) return [];
+  const s = S();
   const results = [];
 
   for (const mod of state.hub.modules || []) {
@@ -233,48 +358,53 @@ function buildSearchResults(query) {
       results.push({
         icon: mod.icon || "📘",
         title: mod.title,
-        subtitle: `Module • ${mod.track}`,
+        subtitle: `${s.topbar.searchModule} • ${mod.track}`,
         route: `#module/${mod.slug}`
       });
     }
   }
 
   for (const prod of state.hub.products || []) {
+    const segKey = prod.segmentKey || prod.segment;
+    const segDisplay = prod.segmentLabel || s.productSegments[segKey] || prod.segment;
     if (
       prod.name.toLowerCase().includes(q) ||
       prod.segment.toLowerCase().includes(q) ||
+      segDisplay.toLowerCase().includes(q) ||
       prod.summary.toLowerCase().includes(q)
     ) {
       results.push({
         icon: "📦",
         title: prod.name,
-        subtitle: `Product Academy • ${prod.segment}`,
+        subtitle: `${s.topbar.searchProduct} • ${segDisplay}`,
         route: `#product/${prod.slug}`
       });
     }
   }
 
   for (const con of state.hub.concepts || []) {
+    const catDisplay = con.categoryLabel || s.conceptCategories[con.category] || con.category;
     if (
       con.name.toLowerCase().includes(q) ||
       con.bestFor.toLowerCase().includes(q) ||
-      con.keyQuestion.toLowerCase().includes(q)
+      con.keyQuestion.toLowerCase().includes(q) ||
+      catDisplay.toLowerCase().includes(q)
     ) {
       results.push({
         icon: "🌱",
         title: con.name,
-        subtitle: `Concept • ${con.bestFor}`,
+        subtitle: `${s.topbar.searchConcept} • ${con.bestFor}`,
         route: `#concept/${con.slug}`
       });
     }
   }
 
-  for (const quiz of QUIZZES) {
+  for (const quiz of getQuizzes(state.lang)) {
     if (quiz.title.toLowerCase().includes(q) || quiz.description.toLowerCase().includes(q)) {
       results.push({
         icon: "📝",
         title: quiz.title,
-        subtitle: "LMS Quiz",
+        subtitle: s.topbar.searchQuiz,
         route: "#quizzes"
       });
     }
@@ -286,12 +416,14 @@ function buildSearchResults(query) {
 /* ---------------- LOGIN VIEW ---------------- */
 
 function renderLogin() {
+  const s = S();
   const isLive = isLiveFirebaseConfigured();
   const demoUsers = isLive ? [] : portalService.getDemoUserSummaries();
 
   rootEl.innerHTML = `
     <div class="login-shell">
       <div class="login-topbar">
+        ${renderLangSwitcher()}
         ${renderThemeSwitcher()}
       </div>
 
@@ -299,8 +431,8 @@ function renderLogin() {
         <div class="login-header">
           <div class="brand-emblem">IL</div>
           <div>
-            <h1>Icon Legacy <span class="serif-accent">Knowledge Hub</span></h1>
-            <p>Great Eastern Takaful • Agent Wiki &amp; LMS Portal</p>
+            <h1>${escapeHtml(s.login.titleMain)} <span class="serif-accent">${escapeHtml(s.login.titleAccent)}</span></h1>
+            <p>${escapeHtml(s.login.subtitle)}</p>
           </div>
         </div>
 
@@ -308,24 +440,24 @@ function renderLogin() {
           isLive
             ? `<div class="mode-banner live">
                  <span>🔒</span>
-                 <div><strong>Private Agency Portal</strong><br>Sign in with the email and password assigned by Unit Manager Mushir or Jayhan.</div>
+                 <div><strong>${escapeHtml(s.login.liveBannerTitle)}</strong><br>${escapeHtml(s.login.liveBannerBody)}</div>
                </div>`
             : `<div class="mode-banner demo">
                  <span>✨</span>
-                 <div><strong>Local Demo Mode Active</strong><br>Test the full portal using a sample profile below.</div>
+                 <div><strong>${escapeHtml(s.login.demoBannerTitle)}</strong><br>${escapeHtml(s.login.demoBannerBody)}</div>
                </div>`
         }
 
         <form id="login-form">
           <div class="field-group">
-            <label for="login-email">Agent Email</label>
-            <input id="login-email" class="input" type="email" placeholder="agent@iconlegacy.my" required />
+            <label for="login-email">${escapeHtml(s.login.emailLabel)}</label>
+            <input id="login-email" class="input" type="email" placeholder="${escapeHtml(s.login.emailPlaceholder)}" required />
           </div>
           <div class="field-group">
-            <label for="login-password">Password</label>
-            <input id="login-password" class="input" type="password" placeholder="Enter your password" ${isLive ? "required" : ""} />
+            <label for="login-password">${escapeHtml(s.login.passwordLabel)}</label>
+            <input id="login-password" class="input" type="password" placeholder="${escapeHtml(s.login.passwordPlaceholder)}" ${isLive ? "required" : ""} />
           </div>
-          <button type="submit" class="btn btn-primary btn-block">Sign In to Knowledge Hub →</button>
+          <button type="submit" class="btn btn-primary btn-block">${escapeHtml(s.login.submitBtn)}</button>
         </form>
 
         ${state.loginError ? `<div class="login-error">${escapeHtml(state.loginError)}</div>` : ""}
@@ -333,7 +465,7 @@ function renderLogin() {
         ${
           !isLive
             ? `
-            <div class="demo-divider">Or 1-Click Demo Login</div>
+            <div class="demo-divider">${escapeHtml(s.login.demoDivider)}</div>
             <div class="demo-accounts">
               ${demoUsers
                 .map(
@@ -341,10 +473,10 @@ function renderLogin() {
                 <button type="button" class="demo-account-btn" data-demo-uid="${escapeHtml(u.uid)}">
                   <div>
                     <strong>${escapeHtml(u.displayName)}</strong>
-                    <span>${escapeHtml(u.email)} • ${u.active === false ? "Revoked" : u.role === "admin" ? "Manager / Admin" : "Agent"}</span>
+                    <span>${escapeHtml(u.email)} • ${u.active === false ? escapeHtml(s.login.statusRevoked) : u.role === "admin" ? escapeHtml(s.login.roleAdminFull) : escapeHtml(s.login.roleAgent)}</span>
                   </div>
                   <span class="pill ${u.active === false ? "pill-red" : u.role === "admin" ? "pill-amber" : "pill-emerald"}">
-                    ${u.active === false ? "Revoked" : u.role === "admin" ? "Admin" : "Enter →"}
+                    ${u.active === false ? escapeHtml(s.login.statusRevoked) : u.role === "admin" ? escapeHtml(s.login.badgeAdmin) : escapeHtml(s.login.badgeEnter)}
                   </span>
                 </button>
               `
@@ -356,12 +488,13 @@ function renderLogin() {
         }
 
         <p class="login-footer-note">
-          Need an account or password reset? Contact <strong>Unit Manager Mushir</strong> or <strong>Jayhan</strong>.
+          ${escapeHtml(s.login.footerPrefix)} <strong>Unit Manager Mushir</strong> ${escapeHtml(s.login.footerOr)} <strong>Jayhan</strong>.
         </p>
       </div>
     </div>
   `;
 
+  wireLangSwitcher();
   wireThemeSwitcher();
 
   document.getElementById("login-form").addEventListener("submit", async (e) => {
@@ -376,7 +509,7 @@ function renderLogin() {
       }
       render();
     } catch (err) {
-      state.loginError = err.message || "Unable to sign in.";
+      state.loginError = err.message || s.login.errSignIn;
       renderLogin();
     }
   });
@@ -391,7 +524,7 @@ function renderLogin() {
         }
         render();
       } catch (err) {
-        state.loginError = err.message || "Unable to enter demo account.";
+        state.loginError = err.message || s.login.errDemo;
         renderLogin();
       }
     });
@@ -401,43 +534,44 @@ function renderLogin() {
 /* ---------------- SHELL & NAVIGATION ---------------- */
 
 function renderSidebar() {
+  const s = S();
   const modules = state.hub?.modules || [];
   const isAdmin = state.user?.role === "admin";
   const r = state.route;
 
   return `
     <div class="sidebar-backdrop ${state.mobileDrawerOpen ? "open" : ""}" id="sidebar-backdrop"></div>
-    <aside class="sidebar ${state.mobileDrawerOpen ? "mobile-open" : ""}" aria-label="Main Navigation">
+    <aside class="sidebar ${state.mobileDrawerOpen ? "mobile-open" : ""}" aria-label="${escapeHtml(s.sidebar.ariaLabel)}">
       <div class="sidebar-brand">
         <div class="sidebar-brand-left">
           <div class="brand-emblem sm">IL</div>
           <div class="sidebar-brand-text">
-            <strong>Icon Legacy</strong>
-            <span>Knowledge Hub</span>
+            <strong>${escapeHtml(s.sidebar.brandTitle)}</strong>
+            <span>${escapeHtml(s.sidebar.brandSub)}</span>
           </div>
         </div>
-        <button type="button" class="icon-btn" id="sidebar-collapse-inner" title="Collapse sidebar" aria-label="Collapse sidebar">«</button>
+        <button type="button" class="icon-btn" id="sidebar-collapse-inner" title="${escapeHtml(s.sidebar.collapseTitle)}" aria-label="${escapeHtml(s.sidebar.collapseTitle)}">«</button>
       </div>
 
       <div class="sidebar-scroll">
-        <div class="nav-section-label">Workspace</div>
+        <div class="nav-section-label">${escapeHtml(s.sidebar.workspaceSection)}</div>
         <button class="nav-item ${r === "#home" ? "active" : ""}" data-route="#home">
-          <span class="nav-item-left"><span>🏠</span><span class="nav-item-label">Home &amp; First 7 Days</span></span>
+          <span class="nav-item-left"><span>🏠</span><span class="nav-item-label">${escapeHtml(s.sidebar.homeNav)}</span></span>
         </button>
         <button class="nav-item ${r === "#quizzes" ? "active" : ""}" data-route="#quizzes">
-          <span class="nav-item-left"><span>📝</span><span class="nav-item-label">Knowledge Checks</span></span>
+          <span class="nav-item-left"><span>📝</span><span class="nav-item-label">${escapeHtml(s.sidebar.quizzesNav)}</span></span>
           ${state.user?.quizScores?.["evolusi-knowledge-check"]?.passed ? `<span class="nav-check">✓</span>` : ""}
         </button>
         ${
           isAdmin
             ? `<button class="nav-item ${r === "#admin" ? "active" : ""}" data-route="#admin">
-                 <span class="nav-item-left"><span>🛡️</span><span class="nav-item-label">Manager &amp; Admin</span></span>
-                 <span class="pill pill-amber">Admin</span>
+                 <span class="nav-item-left"><span>🛡️</span><span class="nav-item-label">${escapeHtml(s.sidebar.adminNav)}</span></span>
+                 <span class="pill pill-amber">${escapeHtml(s.sidebar.adminBadge)}</span>
                </button>`
             : ""
         }
 
-        <div class="nav-section-label">Live Modules (5)</div>
+        <div class="nav-section-label">${escapeHtml(formatStr(s.sidebar.liveModulesSection, { count: modules.length }))}</div>
         ${modules
           .map((m) => {
             const active =
@@ -451,13 +585,13 @@ function renderSidebar() {
                   <span>${escapeHtml(m.icon)}</span>
                   <span class="nav-item-label">${escapeHtml(m.title)}</span>
                 </span>
-                ${done ? `<span class="nav-check" title="Completed">✓</span>` : ""}
+                ${done ? `<span class="nav-check" title="${escapeHtml(s.sidebar.completedTitle)}">✓</span>` : ""}
               </button>
             `;
           })
           .join("")}
 
-        <div class="nav-section-label">Everyday Tools</div>
+        <div class="nav-section-label">${escapeHtml(s.sidebar.toolsSection)}</div>
         ${(state.hub?.home?.everydayTools || [])
           .map((t) =>
             t.external
@@ -474,9 +608,9 @@ function renderSidebar() {
         <div class="user-chip">
           <div class="user-chip-info">
             <strong>${escapeHtml(state.user.displayName)}</strong>
-            <span>${escapeHtml(state.user.track || "agent")} • ${state.user.role === "admin" ? "Admin" : "Agent"}</span>
+            <span>${escapeHtml(state.user.track || "agent")} • ${state.user.role === "admin" ? escapeHtml(s.sidebar.roleAdmin) : escapeHtml(s.sidebar.roleAgent)}</span>
           </div>
-          <button type="button" class="btn btn-secondary btn-sm" id="logout-btn">Log out</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="logout-btn">${escapeHtml(s.sidebar.logoutBtn)}</button>
         </div>
       </div>
     </aside>
@@ -484,18 +618,19 @@ function renderSidebar() {
 }
 
 function renderTopbar() {
+  const s = S();
   const isLive = isLiveFirebaseConfigured();
   return `
     <header class="topbar">
       <div class="topbar-left">
-        <button type="button" class="icon-btn" id="menu-toggle" aria-label="Toggle navigation sidebar" title="Expand / collapse sidebar">☰</button>
+        <button type="button" class="icon-btn" id="menu-toggle" aria-label="${escapeHtml(s.topbar.menuAria)}" title="${escapeHtml(s.topbar.menuTitle)}">☰</button>
         <div class="search-box">
           <span class="search-icon">🔍</span>
           <input
             id="global-search"
             class="search-input"
             type="search"
-            placeholder="Search products, scripts, concepts, objections…"
+            placeholder="${escapeHtml(s.topbar.searchPlaceholder)}"
             value="${escapeHtml(state.searchQuery)}"
             autocomplete="off"
           />
@@ -503,9 +638,10 @@ function renderTopbar() {
         </div>
       </div>
       <div class="topbar-right">
+        ${renderLangSwitcher()}
         ${renderThemeSwitcher()}
         <span class="pill ${isLive ? "pill-emerald" : "pill-amber"} hide-mobile">
-          ${isLive ? "● Live" : "● Demo"}
+          ${isLive ? escapeHtml(s.topbar.statusLive) : escapeHtml(s.topbar.statusDemo)}
         </span>
       </div>
     </header>
@@ -513,20 +649,21 @@ function renderTopbar() {
 }
 
 function renderMobileBottomNav() {
+  const s = S();
   const r = state.route;
   return `
-    <nav class="mobile-bottom-nav" aria-label="Quick Mobile Navigation">
+    <nav class="mobile-bottom-nav" aria-label="${escapeHtml(s.mobileNav.ariaLabel)}">
       <button class="mobile-nav-btn ${r === "#home" ? "active" : ""}" data-route="#home">
-        <span class="ico">🏠</span><span>Home</span>
+        <span class="ico">🏠</span><span>${escapeHtml(s.mobileNav.home)}</span>
       </button>
       <button class="mobile-nav-btn ${r.includes("product") ? "active" : ""}" data-route="#module/product-academy">
-        <span class="ico">📚</span><span>Products</span>
+        <span class="ico">📚</span><span>${escapeHtml(s.mobileNav.products)}</span>
       </button>
       <button class="mobile-nav-btn ${r.includes("prospecting") || r.includes("objection") || r.includes("concept") ? "active" : ""}" data-route="#module/prospecting-scripts">
-        <span class="ico">🎯</span><span>Scripts</span>
+        <span class="ico">🎯</span><span>${escapeHtml(s.mobileNav.scripts)}</span>
       </button>
       <button class="mobile-nav-btn ${r === "#quizzes" || r === "#admin" ? "active" : ""}" data-route="${state.user?.role === "admin" ? "#admin" : "#quizzes"}">
-        <span class="ico">${state.user?.role === "admin" ? "🛡️" : "📝"}</span><span>${state.user?.role === "admin" ? "Admin" : "Quiz"}</span>
+        <span class="ico">${state.user?.role === "admin" ? "🛡️" : "📝"}</span><span>${state.user?.role === "admin" ? escapeHtml(s.mobileNav.admin) : escapeHtml(s.mobileNav.quiz)}</span>
       </button>
     </nav>
   `;
@@ -534,7 +671,61 @@ function renderMobileBottomNav() {
 
 /* ---------------- PAGE VIEWS ---------------- */
 
+function renderWelcomeVideoBlock(h, s) {
+  const wv = h.welcomeVideo || {};
+  const ytId = extractYouTubeId(wv.youtubeId || wv.url || "");
+  const wvTitle = wv.title || s.home.welcomeVideo.heading;
+  const wvSubtitle = wv.subtitle || wv.note || "";
+
+  if (state.hideWelcomeVideo) {
+    return `
+      <div class="welcome-video-block">
+        <div class="welcome-video-collapsed-bar">
+          <span style="font-size:0.84rem;color:var(--ink-muted);">🎥 ${escapeHtml(s.home.welcomeVideo.hiddenNote)}</span>
+          <button type="button" class="btn btn-secondary btn-sm" id="toggle-welcome-video-btn">
+            ${escapeHtml(s.home.welcomeVideo.showBtn)}
+          </button>
+        </div>
+      </div>
+    `;
+  }
+
+  return `
+    <div class="welcome-video-block">
+      <div class="welcome-video-header">
+        <div class="welcome-video-title-wrap">
+          <span class="pill pill-emerald">${escapeHtml(s.home.welcomeVideo.badge)}</span>
+          <h4 class="welcome-video-title">${escapeHtml(s.home.welcomeVideo.heading)}</h4>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" id="toggle-welcome-video-btn">
+          ${escapeHtml(s.home.welcomeVideo.hideBtn)}
+        </button>
+      </div>
+      ${
+        ytId
+          ? `<div class="video-frame">
+               <iframe
+                 src="https://www.youtube.com/embed/${escapeHtml(ytId)}"
+                 title="${escapeHtml(wvTitle)}"
+                 loading="lazy"
+                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                 allowfullscreen
+               ></iframe>
+             </div>
+             ${wvSubtitle ? `<p style="font-size:0.84rem;color:var(--ink-muted);margin:10px 0 0;">${escapeHtml(wvSubtitle)}</p>` : ""}`
+          : `<div class="welcome-video-placeholder">
+               <div class="welcome-video-play" aria-hidden="true">▶</div>
+               <span class="pill pill-emerald">${escapeHtml(s.home.welcomeVideo.placeholderPill)}</span>
+               <strong>${escapeHtml(wv.title || s.home.welcomeVideo.defaultTitle)}</strong>
+               <p>${escapeHtml(wvSubtitle || s.home.welcomeVideo.placeholderBody)}</p>
+             </div>`
+      }
+    </div>
+  `;
+}
+
 function renderHomeView() {
+  const s = S();
   const h = state.hub.home;
   const f7 = getFirst7Progress(state.user, state.hub);
   const f7Pct = Math.round((f7.checked / f7.total) * 100);
@@ -546,12 +737,12 @@ function renderHomeView() {
   return `
     <section class="editorial-spread">
       <div>
-        <div class="breadcrumb"><span>⭐ Icon Legacy • Knowledge Hub</span></div>
-        <h1 class="editorial-hero-title">Welcome back, <span class="serif-accent">${escapeHtml(state.user.displayName.split(" ")[0])}</span></h1>
+        <div class="breadcrumb"><span>${escapeHtml(s.home.breadcrumb)}</span></div>
+        <h1 class="editorial-hero-title">${escapeHtml(s.home.welcomePrefix)} <span class="serif-accent">${escapeHtml(state.user.displayName.split(" ")[0])}</span></h1>
         <p class="editorial-subtitle">${formatInline(h.introText)}</p>
         <div style="display:flex;gap:12px;flex-wrap:wrap;">
-          <button class="btn btn-primary" data-route="#module/sales-mindset">Start Here: Sales &amp; Mindset →</button>
-          <button class="btn btn-secondary" data-route="#module/product-academy">Explore Product Academy</button>
+          <button class="btn btn-primary" data-route="#module/sales-mindset">${escapeHtml(s.home.startHereBtn)}</button>
+          <button class="btn btn-secondary" data-route="#module/product-academy">${escapeHtml(s.home.exploreProductsBtn)}</button>
         </div>
 
         <div class="editorial-letter">
@@ -559,25 +750,26 @@ function renderHomeView() {
           <h3>${escapeHtml(h.managerWelcome.headline)}</h3>
           ${h.managerWelcome.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
           <div class="editorial-letter-sign">${escapeHtml(h.managerWelcome.signOff)}</div>
+          ${renderWelcomeVideoBlock(h, s)}
         </div>
       </div>
 
       <div class="editorial-metrics-col">
         <div class="editorial-metric">
-          <div class="stat-label">First 7 Days Roadmap</div>
-          <div class="stat-value">${f7.checked} / ${f7.total} <span class="serif-accent" style="font-size:1.55rem;">days</span></div>
+          <div class="stat-label">${escapeHtml(s.home.kpiFirst7)}</div>
+          <div class="stat-value">${f7.checked} / ${f7.total} <span class="serif-accent" style="font-size:1.55rem;">${escapeHtml(s.home.kpiDaysUnit)}</span></div>
           <div class="progress-track"><div class="progress-fill" style="width:${f7Pct}%"></div></div>
         </div>
         <div class="editorial-metric">
-          <div class="stat-label">Lessons &amp; Products Read</div>
+          <div class="stat-label">${escapeHtml(s.home.kpiLessonsRead)}</div>
           <div class="stat-value">${completedCount} / ${totalLessons}</div>
           <div class="progress-track"><div class="progress-fill" style="width:${lessonPct}%"></div></div>
         </div>
         <div class="editorial-metric">
-          <div class="stat-label">Evolusi Knowledge Check</div>
-          <div class="stat-value">${evolusiScore ? `${evolusiScore.bestScore}%` : "Not taken"}</div>
+          <div class="stat-label">${escapeHtml(s.home.kpiEvolusi)}</div>
+          <div class="stat-value">${evolusiScore ? `${evolusiScore.bestScore}%` : escapeHtml(s.home.kpiNotTaken)}</div>
           <div style="font-size:0.84rem;color:var(--ink-muted);">
-            ${evolusiScore?.passed ? "✅ Passed (80%+ required)" : `<a href="#quizzes">Take the 8-question quiz →</a>`}
+            ${evolusiScore?.passed ? escapeHtml(s.home.kpiPassed) : `<a href="#quizzes">${escapeHtml(s.home.kpiTakeQuiz)}</a>`}
           </div>
         </div>
       </div>
@@ -585,35 +777,29 @@ function renderHomeView() {
 
     <div class="section-block">
       <div class="section-header">
-        <h2>Live Knowledge Hub <span class="serif-accent">Modules</span></h2>
-        <p>Approved ✅ Live Curriculum</p>
+        <h2>${escapeHtml(s.home.modulesHeadingMain)} <span class="serif-accent">${escapeHtml(s.home.modulesHeadingAccent)}</span></h2>
+        <p>${escapeHtml(s.home.modulesSubheading)}</p>
       </div>
       <div class="module-cards">
         ${(state.hub.modules || [])
           .map((m) => {
             const done = isCompleted(`module:${m.slug}`);
             return `
-              <button type="button" class="module-card media-card" data-route="#module/${escapeHtml(m.slug)}">
-                ${
-                  m.image
-                    ? `<div class="media-card-thumb">
-                         <img src="${escapeHtml(m.image)}" alt="${escapeHtml(m.title)} cover" loading="lazy" />
-                       </div>`
-                    : ""
-                }
-                <div class="media-card-body">
-                  <div>
-                    <div class="module-card-head">
+              <button type="button" class="module-card" data-route="#module/${escapeHtml(m.slug)}">
+                <div>
+                  <div class="module-card-head">
+                    <span class="module-icon" aria-hidden="true">${escapeHtml(m.icon)}</span>
+                    <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;">
                       <span class="pill pill-gray">${escapeHtml(m.track)}</span>
-                      <span class="pill ${done ? "pill-emerald" : "pill-gray"}">${done ? "✓ Completed" : m.status}</span>
+                      <span class="pill ${done ? "pill-emerald" : "pill-gray"}">${done ? escapeHtml(s.home.completedBadge) : escapeHtml(m.status)}</span>
                     </div>
-                    <h3>${escapeHtml(m.icon)} ${escapeHtml(m.title)}</h3>
-                    <p>${escapeHtml(m.summary)}</p>
                   </div>
-                  <div class="module-card-foot">
-                    <span>Module ${m.order}</span>
-                    <span style="color:var(--accent);font-weight:600;">Open →</span>
-                  </div>
+                  <h3>${escapeHtml(m.title)}</h3>
+                  <p>${escapeHtml(m.summary)}</p>
+                </div>
+                <div class="module-card-foot">
+                  <span>${escapeHtml(formatStr(s.home.moduleNumber, { order: m.order }))}</span>
+                  <span style="color:var(--accent);font-weight:600;">${escapeHtml(s.home.openModule)}</span>
                 </div>
               </button>
             `;
@@ -626,19 +812,19 @@ function renderHomeView() {
       h.roadmapImage
         ? `<div class="section-block">
              <div class="section-header">
-               <h2>Your First 7 Days <span class="serif-accent">at a Glance</span></h2>
-               <p>Click visual to enlarge</p>
+               <h2>${escapeHtml(s.home.glanceHeadingMain)} <span class="serif-accent">${escapeHtml(s.home.glanceHeadingAccent)}</span></h2>
+               <p>${escapeHtml(s.home.clickToEnlarge)}</p>
              </div>
              <div class="hero-visual-frame">
                <img
                  src="${escapeHtml(h.roadmapImage)}"
-                 alt="Your First 7 Days at Icon Legacy"
+                 alt="${escapeHtml(s.home.week1MapAlt)}"
                  data-zoom-src="${escapeHtml(h.roadmapImage)}"
-                 data-zoom-alt="Your First 7 Days at Icon Legacy"
+                 data-zoom-alt="${escapeHtml(s.home.week1MapAlt)}"
                />
                <div class="visual-caption">
-                 <span>🗺️ Icon Legacy Week 1 Visual Map</span>
-                 <span>Click image to enlarge</span>
+                 <span>${escapeHtml(s.home.week1MapCaption)}</span>
+                 <span>${escapeHtml(s.home.clickImageEnlarge)}</span>
                </div>
              </div>
            </div>`
@@ -647,9 +833,9 @@ function renderHomeView() {
 
     <div class="grid-2 section-block">
       <div class="card">
-        <h2 class="card-title">✅ Your First 7 Days Checklist</h2>
+        <h2 class="card-title">${escapeHtml(s.home.checklistTitle)}</h2>
         <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;margin-bottom:18px;">
-          Tick each day as you complete it — progress saves directly to your agent profile.
+          ${escapeHtml(s.home.checklistSubtitle)}
         </p>
         <div class="roadmap-list">
           ${h.first7Days
@@ -657,10 +843,10 @@ function renderHomeView() {
               const checked = Boolean(state.user?.first7Days?.[d.key]);
               return `
                 <div class="roadmap-item ${checked ? "done" : ""}">
-                  <input type="checkbox" class="roadmap-checkbox" data-day-key="${escapeHtml(d.key)}" ${checked ? "checked" : ""} aria-label="Mark ${escapeHtml(d.day)} complete" />
+                  <input type="checkbox" class="roadmap-checkbox" data-day-key="${escapeHtml(d.key)}" ${checked ? "checked" : ""} aria-label="${escapeHtml(formatStr(s.home.markDayComplete, { day: d.day }))}" />
                   <div class="roadmap-body">
                     <div class="roadmap-top">
-                      <span class="roadmap-day">${escapeHtml(d.day)} — ${escapeHtml(d.focus)}</span>
+                      <span class="roadmap-day">${escapeHtml(d.day)}: ${escapeHtml(d.focus)}</span>
                       <span class="roadmap-target">${escapeHtml(d.target)}</span>
                     </div>
                     <div class="roadmap-title"><a href="${escapeHtml(d.route)}">${escapeHtml(d.whatYouDo)}</a></div>
@@ -674,7 +860,7 @@ function renderHomeView() {
 
       <div style="display:grid;gap:24px;align-content:start;">
         <div class="card">
-          <h2 class="card-title">🎥 Featured Training</h2>
+          <h2 class="card-title">${escapeHtml(s.home.featuredTrainingTitle)}</h2>
           <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;margin-bottom:16px;">${escapeHtml(h.featuredVideo.title)}</p>
           <div class="video-frame">
             <iframe
@@ -687,7 +873,7 @@ function renderHomeView() {
         </div>
 
         <div class="card">
-          <h2 class="card-title">🆘 When You Get Stuck</h2>
+          <h2 class="card-title">${escapeHtml(s.home.whenStuckTitle)}</h2>
           <div style="display:grid;gap:10px;">
             ${h.whenYouGetStuck
               .map(
@@ -708,8 +894,8 @@ function renderHomeView() {
         <div class="notion-callout green">
           <span class="callout-icon">🌟</span>
           <div class="callout-content">
-            <strong>Rookie Reminders</strong>
-            <blockquote class="notion-quote">"${escapeHtml(h.rookieReminders.quote)}" — ${escapeHtml(h.rookieReminders.author)}</blockquote>
+            <strong>${escapeHtml(s.home.rookieRemindersTitle)}</strong>
+            <blockquote class="notion-quote">"${escapeHtml(h.rookieReminders.quote)}" - ${escapeHtml(h.rookieReminders.author)}</blockquote>
             <ul>
               ${h.rookieReminders.points.map((pt) => `<li>${formatInline(pt)}</li>`).join("")}
             </ul>
@@ -720,8 +906,8 @@ function renderHomeView() {
 
     <div class="section-block">
       <div class="section-header">
-        <h2>Everyday <span class="serif-accent">Agent Tools</span></h2>
-        <p>Quoting, Tracking &amp; Recall</p>
+        <h2>${escapeHtml(s.home.toolsHeadingMain)} <span class="serif-accent">${escapeHtml(s.home.toolsHeadingAccent)}</span></h2>
+        <p>${escapeHtml(s.home.toolsSubheading)}</p>
       </div>
       <div class="downloads-grid">
         ${h.everydayTools
@@ -743,9 +929,10 @@ function renderHomeView() {
 }
 
 function renderModuleView(slug) {
+  const s = S();
   const mod = (state.hub.modules || []).find((m) => m.slug === slug);
   if (!mod) {
-    return `<div class="card"><h2>Module not found</h2><p><a href="#home">← Back to Home</a></p></div>`;
+    return `<div class="card"><h2>${escapeHtml(s.module.notFoundTitle)}</h2><p><a href="#home">${escapeHtml(s.module.backToHome)}</a></p></div>`;
   }
 
   const lessonKey = `module:${mod.slug}`;
@@ -755,19 +942,20 @@ function renderModuleView(slug) {
   let extraSection = "";
   if (mod.slug === "product-academy") {
     const segments = ["All", "Medical", "Hibah", "Savings", "Critical Illness"];
-    const filtered = (state.hub.products || []).filter(
-      (p) => state.productSegment === "All" || p.segment === state.productSegment
-    );
+    const filtered = (state.hub.products || []).filter((p) => {
+      const segKey = p.segmentKey || p.segment;
+      return state.productSegment === "All" || segKey === state.productSegment;
+    });
     extraSection = `
       <div class="section-block">
         <div class="section-header">
-          <h2>Product Library <span class="serif-accent">(${filtered.length} Plans)</span></h2>
-          <p>Benefits, scripts, slides &amp; PDS</p>
+          <h2>${escapeHtml(s.module.productLibraryTitle)} <span class="serif-accent">${escapeHtml(formatStr(s.module.productPlansCount, { count: filtered.length }))}</span></h2>
+          <p>${escapeHtml(s.module.productLibrarySub)}</p>
         </div>
         <div class="filter-bar">
           ${segments
             .map(
-              (seg) => `<button type="button" class="filter-chip ${state.productSegment === seg ? "active" : ""}" data-seg="${escapeHtml(seg)}">${escapeHtml(seg)}</button>`
+              (seg) => `<button type="button" class="filter-chip ${state.productSegment === seg ? "active" : ""}" data-seg="${escapeHtml(seg)}">${escapeHtml(s.productSegments[seg] || seg)}</button>`
             )
             .join("")}
         </div>
@@ -775,6 +963,8 @@ function renderModuleView(slug) {
           ${filtered
             .map((p) => {
               const pDone = isCompleted(`product:${p.slug}`);
+              const segKey = p.segmentKey || p.segment;
+              const segDisplay = p.segmentLabel || s.productSegments[segKey] || p.segment;
               return `
                 <button type="button" class="module-card media-card" data-route="#product/${escapeHtml(p.slug)}">
                   ${
@@ -787,15 +977,15 @@ function renderModuleView(slug) {
                   <div class="media-card-body">
                     <div>
                       <div class="module-card-head">
-                        <span class="pill pill-blue">${escapeHtml(p.segment)}</span>
-                        <span class="pill ${pDone ? "pill-emerald" : "pill-gray"}">${pDone ? "✓ Done" : "Open"}</span>
+                        <span class="pill pill-blue">${escapeHtml(segDisplay)}</span>
+                        <span class="pill ${pDone ? "pill-emerald" : "pill-gray"}">${pDone ? escapeHtml(s.module.donePill) : escapeHtml(s.module.openPill)}</span>
                       </div>
                       <h3>${escapeHtml(p.name)}</h3>
                       <p>${escapeHtml(p.summary)}</p>
                     </div>
                     <div class="module-card-foot">
-                      <span>${p.youtubeId ? "🎥 Video + Guide" : "📄 Slides + Guide"}</span>
-                      <span style="color:var(--accent);font-weight:600;">Read Plan →</span>
+                      <span>${p.youtubeId ? escapeHtml(s.module.videoAndGuide) : escapeHtml(s.module.slidesAndGuide)}</span>
+                      <span style="color:var(--accent);font-weight:600;">${escapeHtml(s.module.readPlan)}</span>
                     </div>
                   </div>
                 </button>
@@ -813,13 +1003,13 @@ function renderModuleView(slug) {
     extraSection = `
       <div class="section-block">
         <div class="section-header">
-          <h2>Concept Library <span class="serif-accent">(${filtered.length} Visuals)</span></h2>
-          <p>Draw the problem before pitching</p>
+          <h2>${escapeHtml(s.module.conceptLibraryTitle)} <span class="serif-accent">${escapeHtml(formatStr(s.module.conceptVisualsCount, { count: filtered.length }))}</span></h2>
+          <p>${escapeHtml(s.module.conceptLibrarySub)}</p>
         </div>
         <div class="filter-bar">
           ${categories
             .map(
-              (cat) => `<button type="button" class="filter-chip ${state.conceptCategory === cat ? "active" : ""}" data-cat="${escapeHtml(cat)}">${escapeHtml(cat)}</button>`
+              (cat) => `<button type="button" class="filter-chip ${state.conceptCategory === cat ? "active" : ""}" data-cat="${escapeHtml(cat)}">${escapeHtml(s.conceptCategories[cat] || cat)}</button>`
             )
             .join("")}
         </div>
@@ -827,6 +1017,7 @@ function renderModuleView(slug) {
           ${filtered
             .map((c) => {
               const cDone = isCompleted(`concept:${c.slug}`);
+              const catDisplay = c.categoryLabel || s.conceptCategories[c.category] || c.category;
               return `
                 <button type="button" class="module-card media-card" data-route="#concept/${escapeHtml(c.slug)}">
                   ${
@@ -840,14 +1031,14 @@ function renderModuleView(slug) {
                     <div>
                       <div class="module-card-head">
                         <span class="pill ${c.isStarter ? "pill-emerald" : "pill-purple"}">${escapeHtml(c.bestFor)}</span>
-                        <span class="pill ${cDone ? "pill-emerald" : "pill-gray"}">${cDone ? "✓ Done" : "Open"}</span>
+                        <span class="pill ${cDone ? "pill-emerald" : "pill-gray"}">${cDone ? escapeHtml(s.module.donePill) : escapeHtml(s.module.openPill)}</span>
                       </div>
                       <h3>${escapeHtml(c.name)}</h3>
-                      <p><strong>Key Question:</strong> ${escapeHtml(c.keyQuestion)}</p>
+                      <p><strong>${escapeHtml(s.module.keyQuestionLabel)}</strong> ${escapeHtml(c.keyQuestion)}</p>
                     </div>
                     <div class="module-card-foot">
-                      <span>${escapeHtml(c.category)}</span>
-                      <span style="color:var(--accent);font-weight:600;">Learn Concept →</span>
+                      <span>${escapeHtml(catDisplay)}</span>
+                      <span style="color:var(--accent);font-weight:600;">${escapeHtml(s.module.learnConcept)}</span>
                     </div>
                   </div>
                 </button>
@@ -866,7 +1057,7 @@ function renderModuleView(slug) {
   return `
     <section class="page-hero">
       <div class="breadcrumb">
-        <a href="#home">Home</a> <span>›</span> <span>${escapeHtml(mod.title)}</span>
+        <a href="#home">${escapeHtml(s.module.homeCrumb)}</a> <span>›</span> <span>${escapeHtml(mod.title)}</span>
       </div>
       <div class="page-hero-top">
         <div>
@@ -875,27 +1066,14 @@ function renderModuleView(slug) {
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button type="button" class="btn btn-secondary btn-sm" id="bookmark-btn" data-key="${escapeHtml(lessonKey)}" data-label="${escapeHtml(mod.title)}">
-            ${bookmarked ? "★ Bookmarked" : "☆ Bookmark"}
+            ${bookmarked ? escapeHtml(s.module.bookmarked) : escapeHtml(s.module.bookmark)}
           </button>
           <button type="button" class="btn ${done ? "btn-secondary" : "btn-primary"} btn-sm" id="complete-btn" data-key="${escapeHtml(lessonKey)}" data-label="${escapeHtml(mod.title)}">
-            ${done ? "✓ Completed" : "Mark Lesson Complete"}
+            ${done ? escapeHtml(s.module.completedBadge) : escapeHtml(s.module.markComplete)}
           </button>
         </div>
       </div>
     </section>
-
-    ${
-      mod.image
-        ? `<div class="hero-visual-frame">
-             <img
-               src="${escapeHtml(mod.image)}"
-               alt="${escapeHtml(mod.title)} cover"
-               data-zoom-src="${escapeHtml(mod.image)}"
-               data-zoom-alt="${escapeHtml(mod.title)}"
-             />
-           </div>`
-        : ""
-    }
 
     <div class="lesson-body">
       ${renderBlocks(mod.blocks)}
@@ -904,44 +1082,47 @@ function renderModuleView(slug) {
     ${extraSection}
 
     <div class="grid-2 section-block">
-      <button type="button" class="btn btn-secondary" data-route="#home">⬅️ Back to Home</button>
+      <button type="button" class="btn btn-secondary" data-route="#home">${escapeHtml(s.module.backHomeBtn)}</button>
       ${
         nextMod
-          ? `<button type="button" class="btn btn-primary" data-route="#module/${escapeHtml(nextMod.slug)}">Next: ${escapeHtml(nextMod.title)} ➡️</button>`
-          : `<button type="button" class="btn btn-primary" data-route="#quizzes">Take Knowledge Check Quiz 📝</button>`
+          ? `<button type="button" class="btn btn-primary" data-route="#module/${escapeHtml(nextMod.slug)}">${escapeHtml(formatStr(s.module.nextPrefix, { title: nextMod.title }))}</button>`
+          : `<button type="button" class="btn btn-primary" data-route="#quizzes">${escapeHtml(s.module.takeQuizBtn)}</button>`
       }
     </div>
   `;
 }
 
 function renderProductView(slug) {
+  const s = S();
   const p = (state.hub.products || []).find((item) => item.slug === slug);
   if (!p) {
-    return `<div class="card"><h2>Product not found</h2><p><a href="#module/product-academy">← Back to Product Academy</a></p></div>`;
+    return `<div class="card"><h2>${escapeHtml(s.product.notFoundTitle)}</h2><p><a href="#module/product-academy">${escapeHtml(s.product.backToAcademyLink)}</a></p></div>`;
   }
   const key = `product:${p.slug}`;
   const done = isCompleted(key);
   const bookmarked = isBookmarked(key);
+  const segKey = p.segmentKey || p.segment;
+  const segDisplay = p.segmentLabel || s.productSegments[segKey] || p.segment;
 
   return `
     <section class="page-hero">
       <div class="breadcrumb">
-        <a href="#home">Home</a> <span>›</span>
-        <a href="#module/product-academy">Product Academy</a> <span>›</span>
+        <a href="#home">${escapeHtml(s.product.homeCrumb)}</a> <span>›</span>
+        <a href="#module/product-academy">${escapeHtml(s.product.academyCrumb)}</a> <span>›</span>
         <span>${escapeHtml(p.name)}</span>
       </div>
       <div class="page-hero-top">
         <div>
-          <span class="pill pill-blue" style="margin-bottom:10px;">${escapeHtml(p.segment)}</span>
+          <span class="pill pill-blue" style="margin-bottom:10px;">${escapeHtml(segDisplay)}</span>
           <h1 class="page-title">${escapeHtml(p.name)}</h1>
           <p class="page-subtitle">${escapeHtml(p.summary)}</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button type="button" class="btn btn-secondary btn-sm" id="bookmark-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(p.name)}">
-            ${bookmarked ? "★ Bookmarked" : "☆ Bookmark"}
+            ${bookmarked ? escapeHtml(s.product.bookmarked) : escapeHtml(s.product.bookmark)}
           </button>
           <button type="button" class="btn ${done ? "btn-secondary" : "btn-primary"} btn-sm" id="complete-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(p.name)}">
-            ${done ? "✓ Completed" : "Mark Plan Studied"}
+            ${done ? escapeHtml(s.product.completedBadge) : escapeHtml(s.product.markStudied)}
           </button>
         </div>
       </div>
@@ -957,8 +1138,8 @@ function renderProductView(slug) {
                data-zoom-alt="${escapeHtml(p.name)}"
              />
              <div class="visual-caption">
-               <span>📘 ${escapeHtml(p.name)} Visual Card</span>
-               <span>Click image to enlarge</span>
+               <span>${escapeHtml(formatStr(s.product.visualCardCaption, { name: p.name }))}</span>
+               <span>${escapeHtml(s.product.clickImageEnlarge)}</span>
              </div>
            </div>`
         : ""
@@ -967,7 +1148,7 @@ function renderProductView(slug) {
     <div class="lesson-body">
       ${
         p.youtubeId
-          ? `<h2>🎥 Product Training Video</h2>
+          ? `<h2>${escapeHtml(s.product.videoHeading)}</h2>
              <div class="video-frame">
                <iframe src="https://www.youtube.com/embed/${escapeHtml(p.youtubeId)}" title="${escapeHtml(p.name)} Training" loading="lazy" allowfullscreen></iframe>
              </div>`
@@ -975,7 +1156,7 @@ function renderProductView(slug) {
       }
       ${
         p.downloads && p.downloads.length
-          ? `<h2>📎 Slides, PDS &amp; Brochure</h2>
+          ? `<h2>${escapeHtml(s.product.downloadsHeading)}</h2>
              <div class="downloads-grid">
                ${p.downloads
                  .map(
@@ -995,9 +1176,9 @@ function renderProductView(slug) {
           ? `<div class="notion-callout blue">
                <span class="callout-icon">📝</span>
                <div class="callout-content">
-                 <strong>Ready to test your Evolusi recall?</strong>
-                 <p>Complete the built-in 8-question Knowledge Check and save your score directly to your agent profile.</p>
-                 <div><button type="button" class="btn btn-primary btn-sm" data-route="#quizzes">Open Evolusi Knowledge Check →</button></div>
+                 <strong>${escapeHtml(s.product.evolusiQuizTitle)}</strong>
+                 <p>${escapeHtml(s.product.evolusiQuizBody)}</p>
+                 <div><button type="button" class="btn btn-primary btn-sm" data-route="#quizzes">${escapeHtml(s.product.evolusiQuizBtn)}</button></div>
                </div>
              </div>`
           : ""
@@ -1005,39 +1186,41 @@ function renderProductView(slug) {
     </div>
 
     <div style="margin-top:32px;">
-      <button type="button" class="btn btn-secondary" data-route="#module/product-academy">⬅️ Back to Product Academy</button>
+      <button type="button" class="btn btn-secondary" data-route="#module/product-academy">${escapeHtml(s.product.backToAcademyBtn)}</button>
     </div>
   `;
 }
 
 function renderConceptView(slug) {
+  const s = S();
   const c = (state.hub.concepts || []).find((item) => item.slug === slug);
   if (!c) {
-    return `<div class="card"><h2>Concept not found</h2><p><a href="#module/concept-selling">← Back to Concept Selling</a></p></div>`;
+    return `<div class="card"><h2>${escapeHtml(s.concept.notFoundTitle)}</h2><p><a href="#module/concept-selling">${escapeHtml(s.concept.backToConceptLink)}</a></p></div>`;
   }
   const key = `concept:${c.slug}`;
   const done = isCompleted(key);
   const bookmarked = isBookmarked(key);
+  const catDisplay = c.categoryLabel || s.conceptCategories[c.category] || c.category;
 
   return `
     <section class="page-hero">
       <div class="breadcrumb">
-        <a href="#home">Home</a> <span>›</span>
-        <a href="#module/concept-selling">Concept Selling</a> <span>›</span>
+        <a href="#home">${escapeHtml(s.concept.homeCrumb)}</a> <span>›</span>
+        <a href="#module/concept-selling">${escapeHtml(s.concept.conceptCrumb)}</a> <span>›</span>
         <span>${escapeHtml(c.name)}</span>
       </div>
       <div class="page-hero-top">
         <div>
-          <span class="pill pill-purple" style="margin-bottom:10px;">${escapeHtml(c.category)} • ${escapeHtml(c.bestFor)}</span>
+          <span class="pill pill-purple" style="margin-bottom:10px;">${escapeHtml(catDisplay)} • ${escapeHtml(c.bestFor)}</span>
           <h1 class="page-title">🌱 ${escapeHtml(c.name)}</h1>
-          <p class="page-subtitle"><strong>Key Question:</strong> ${escapeHtml(c.keyQuestion)}</p>
+          <p class="page-subtitle"><strong>${escapeHtml(s.concept.keyQuestionLabel)}</strong> ${escapeHtml(c.keyQuestion)}</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button type="button" class="btn btn-secondary btn-sm" id="bookmark-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(c.name)}">
-            ${bookmarked ? "★ Bookmarked" : "☆ Bookmark"}
+            ${bookmarked ? escapeHtml(s.concept.bookmarked) : escapeHtml(s.concept.bookmark)}
           </button>
           <button type="button" class="btn ${done ? "btn-secondary" : "btn-primary"} btn-sm" id="complete-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(c.name)}">
-            ${done ? "✓ Practised" : "Mark Concept Practised"}
+            ${done ? escapeHtml(s.concept.practisedBadge) : escapeHtml(s.concept.markPractised)}
           </button>
         </div>
       </div>
@@ -1053,8 +1236,8 @@ function renderConceptView(slug) {
                data-zoom-alt="${escapeHtml(c.name)}"
              />
              <div class="visual-caption">
-               <span>✏️ Client Presentation Drawing — ${escapeHtml(c.name)}</span>
-               <span>Click image to enlarge</span>
+               <span>${escapeHtml(formatStr(s.concept.drawingCaption, { name: c.name }))}</span>
+               <span>${escapeHtml(s.concept.clickImageEnlarge)}</span>
              </div>
            </div>`
         : ""
@@ -1065,7 +1248,7 @@ function renderConceptView(slug) {
     </div>
 
     <div style="margin-top:32px;">
-      <button type="button" class="btn btn-secondary" data-route="#module/concept-selling">⬅️ Back to Concept Selling</button>
+      <button type="button" class="btn btn-secondary" data-route="#module/concept-selling">${escapeHtml(s.concept.backToConceptBtn)}</button>
     </div>
   `;
 }
@@ -1073,7 +1256,8 @@ function renderConceptView(slug) {
 /* ---------------- QUIZZES VIEW ---------------- */
 
 function renderQuizzesView() {
-  const quiz = QUIZZES[0];
+  const s = S();
+  const quiz = getQuizzes(state.lang)[0];
   const saved = state.user?.quizScores?.[quiz.id];
 
   if (!state.quizSession || state.quizSession.quizId !== quiz.id) {
@@ -1093,7 +1277,7 @@ function renderQuizzesView() {
 
   return `
     <section class="page-hero">
-      <div class="breadcrumb"><a href="#home">Home</a> <span>›</span> <span>Knowledge Checks</span></div>
+      <div class="breadcrumb"><a href="#home">${escapeHtml(s.quiz.homeCrumb)}</a> <span>›</span> <span>${escapeHtml(s.quiz.crumbTitle)}</span></div>
       <div class="page-hero-top">
         <div>
           <h1 class="page-title">📝 ${escapeHtml(quiz.title)}</h1>
@@ -1102,9 +1286,15 @@ function renderQuizzesView() {
         ${
           saved
             ? `<div class="pill ${saved.passed ? "pill-emerald" : "pill-amber"}">
-                 Best Score: ${saved.bestScore}% (${saved.attempts} ${saved.attempts === 1 ? "attempt" : "attempts"})
+                 ${escapeHtml(
+                   formatStr(s.quiz.bestScore, {
+                     score: saved.bestScore,
+                     attempts: saved.attempts,
+                     unit: saved.attempts === 1 ? s.quiz.attemptSingular : s.quiz.attemptPlural
+                   })
+                 )}
                </div>`
-            : `<div class="pill pill-gray">Pass Mark: ${quiz.passMark}%</div>`
+            : `<div class="pill pill-gray">${escapeHtml(formatStr(s.quiz.passMark, { pass: quiz.passMark }))}</div>`
         }
       </div>
     </section>
@@ -1114,11 +1304,18 @@ function renderQuizzesView() {
         ? `<div class="notion-callout ${passed ? "green" : "yellow"}" style="margin-bottom:24px;">
              <span class="callout-icon">${passed ? "🎉" : "📚"}</span>
              <div class="callout-content">
-               <strong>You scored ${correctCount} / ${totalQ} (${pct}%) — ${passed ? "Passed!" : "Keep Practising (Need 80%+)"}</strong>
-               <p>${passed ? "Your score has been saved to your agent profile and is visible in the Manager Dashboard." : "Review the explanations below, revisit i-Great Evo (Evolusi), and try again."}</p>
+               <strong>${escapeHtml(
+                 formatStr(s.quiz.resultHeadline, {
+                   correct: correctCount,
+                   total: totalQ,
+                   pct,
+                   status: passed ? s.quiz.statusPassed : s.quiz.statusRetry
+                 })
+               )}</strong>
+               <p>${escapeHtml(passed ? s.quiz.passedDesc : s.quiz.retryDesc)}</p>
                <div style="display:flex;gap:10px;flex-wrap:wrap;">
-                 <button type="button" class="btn btn-primary btn-sm" id="retry-quiz-btn">Retake Quiz</button>
-                 <button type="button" class="btn btn-secondary btn-sm" data-route="#product/igreat-evo-evolusi">Review Evolusi Lesson</button>
+                 <button type="button" class="btn btn-primary btn-sm" id="retry-quiz-btn">${escapeHtml(s.quiz.retakeBtn)}</button>
+                 <button type="button" class="btn btn-secondary btn-sm" data-route="#product/igreat-evo-evolusi">${escapeHtml(s.quiz.reviewEvolusiBtn)}</button>
                </div>
              </div>
            </div>`
@@ -1131,7 +1328,7 @@ function renderQuizzesView() {
           const picked = sess.answers[q.id];
           return `
             <div class="quiz-card">
-              <div style="font-size:0.72rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:0.1em;">Question ${idx + 1} of ${totalQ}</div>
+              <div style="font-size:0.72rem;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:0.1em;">${escapeHtml(formatStr(s.quiz.questionLabel, { num: idx + 1, total: totalQ }))}</div>
               <h3 style="margin-top:8px;">${escapeHtml(q.prompt)}</h3>
               <div class="quiz-options">
                 ${q.options
@@ -1175,7 +1372,7 @@ function renderQuizzesView() {
     ${
       !sess.submitted
         ? `<div style="margin-top:24px;display:flex;justify-content:flex-end;">
-             <button type="button" class="btn btn-primary" id="submit-quiz-btn">Submit Answers &amp; Save Score →</button>
+             <button type="button" class="btn btn-primary" id="submit-quiz-btn">${escapeHtml(s.quiz.submitBtn)}</button>
            </div>`
         : ""
     }
@@ -1185,8 +1382,9 @@ function renderQuizzesView() {
 /* ---------------- MANAGER & ADMIN VIEW ---------------- */
 
 function renderAdminView() {
+  const s = S();
   if (state.user?.role !== "admin") {
-    return `<div class="card"><h2>Manager Access Only</h2><p>This area is restricted to Unit Manager Mushir and Jayhan.</p></div>`;
+    return `<div class="card"><h2>${escapeHtml(s.admin.restrictedTitle)}</h2><p>${escapeHtml(s.admin.restrictedBody)}</p></div>`;
   }
 
   const users = state.allUsers || [];
@@ -1202,51 +1400,51 @@ function renderAdminView() {
 
   return `
     <section class="page-hero">
-      <div class="breadcrumb"><a href="#home">Home</a> <span>›</span> <span>Manager &amp; Admin Dashboard</span></div>
+      <div class="breadcrumb"><a href="#home">${escapeHtml(s.admin.homeCrumb)}</a> <span>›</span> <span>${escapeHtml(s.admin.crumbTitle)}</span></div>
       <div class="page-hero-top">
         <div>
-          <h1 class="page-title">🛡️ Manager &amp; <span class="serif-accent">Admin Control</span></h1>
-          <p class="page-subtitle">Monitor First 7 Days completion, check Evolusi quiz scores, and revoke or reactivate agent portal access in 1 click.</p>
+          <h1 class="page-title">🛡️ ${escapeHtml(s.admin.titleMain)} <span class="serif-accent">${escapeHtml(s.admin.titleAccent)}</span></h1>
+          <p class="page-subtitle">${escapeHtml(s.admin.subtitle)}</p>
         </div>
-        <span class="pill pill-amber">Managers: Jayhan &amp; Mushir</span>
+        <span class="pill pill-amber">${escapeHtml(s.admin.managersBadge)}</span>
       </div>
     </section>
 
     <div class="stats-grid">
       <div class="stat-card">
-        <div class="stat-label">Active Team Accounts</div>
+        <div class="stat-label">${escapeHtml(s.admin.kpiActiveAccounts)}</div>
         <div class="stat-value">${activeCount} / ${users.length}</div>
-        <div style="font-size:0.8rem;color:var(--ink-subtle);">Revoked accounts are blocked immediately</div>
+        <div style="font-size:0.8rem;color:var(--ink-subtle);">${escapeHtml(s.admin.kpiActiveNote)}</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">Evolusi Quiz Passed</div>
+        <div class="stat-label">${escapeHtml(s.admin.kpiQuizPassed)}</div>
         <div class="stat-value">${passedEvolusiCount} / ${users.length}</div>
-        <div style="font-size:0.8rem;color:var(--ink-subtle);">80% pass mark</div>
+        <div style="font-size:0.8rem;color:var(--ink-subtle);">${escapeHtml(s.admin.kpiQuizNote)}</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">Content Sync Source</div>
-        <div class="stat-value" style="font-size:1.55rem;">Notion ✅ Live</div>
-        <div style="font-size:0.8rem;color:var(--ink-subtle);">Coming Soon &amp; Prototype stay hidden</div>
+        <div class="stat-label">${escapeHtml(s.admin.kpiSyncSource)}</div>
+        <div class="stat-value" style="font-size:1.55rem;">${escapeHtml(s.admin.kpiSyncVal)}</div>
+        <div style="font-size:0.8rem;color:var(--ink-subtle);">${escapeHtml(s.admin.kpiSyncNote)}</div>
       </div>
     </div>
 
     <div class="filter-bar">
-      <button type="button" class="filter-chip ${state.adminFilter === "all" ? "active" : ""}" data-admin-filter="all">All (${users.length})</button>
-      <button type="button" class="filter-chip ${state.adminFilter === "active" ? "active" : ""}" data-admin-filter="active">Active (${activeCount})</button>
-      <button type="button" class="filter-chip ${state.adminFilter === "revoked" ? "active" : ""}" data-admin-filter="revoked">Revoked (${users.length - activeCount})</button>
-      <button type="button" class="filter-chip ${state.adminFilter === "rookie" ? "active" : ""}" data-admin-filter="rookie">Rookies</button>
+      <button type="button" class="filter-chip ${state.adminFilter === "all" ? "active" : ""}" data-admin-filter="all">${escapeHtml(formatStr(s.admin.filterAll, { count: users.length }))}</button>
+      <button type="button" class="filter-chip ${state.adminFilter === "active" ? "active" : ""}" data-admin-filter="active">${escapeHtml(formatStr(s.admin.filterActive, { count: activeCount }))}</button>
+      <button type="button" class="filter-chip ${state.adminFilter === "revoked" ? "active" : ""}" data-admin-filter="revoked">${escapeHtml(formatStr(s.admin.filterRevoked, { count: users.length - activeCount }))}</button>
+      <button type="button" class="filter-chip ${state.adminFilter === "rookie" ? "active" : ""}" data-admin-filter="rookie">${escapeHtml(s.admin.filterRookie)}</button>
     </div>
 
     <div class="table-scroll" style="margin-bottom:28px;">
       <table class="notion-table">
         <thead>
           <tr>
-            <th>Agent</th>
-            <th>Track / Role</th>
-            <th>First 7 Days</th>
-            <th>Lessons Done</th>
-            <th>Evolusi Quiz</th>
-            <th>Portal Access</th>
+            <th>${escapeHtml(s.admin.thAgent)}</th>
+            <th>${escapeHtml(s.admin.thTrackRole)}</th>
+            <th>${escapeHtml(s.admin.thFirst7)}</th>
+            <th>${escapeHtml(s.admin.thLessons)}</th>
+            <th>${escapeHtml(s.admin.thQuiz)}</th>
+            <th>${escapeHtml(s.admin.thAccess)}</th>
           </tr>
         </thead>
         <tbody>
@@ -1266,21 +1464,21 @@ function renderAdminView() {
                   <td>
                     <span class="pill ${u.role === "admin" ? "pill-amber" : "pill-gray"}">${escapeHtml(u.track || "agent")} (${escapeHtml(u.role)})</span>
                   </td>
-                  <td><strong>${f7.checked} / ${f7.total}</strong> days</td>
-                  <td>${doneCount} completed</td>
+                  <td><strong>${f7.checked} / ${f7.total}</strong> ${escapeHtml(s.admin.daysUnit)}</td>
+                  <td>${doneCount} ${escapeHtml(s.admin.completedUnit)}</td>
                   <td>
                     ${
                       qz
-                        ? `<span class="pill ${qz.passed ? "pill-emerald" : "pill-amber"}">${qz.bestScore}% ${qz.passed ? "Passed" : "Retry"}</span>`
-                        : `<span style="color:var(--ink-subtle);">—</span>`
+                        ? `<span class="pill ${qz.passed ? "pill-emerald" : "pill-amber"}">${qz.bestScore}% ${qz.passed ? escapeHtml(s.admin.passedPill) : escapeHtml(s.admin.retryPill)}</span>`
+                        : `<span style="color:var(--ink-subtle);">${escapeHtml(s.admin.noScore)}</span>`
                     }
                   </td>
                   <td>
                     ${
                       isSelf
-                        ? `<span class="pill pill-emerald">Current Admin</span>`
+                        ? `<span class="pill pill-emerald">${escapeHtml(s.admin.currentAdmin)}</span>`
                         : `<button type="button" class="switch-btn ${isActive ? "active" : "revoked"}" data-toggle-uid="${escapeHtml(u.uid)}" data-next-active="${!isActive}">
-                             ${isActive ? "● Active (Click to Revoke)" : "✕ Revoked (Click to Restore)"}
+                             ${isActive ? escapeHtml(s.admin.activeBtn) : escapeHtml(s.admin.revokedBtn)}
                            </button>`
                     }
                   </td>
@@ -1293,47 +1491,43 @@ function renderAdminView() {
     </div>
 
     <div class="card">
-      <h2 class="card-title">➕ Register / Initialize Agent Profile</h2>
+      <h2 class="card-title">${escapeHtml(s.admin.addTitle)}</h2>
       <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;">
-        ${
-          isLiveFirebaseConfigured()
-            ? "First create the user's email & password inside Firebase Authentication Console, copy their UID, and paste it below to create their portal profile."
-            : "In Demo Mode you can add a test agent right here to preview how onboarding & access revocation work."
-        }
+        ${escapeHtml(isLiveFirebaseConfigured() ? s.admin.addDescLive : s.admin.addDescDemo)}
       </p>
       <form id="admin-add-form" style="display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));align-items:end;">
         ${
           isLiveFirebaseConfigured()
             ? `<div class="field-group" style="margin:0;">
-                 <label for="new-uid">Firebase Auth UID</label>
-                 <input id="new-uid" class="input" type="text" placeholder="Paste UID from Firebase" required />
+                 <label for="new-uid">${escapeHtml(s.admin.uidLabel)}</label>
+                 <input id="new-uid" class="input" type="text" placeholder="${escapeHtml(s.admin.uidPlaceholder)}" required />
                </div>`
             : ""
         }
         <div class="field-group" style="margin:0;">
-          <label for="new-name">Display Name</label>
-          <input id="new-name" class="input" type="text" placeholder="e.g. Farah (Rookie)" required />
+          <label for="new-name">${escapeHtml(s.admin.nameLabel)}</label>
+          <input id="new-name" class="input" type="text" placeholder="${escapeHtml(s.admin.namePlaceholder)}" required />
         </div>
         <div class="field-group" style="margin:0;">
-          <label for="new-email">Agent Email</label>
-          <input id="new-email" class="input" type="email" placeholder="farah@iconlegacy.my" required />
+          <label for="new-email">${escapeHtml(s.admin.emailLabel)}</label>
+          <input id="new-email" class="input" type="email" placeholder="${escapeHtml(s.admin.emailPlaceholder)}" required />
         </div>
         <div class="field-group" style="margin:0;">
-          <label for="new-track">Track</label>
+          <label for="new-track">${escapeHtml(s.admin.trackLabel)}</label>
           <select id="new-track" class="input">
-            <option value="rookie">Rookie</option>
-            <option value="veteran">Veteran</option>
-            <option value="manager">Manager</option>
+            <option value="rookie">${escapeHtml(s.admin.trackRookie)}</option>
+            <option value="veteran">${escapeHtml(s.admin.trackVeteran)}</option>
+            <option value="manager">${escapeHtml(s.admin.trackManager)}</option>
           </select>
         </div>
         <div class="field-group" style="margin:0;">
-          <label for="new-role">Role</label>
+          <label for="new-role">${escapeHtml(s.admin.roleLabel)}</label>
           <select id="new-role" class="input">
-            <option value="agent">Agent</option>
-            <option value="admin">Admin</option>
+            <option value="agent">${escapeHtml(s.admin.roleAgent)}</option>
+            <option value="admin">${escapeHtml(s.admin.roleAdmin)}</option>
           </select>
         </div>
-        <button type="submit" class="btn btn-primary">Create Profile</button>
+        <button type="submit" class="btn btn-primary">${escapeHtml(s.admin.createProfileBtn)}</button>
       </form>
     </div>
   `;
@@ -1353,6 +1547,7 @@ function renderCurrentPage() {
 }
 
 function updateSearchPopover() {
+  const s = S();
   const slot = document.getElementById("search-results-slot");
   if (!slot) return;
   const results = buildSearchResults(state.searchQuery);
@@ -1361,7 +1556,7 @@ function updateSearchPopover() {
     return;
   }
   if (results.length === 0) {
-    slot.innerHTML = `<div class="search-results-pop"><div style="padding:12px 14px;color:var(--ink-subtle);font-size:0.85rem;">No matching live modules, products, or concepts.</div></div>`;
+    slot.innerHTML = `<div class="search-results-pop"><div style="padding:12px 14px;color:var(--ink-subtle);font-size:0.85rem;">${escapeHtml(s.topbar.noResults)}</div></div>`;
     return;
   }
   slot.innerHTML = `
@@ -1392,6 +1587,8 @@ function render() {
     return;
   }
 
+  const s = S();
+
   rootEl.innerHTML = `
     <div class="app-shell ${state.sidebarCollapsed ? "sidebar-collapsed" : ""}">
       ${renderSidebar()}
@@ -1405,6 +1602,7 @@ function render() {
     </div>
   `;
 
+  wireLangSwitcher();
   wireThemeSwitcher();
 
   document.querySelectorAll("[data-route]").forEach((el) => {
@@ -1414,6 +1612,18 @@ function render() {
   document.querySelectorAll("[data-zoom-src]").forEach((img) => {
     img.addEventListener("click", () => openLightbox(img.dataset.zoomSrc, img.dataset.zoomAlt));
   });
+
+  const welcomeVideoToggleBtn = document.getElementById("toggle-welcome-video-btn");
+  if (welcomeVideoToggleBtn) {
+    welcomeVideoToggleBtn.addEventListener("click", () => {
+      state.hideWelcomeVideo = !state.hideWelcomeVideo;
+      try {
+        localStorage.setItem(HIDE_WELCOME_VIDEO_KEY, String(state.hideWelcomeVideo));
+      } catch {}
+      showToast(state.hideWelcomeVideo ? s.home.welcomeVideo.toastHidden : s.home.welcomeVideo.toastShown);
+      render();
+    });
+  }
 
   const menuBtn = document.getElementById("menu-toggle");
   const collapseInner = document.getElementById("sidebar-collapse-inner");
@@ -1500,10 +1710,10 @@ function render() {
   const submitQuizBtn = document.getElementById("submit-quiz-btn");
   if (submitQuizBtn) {
     submitQuizBtn.addEventListener("click", async () => {
-      const quiz = QUIZZES[0];
+      const quiz = getQuizzes(state.lang)[0];
       const sess = state.quizSession;
       if (Object.keys(sess.answers).length < quiz.questions.length) {
-        showToast("Please answer all 8 questions before submitting.");
+        showToast(s.quiz.answerAllToast);
         return;
       }
       let correct = 0;
@@ -1530,7 +1740,7 @@ function render() {
       if (state.user.role === "admin") {
         state.allUsers = await portalService.listAllUsers();
       }
-      showToast(`Quiz saved: ${score}%`);
+      showToast(formatStr(s.quiz.savedToast, { score }));
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
@@ -1539,7 +1749,8 @@ function render() {
   const retryQuizBtn = document.getElementById("retry-quiz-btn");
   if (retryQuizBtn) {
     retryQuizBtn.addEventListener("click", () => {
-      state.quizSession = { quizId: QUIZZES[0].id, answers: {}, submitted: false };
+      const quiz = getQuizzes(state.lang)[0];
+      state.quizSession = { quizId: quiz.id, answers: {}, submitted: false };
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
@@ -1551,7 +1762,7 @@ function render() {
       const nextActive = btn.dataset.nextActive === "true";
       await portalService.adminUpdateUser(targetUid, { active: nextActive });
       state.allUsers = await portalService.listAllUsers();
-      showToast(nextActive ? "Agent access restored!" : "Agent access revoked.");
+      showToast(nextActive ? s.toasts.accessRestored : s.toasts.accessRevoked);
       render();
     });
   });
@@ -1574,22 +1785,27 @@ function render() {
           role
         });
         state.allUsers = await portalService.listAllUsers();
-        showToast(`Profile created for ${displayName}`);
+        showToast(formatStr(s.toasts.profileCreated, { name: displayName }));
         render();
       } catch (err) {
-        showToast(err.message || "Failed to create profile.");
+        showToast(err.message || s.toasts.profileFailed);
       }
     });
   }
 }
 
 async function boot() {
+  const s = S();
+  const bootTitleEl = document.querySelector(".boot-title");
+  if (bootTitleEl) {
+    bootTitleEl.textContent = s.boot.entering;
+  }
   try {
-    const [hubRes] = await Promise.all([
-      fetch("./data/hub-content.json"),
+    const [hubData] = await Promise.all([
+      loadHubData(state.lang),
       portalService.init()
     ]);
-    state.hub = await hubRes.json();
+    state.hub = hubData;
     state.user = await portalService.getCurrentSession();
     if (state.user && state.user.role === "admin") {
       state.allUsers = await portalService.listAllUsers();
@@ -1602,7 +1818,7 @@ async function boot() {
     });
     render();
   } catch (err) {
-    rootEl.innerHTML = `<div class="boot-screen"><div class="card"><h2>Could not load Knowledge Hub</h2><p>${escapeHtml(err.message)}</p></div></div>`;
+    rootEl.innerHTML = `<div class="boot-screen"><div class="card"><h2>${escapeHtml(s.boot.errorTitle)}</h2><p>${escapeHtml(err.message)}</p></div></div>`;
   }
 }
 

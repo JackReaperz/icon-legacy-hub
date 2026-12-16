@@ -1,0 +1,3150 @@
+[
+  {
+    "id": "igreat-nova",
+    "notionId": "3b458ebd-2891-8035-b192-c7089dfe100e",
+    "slug": "igreat-nova",
+    "name": "i-Great Nova",
+    "segment": "Hibah",
+    "image": "./assets/notion/product-nova.png",
+    "summary": "Hibah and family-protection plan built around Death and TPD coverage from RM250,000 Basic Sum Covered, with optional growing protection, critical illness, accidental death and savings riders.",
+    "youtubeId": "EKhFIm6vl7U",
+    "downloads": [
+      {
+        "label": "i-Great Nova Training Slides",
+        "url": "https://drive.google.com/file/d/1gmwbuL1jrb2QQJwRMTPCE08MaWrFUSEV/view?usp=sharing",
+        "note": "Use for product learning, rider explanations and internal revision."
+      },
+      {
+        "label": "Product Disclosure Sheet (PDS)",
+        "url": "https://drive.google.com/file/d/1vn9XmtltOyGqIM4pEwx8ZsiO38swMHUr/view?usp=sharing",
+        "note": "Use when checking current product terms, benefits, exclusions, charges and rider details."
+      },
+      {
+        "label": "Product Brochure",
+        "url": "https://drive.google.com/file/d/1572RLv2mPlQ8lrTR5p6LHIDN8hUEZjDW/view?usp=sharing",
+        "note": "Use for a simplified overview of the product benefits and examples."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "i-Great Nova at a glance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Nova is a Hibah and family-protection plan built around Death and TPD coverage, starting from RM250,000 Basic Sum Covered. Optional riders can add growing protection, critical illness, accidental death and savings features."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "📚",
+        "color": "yellow",
+        "title": "How to Study This Plan",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Start with the video, then use the slides below when you want to go deeper.** The video gives you the main idea and positioning first; the slides and PDS are there when you need the product details."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Quick Specs"
+      },
+      {
+        "type": "table",
+        "headers": ["Spec", "Details"],
+        "rows": [
+          ["**Core Purpose**", "Family protection, Hibah and legacy planning (Death and Total & Permanent Disability)."],
+          ["**Min Sum Covered / Terms**", "From **RM250,000** Basic Sum Covered. Coverage may be selected up to age **60, 70 or 80**, subject to eligibility and product terms (with Auto-Extension option beyond original expiry age)."],
+          ["**Payment Terms**", "**10-year, 20-year or full-pay** options depending on the selected coverage term."],
+          ["**Key Built-In Benefits**", "Death & TPD coverage; **RM2,000** Additional Compassionate Benefit upon death; **+100% Basic Sum Covered** additional payout for qualifying non-accidental death while performing **Hajj / Umrah**; Auto-Extension option."],
+          ["**Optional Riders**", "**i-Protection Booster Rider**, **i-Additional Lifetime Critical Illness Term Rider**, **i-Provider Critical Illness Term Rider**, **i-Accidental Death Benefit Term Rider**, **i-Saver Rider** (95% allocated to PUA)."]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "What Nova is",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**Primary purpose:** Family protection, Hibah and legacy planning.",
+                    "**Core protection:** Death and Total & Permanent Disability (TPD).",
+                    "**Minimum Basic Sum Covered:** From **RM250,000**.",
+                    "**Coverage options:** Coverage may be selected up to age **60, 70 or 80**, subject to eligibility and product terms.",
+                    "**Contribution options:** **10-year, 20-year or full-pay** options are available depending on the selected coverage term.",
+                    "**Additional Compassionate Benefit:** **RM2,000** is payable upon death of the Person Covered.",
+                    "**Hajj / Umrah benefit:** For qualifying non-accidental death while performing Hajj or Umrah, an additional **100% of the Basic Sum Covered** is payable on top of the normal Death Benefit.",
+                    "**Auto-Extension:** Coverage may automatically extend beyond the original expiry age according to the applicable terms, with additional contributions required once the extension is activated."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Best For",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Great Nova is especially useful when speaking to:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**Parents with young children** who want money available for their family's future if something happens to them.",
+                    "**Breadwinners** whose spouse, children or parents rely heavily on their income.",
+                    "**Clients with insufficient death coverage** despite already owning a medical card or older Takaful policy.",
+                    "**Homeowners or people with major financial commitments** such as mortgages, car financing or children's education.",
+                    "**People who want to leave Hibah / financial support** for their family without relying only on existing savings.",
+                    "**Younger working adults whose financial responsibilities are likely to increase** as they marry, buy homes, have children and earn more.",
+                    "**Clients who want a longer-term protection plan** with flexibility to enhance the plan through optional riders."
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "**Tip:** Sections marked with ▶ can be clicked or expanded for more details, sales explanations and agent tips."
+      },
+      {
+        "type": "callout",
+        "icon": "🛡️",
+        "color": "blue",
+        "title": "Key Benefits & Features",
+        "blocks": [
+          {
+            "type": "columns",
+            "items": [
+              [
+                {
+                  "type": "toggle",
+                  "title": "🛡️ High Basic Protection",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "i-Great Nova starts from **RM250,000 Basic Sum Covered**, allowing the plan to function as meaningful family-income and legacy protection rather than only a small death benefit."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Agent takeaway:** Start the conversation around how much money the family would actually require, not simply how cheap the monthly contribution can be."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "📈 Protection That Can Grow: i-Protection Booster Rider",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "The optional **i-Protection Booster Rider** provides additional Death or TPD protection. The Rider Sum Covered increases automatically by **100% of its original Rider Sum Covered every five years**, up to nine increases during the rider term."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "This allows protection to grow as the client's responsibilities potentially increase over time."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Agent takeaway:** Useful for younger clients who expect their income, family size, housing commitments and lifestyle costs to increase later."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🕋 Additional Hajj / Umrah Death Benefit",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "If the Person Covered passes away from a qualifying **non-accidental cause while performing Hajj or Umrah**, an additional **100% of the Basic Sum Covered** is payable on top of the normal Death Benefit."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Agent takeaway:** This can be relevant in legacy conversations with Muslim clients, but it should remain an additional feature rather than the main reason for recommending Nova."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "❤️ Critical Illness Protection: Optional Rider",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "The **i-Additional Lifetime Critical Illness Term Rider** provides a payout upon diagnosis of covered critical illnesses. It also includes additional child critical illness coverage for eligible Persons Covered between ages 1 and 18 next birthday."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Agent takeaway:** Hibah solves the financial impact of death; CI protection can help address the financial impact of surviving a serious illness."
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "toggle",
+                  "title": "🔄 Contribution Protection: i-Provider Critical Illness Term Rider",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "The **i-Provider Critical Illness Term Rider** provides for future contributions of the basic plan and applicable attached riders to be paid from the Tabarru' Fund if the Person Covered suffers a covered critical illness, subject to the rider terms."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Agent takeaway:** The purpose is continuity. A serious illness should not automatically mean that the client's protection becomes unaffordable at the time they may need it most."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🚗 Accidental Death Protection",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "The optional **i-Accidental Death Benefit Term Rider** provides additional benefits when death occurs due to an accident. Depending on the qualifying circumstances, benefits may be higher for certain accidental events."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Agent takeaway:** Useful for clients whose lifestyle, occupation or travel patterns make additional accidental protection relevant."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "💰 Savings Option: i-Saver Rider",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "The **i-Saver Rider** is an optional investment-linked top-up rider for savings and investment purposes. **95% of contributions paid into this rider are allocated to the Participant's Unit Account**, where available funds may be selected."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Agent takeaway:** Treat this as an optional savings component. The primary purpose of Nova remains protection and Hibah."
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How To Position Nova"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Core Idea",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "**Nova is for the money your family would still need if your income suddenly disappeared.**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Most clients naturally think about current monthly commitments, but the financial impact of death can last for years. Housing, education, living expenses, debts and support for dependants do not disappear because the breadwinner does."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Turn that vague risk into a clear financial number.**"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💬",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Starting the Conversation",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Instead of opening with: *\"This plan gives you RM500,000 Hibah.\"*"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Start with: *\"If something happened to you tomorrow, how long would you want your family to continue living without having to immediately sell assets, borrow money or change their lifestyle?\"*"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Calculate the financial responsibility first, then discuss the Sum Covered required."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧮",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Explaining the Sum Covered",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "**Do not sell RM250,000, RM500,000 or RM1 million as impressive numbers. Sell the years of financial breathing room those numbers can create.**"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "A RM500,000 Hibah could represent household expenses, home financing, children's education, emergency reserves, support for surviving dependants, or a combination of these responsibilities."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "📈",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Protection That Grows With Life",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "A young working adult may have few commitments today. Five or ten years later, the same person may have a spouse, children, a home loan, a car, higher household expenses, ageing parents and a higher income the family depends upon."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "This is where the **i-Protection Booster Rider** becomes easy to explain."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Simple agent phrase:** *\"Your commitments usually don't stay the same for 20 or 30 years, so your protection shouldn't necessarily stay the same either.\"*"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🗣️",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Simple Client Explanation",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "\"Nova is basically a family-protection and Hibah plan. The idea is to create a lump sum your family can use if your income disappears because of death or TPD. We first work out what your family would actually need, then choose the protection amount based on that responsibility rather than just picking a random big number.\""
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Sales Tools"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🧰",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "🧩 Recommended Concepts",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "[Father's Concept](#concept/fathers-concept) - understanding the value of the income a family depends on",
+                        "[Debt Cancellation](#concept/debt-cancellation) - connecting protection to outstanding liabilities",
+                        "[Circle Of Life](#concept/circle-of-life) - opening the bigger financial-planning conversation",
+                        "[L.I.F.E - Four Needs](#concept/life-four-needs) - finding the client's biggest planning gap"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🧮 Useful Case Examples",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Young single professional starting Hibah protection",
+                        "Married breadwinner with spouse",
+                        "Parent with young children",
+                        "Existing client with insufficient death benefit",
+                        "Client requiring higher protection on a limited budget"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "💬 Conversation Practice Ideas",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Family responsibility conversation",
+                        "Hibah opening conversation",
+                        "Existing-coverage review",
+                        "Protection-gap fact finding",
+                        "Referral conversation"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "Continue Learning",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) - practise Father's Concept, Debt Cancellation and L.I.F.E.",
+              "[Objection Handling](#module/objection-handling) - practise budget, existing-coverage and decision objections.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) - practise opening family-protection conversations and following up."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common Objections"
+      },
+      {
+        "type": "quote",
+        "text": "**Use these as conversation guides, not scripts to memorise word-for-word.**"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "\"RM250,000 / RM500,000 sounds like a lot.\"",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Instead of debating whether the number is large, convert it into responsibilities."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "*\"It sounds like a large amount as one number. But if that RM500,000 has to replace income, settle part of a home loan, pay for children's education and support the family for several years, suddenly it has quite a lot of jobs to do.\"*"
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "\"I already have Takaful.\"",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Treat this as an invitation to review rather than replace."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "*\"That's actually good. Then the question isn't whether you have Takaful; it's whether the amount you already have still matches your responsibilities today.\"*"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "\"I need to think about it.\"",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Find out what actually requires consideration."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "*\"Of course. Before you go, can I ask what part you'd mainly like to think about: the amount of protection, the monthly commitment, or whether you need this at all? That way I know whether I've explained it properly.\"*"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-chinta",
+    "notionId": "3bf58ebd-2891-80c6-87c3-c028a0e24604",
+    "slug": "igreat-chinta",
+    "name": "i-Great Chinta",
+    "segment": "Hibah",
+    "image": "./assets/notion/product-chinta.png",
+    "summary": "Protection-first Hibah plan for clients who want a large Basic Sum Covered for Death and TPD, featuring RM5,000 Compassionate Benefit, 5%/8% Loyalty Benefit and +100% Hajj/Umrah benefit.",
+    "youtubeId": "gLYprduNuWA",
+    "downloads": [
+      {
+        "label": "i-Great Chinta Training Slides",
+        "url": "https://drive.google.com/file/d/1S_1esphw6ZyYP2-gZ374jZ-YUSIw5ZWf/view?usp=drive_link",
+        "note": "Use for product learning, rider explanations and internal revision."
+      },
+      {
+        "label": "Product Disclosure Sheet (PDS)",
+        "url": "https://drive.google.com/file/d/1q-1x0jbBdnAKrZI7uqpNjrYB16j0vwlO/view?usp=sharing",
+        "note": "Use when checking current product terms, benefits, exclusions, charges and rider details."
+      },
+      {
+        "label": "Product Brochure",
+        "url": "https://drive.google.com/file/d/1bncWWEvNqf9-ilK37q_w5O0NnDQ1St3B/view?usp=sharing",
+        "note": "Use for a simplified overview of the product benefits and examples."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "i-Great Chinta at a glance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Chinta is a Hibah mainly for clients who want a **large amount of family protection**, especially when the priority is leaving substantial money behind if they die or become totally and permanently disabled."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Quick Specs"
+      },
+      {
+        "type": "table",
+        "headers": ["Spec", "Details"],
+        "rows": [
+          ["**Core Purpose**", "Protection-first Takaful plan providing a large Basic Sum Covered for Death and Total & Permanent Disability (TPD)."],
+          ["**Min Sum Covered / Terms**", "Coverage terms: **10 years, 20 years, or up to age 60, 70 or 80** (Auto-Extension up to age 100 for eligible age-based terms; not for fixed 10/20-year terms). TPD up to age 70 next birthday (overall TPD limit of **RM8 million** across relevant GETB certificates)."],
+          ["**Payment Terms**", "**5 years, 10 years, 20 years, or Full Pay** (availability depends on coverage term and entry age)."],
+          ["**Key Built-In Benefits**", "Death & TPD (higher of Basic Sum Covered or Cash Value in PIA, plus i-Saver if attached); **RM5,000 Compassionate Benefit**; **+100% BSC** non-accidental Hajj/Umrah Death Benefit; **Loyalty Benefit** every 5th certificate year (5% below RM1M BSC; 8% for RM1M and above); Maturity Benefit (remaining PIA + i-Saver)."],
+          ["**Optional Riders**", "**i-Additional Lifetime Critical Illness Term Rider** (incl. child CI ages 1 to 18 next birthday), **i-Provider Critical Illness Term Rider**, **i-Contributor Protection Plus Term Rider**, **i-Saver Rider** (Dana i-Makmur, Dana i-Mekar, Dana i-Majmuk, Dana i-Ekuiti Global)."]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "What Chinta is",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Great Chinta is a **protection-first Takaful plan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Its core purpose is not medical bills or short-term savings. The main job is to provide a **large Basic Sum Covered** for death and Total & Permanent Disability."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The client can choose different payment and coverage periods, and can also add optional riders for:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Critical illness",
+                    "Contribution protection",
+                    "Savings/investment through i-Saver"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The basic plan itself also builds value in the Participant's Individual Account (PIA), while i-Saver (if added) goes into a separate Participant's Unit Account."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Best For",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Consider Chinta for clients who:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Want **high family / Hibah protection**",
+                    "Have a spouse, children or parents financially dependent on them",
+                    "Have large financial responsibilities such as housing loans or family expenses",
+                    "Want to leave a substantial lump sum for loved ones",
+                    "Want a high protection amount rather than prioritising medical benefits",
+                    "Prefer the option to finish contributions earlier while keeping protection longer",
+                    "Want optional Critical Illness protection added to the same plan",
+                    "Want an optional savings/investment portion without making savings the main purpose of the plan"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Typical Prospect"
+                },
+                {
+                  "type": "quote",
+                  "text": "Married, has children, earns well, has commitments and says: \"If something happens to me, I want my family to have enough money to continue their life.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "**Tip:** Sections marked with ▶ can be clicked or expanded for more details, sales explanations and agent tips."
+      },
+      {
+        "type": "callout",
+        "icon": "🛡️",
+        "color": "blue",
+        "title": "Key Benefits & Features",
+        "blocks": [
+          {
+            "type": "columns",
+            "items": [
+              [
+                {
+                  "type": "toggle",
+                  "title": "❤️ High Death Protection",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Upon death, the benefit is generally the **higher of**:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Basic Sum Covered; or",
+                        "Cash Value in the Participant's Individual Account"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Plus** the value in the i-Saver account, if applicable."
+                    },
+                    {
+                      "type": "heading",
+                      "level": 3,
+                      "text": "Simple Agent Example"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "If the client has **RM800,000 Basic Sum Covered** and the PIA is still below RM800,000, the death benefit is structured to provide the applicable amount up to the Basic Sum Covered, plus any i-Saver account value if attached."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "For actual quotation explanations, always refer to the Benefit Illustration and certificate terms."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "♿ Total & Permanent Disability Protection",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "TPD protection is available while the certificate is in force, up until the applicable certificate anniversary when the Person Covered reaches age 70 next birthday."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The benefit is generally the **higher of**:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Basic Sum Covered; or",
+                        "Cash Value in PIA"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Plus** any i-Saver account value."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "An overall TPD limit of **RM8 million** applies per Person Covered across the relevant GETB certificates described in the product document."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🕋 Additional Hajj / Umrah Death Benefit",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "If the Person Covered passes away from a qualifying **non-accidental cause while performing Hajj or Umrah**, an additional **100% of the Basic Sum Covered** is payable on top of the normal Death Benefit."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Agent takeaway:** This can be relevant in legacy conversations with Muslim clients, but it should remain an additional feature rather than the main reason for recommending Chinta."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "❤️ Critical Illness Protection: Optional Rider",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "The **i-Additional Lifetime Critical Illness Term Rider** provides a payout upon diagnosis of covered critical illnesses. It also includes additional child critical illness coverage for eligible Persons Covered between ages 1 and 18 next birthday."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Agent takeaway:** Hibah solves the financial impact of death; CI protection can help address the financial impact of surviving a serious illness."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🔄 Auto-Extension of Coverage",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "For eligible age-based coverage terms, the plan can automatically extend:"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Age 60 -> Age 70 -> Age 80 -> Age 100** or **Age 70 -> Age 80 -> Age 100** or **Age 80 -> Age 100**, depending on the original expiry age."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Additional contribution will be required during the extended coverage period."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Auto-extension is **not applicable to the fixed 10-year and 20-year coverage terms**."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🏁 Maturity Benefit",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "If the certificate reaches maturity, the client receives:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Any remaining amount in the Participant's Individual Account",
+                        "Plus any value in the i-Saver account, if attached"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Do not position Chinta primarily as a maturity or investment product. Its main purpose is **protection**."
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "toggle",
+                  "title": "⏳ Flexible Contribution & Coverage Terms",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Available contribution payment terms include:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "5 years",
+                        "10 years",
+                        "20 years",
+                        "Full Pay"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Coverage can be structured for:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "10 years",
+                        "20 years",
+                        "Up to age 60",
+                        "Up to age 70",
+                        "Up to age 80"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Not every payment-term combination is available for every coverage term or entry age."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🩺 Optional Critical Illness Rider",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Chinta allows the attachment of **i-Additional Lifetime Critical Illness Term Rider**. This provides separate Critical Illness protection subject to the rider's terms."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Agents should not describe CI as automatically included in Chinta. It is an **optional rider**."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "💵 RM5,000 Compassionate Benefit",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Upon death due to any cause, a **RM5,000 Compassionate Benefit** per certificate may be paid to an immediate family member."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The product document states that this can be processed upon submission of satisfactory death evidence without waiting for the full death claim to be completed."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Important:** Payment of the Compassionate Benefit does **not automatically mean the full Death Benefit has been approved**."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🎁 Loyalty Benefit",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "At the end of every **5th certificate year**, an eligible Loyalty Benefit may be credited into the PIA if:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "The certificate is still in force",
+                        "Contributions are paid up to date"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The benefit depends on the Basic Sum Covered:"
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Basic Sum Covered", "Loyalty Benefit"],
+                      "rows": [
+                        ["Below RM1 million", "**5% of Annualised Basic Contribution**"],
+                        ["RM1 million and above", "**8% of Annualised Basic Contribution**"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The Loyalty Benefit is paid from the Takaful Operator's Fund as Hibah."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "If an eligible Loyalty Benefit is missed because contributions were not up to date, that missed benefit is not later back-paid."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🛡️ Optional Contribution Protection",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Available protection riders include:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "i-Provider Critical Illness Term Rider",
+                        "i-Contributor Protection Plus Term Rider"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "These can help protect future contributions when specified covered events happen, subject to each rider's conditions."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "💰 Optional i-Saver Rider",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Clients who want an additional savings/investment element can add the **i-Saver Rider**. The i-Saver contribution is invested into the Participant's Unit Account using available Shariah-compliant funds."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The product document lists funds including:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Dana i-Makmur",
+                        "Dana i-Mekar",
+                        "Dana i-Majmuk",
+                        "Dana i-Ekuiti Global"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Investment returns are **not guaranteed** and depend on fund performance."
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How To Position Chinta"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Core Idea",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "**Start With the Family, Not the Product.**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Don't open with: \"Chinta gives you RM800,000 coverage.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Instead ask: **\"If your income stopped permanently tomorrow, how much money would your family actually need?\"**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Then work backwards through family expenses, housing, education, parents' support, existing savings and existing Takaful. **Show the protection gap before showing the product.**"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "👨‍👩‍👧",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "For a Married Parent",
+                  "blocks": [
+                    {
+                      "type": "quote",
+                      "text": "\"The question isn't really whether your family gets money if you're gone. The bigger question is how long that money can keep their life going.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Example: Family expenses = RM6,000/month. RM800,000 divided by RM6,000 is approximately **133 months**, before debts, education and other expenses. That's roughly **11 years of today's expenses**."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🏠",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "For a Client With Large Loans",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Don't position the entire coverage only around settling debt."
+                    },
+                    {
+                      "type": "quote",
+                      "text": "\"Paying off the house is one part. But your family still needs groceries, school fees, transport and everyday income after the loan disappears.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Think: **Liabilities + Future Family Income Needs.**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🌙",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "For a Muslim Client Interested in Hibah",
+                  "blocks": [
+                    {
+                      "type": "quote",
+                      "text": "\"The purpose is to create money specifically for the people you want to protect if you're no longer here.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Then explain nomination/Hibah separately and properly. Do not make blanket promises such as \"This automatically bypasses everything.\" Nomination and Hibah treatment must follow the applicable structure and certificate documentation."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "💰",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Client Wants RM1 Million Protection",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Don't react with: \"Wah, RM1 million very high.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ask: **\"What do you want that RM1 million to accomplish?\"**"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "It might represent RM300k housing debt + RM400k income replacement + RM200k education + RM100k family reserve. Now the recommendation has a reason."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🗣️",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "toggle",
+            "title": "Simple Client Explanation",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "\"Chinta is mainly a high-protection Takaful plan."
+              },
+              {
+                "type": "paragraph",
+                "text": "So instead of focusing on hospital bills, we're focusing on the money your family would need if you passed away or became permanently disabled."
+              },
+              {
+                "type": "paragraph",
+                "text": "The starting protection is already quite high, and we can structure how long you want to contribute and how long you want the protection."
+              },
+              {
+                "type": "paragraph",
+                "text": "If you want, we can also attach Critical Illness protection or an extra savings portion, but the main job of Chinta is family protection.\""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Sales Tools"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🧰",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "🧩 Recommended Concepts",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "[Father's Concept](#concept/fathers-concept) - understanding the value of a breadwinner's income",
+                        "[Debt Cancellation](#concept/debt-cancellation) - connecting protection to debts and liabilities",
+                        "[Circle Of Life](#concept/circle-of-life) - seeing the client's full financial life before choosing a solution",
+                        "[L.I.F.E - Four Needs](#concept/life-four-needs) - identifying which planning need deserves attention first"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🧮 Useful Case Examples",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Young single professional starting Hibah protection",
+                        "Married breadwinner with spouse",
+                        "Parent with young children",
+                        "Existing client with insufficient death benefit",
+                        "Client requiring higher protection on a limited budget"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "💬 Conversation Practice Ideas",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Family responsibility conversation",
+                        "Hibah opening conversation",
+                        "Existing-coverage review",
+                        "Protection-gap fact finding",
+                        "Referral conversation"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "Continue Learning",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) - practise Father's Concept, Debt Cancellation and L.I.F.E.",
+              "[Objection Handling](#module/objection-handling) - practise budget, existing-coverage and decision objections.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) - practise natural family-protection conversations and follow-up."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common Objections"
+      },
+      {
+        "type": "quote",
+        "text": "**Use these as conversation guides, not scripts to memorise word-for-word.**"
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"RM800,000 is too much. I don't need that much.\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may actually mean:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"The number sounds massive because I've never calculated my family's actual need.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"It definitely sounds big as one lump sum. Let's not decide from the number first. Let's see what the money actually needs to cover.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then calculate: **Debt + family expenses + children's needs - existing assets/coverage**"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"If your income disappeared, how many years would you want your family to be financially okay?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Avoid saying:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Your family needs at least RM1 million.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Don't invent needs."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Why should I pay for so much death coverage?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may mean:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"I don't personally benefit from this money.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"That's true: the death benefit isn't really for you. It's replacing the financial role you currently play for the people depending on you.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Who would feel the biggest financial impact if your income suddenly disappeared?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"I already have RM200,000 Hibah.\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Good, so we don't start from zero. The next question is whether RM200,000 is enough for what you want it to do.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"What did you originally intend that RM200,000 to cover: debt, family income, education, or just general protection?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then calculate the remaining gap."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Can I get my money back?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may mean:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"I don't want all my contributions to disappear if nothing happens.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"There can be value in the Participant's Individual Account, and if you attach i-Saver there can also be investment account value. At maturity, applicable remaining values are payable. But I wouldn't recommend Chinta if your main goal is investment returns; its main job is high protection.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Is your bigger priority growing money, or creating a large protection amount for your family?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Why not just invest the money myself?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"You absolutely can invest. The difference is timing. Investments build gradually. Protection creates a much larger amount immediately once the certificate is in force and the claim is eligible.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Example: Someone may not have RM800,000 invested today. But they can potentially establish RM800,000 of Takaful protection today, subject to underwriting and acceptance."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Avoid saying:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Takaful is better than investing.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "They're solving different problems."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-mega-plus",
+    "notionId": "3bf58ebd-2891-80d9-af3f-e6fad6b2bca3",
+    "slug": "igreat-mega-plus",
+    "name": "i-Great Mega Plus",
+    "segment": "Hibah",
+    "image": "./assets/notion/product-mega-plus.png",
+    "summary": "Investment-linked Takaful plan where the client's account value is invested in Shariah-compliant funds, combining family protection (up to 300% accidental death) with long-term investment-linked value.",
+    "youtubeId": "",
+    "downloads": [
+      {
+        "label": "i-Great Mega Plus Training Slides",
+        "url": "https://drive.google.com/file/d/16MtwBuTu9lzg17tLdU6Aei2YW8VI5IHG/view?usp=sharing",
+        "note": "Use for product learning, rider explanations and internal revision."
+      },
+      {
+        "label": "Product Disclosure Sheet (PDS)",
+        "url": "https://www.greateasterntakaful.com/content/dam/corp-site/takaful/geltk/i-great-mega-plus/getb-mktg-pd-i-great-mega-plus-pds.pdf",
+        "note": "Use when checking current product terms, benefits, exclusions, charges and rider details."
+      },
+      {
+        "label": "Product Brochure",
+        "url": "https://drive.google.com/file/d/1Wjs7iW-u0E-QWVcd-mMr2u5VE4Z3Oa5B/view?usp=drive_link",
+        "note": "Use for a simplified overview of the product benefits and examples."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "i-Great Mega Plus at a glance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Mega Plus is a protection plan where the client's account value is directly invested in Shariah-compliant funds, so they can have family protection while also building investment-linked value over the long term."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "📚",
+        "color": "yellow",
+        "title": "How to Study This Plan",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**There isn't a dedicated Mega Plus training video embedded here yet.** For now, use the Mega Plus training slides above as your main lesson. Focus first on the simple idea: **protection + investment-linked account**, then come back to the detailed benefits, charges and fund mechanics when you need them."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Quick Specs"
+      },
+      {
+        "type": "table",
+        "headers": ["Spec", "Details"],
+        "rows": [
+          ["**Core Purpose**", "Investment-linked Takaful (ILP) combining family protection (Death & TPD) with Shariah-compliant PUA fund growth."],
+          ["**Min Sum Covered / Terms**", "Death & TPD = higher of Basic Sum Covered or Total Account Value in PUA. TPD available before age **70 next birthday** (overall TPD limit of **RM8 million** across relevant individual and credit-related certificates)."],
+          ["**Payment Terms**", "**5-Pay, 10-Pay, 20-Pay and Full-Pay** options. Contribution increase flexibility (min **RM20** monthly / **RM60** quarterly / **RM120** half-yearly / **RM240** annually)."],
+          ["**Key Built-In Benefits**", "Accidental Death Benefit before age 70 (**100%** in Malaysia, **200%** specified public conveyance in Malaysia, **300%** outside Malaysia); **RM5,000** Compassionate Benefit; **5%** Loyalty Benefit every 5th cert year during payment term (no partial surrender); **1% BSC** Maturity Booster; **No Lapse Facility (first 6 years)**."],
+          ["**Optional Riders**", "**i-Critical Illness Benefit Rider**, **i-Provider on DD Rider**, **i-Contributor Benefit Plus Rider**."]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "What Mega Plus is",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Great Mega Plus is an **investment-linked Takaful plan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The client pays contributions into the plan, and after applicable upfront charges, the allocated amount goes into the **Participant's Unit Account (PUA)**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The PUA is invested into the client's selected Shariah-compliant fund or combination of funds. This means the account value can:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Increase when investments perform well",
+                    "Decrease when investments perform poorly",
+                    "Be reduced by applicable Tabarru', service charges and other plan charges"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "At the same time, the plan provides Death and TPD protection based on the Basic Sum Covered. So the easiest way to understand Mega Plus is:"
+                },
+                {
+                  "type": "quote",
+                  "text": "**Protection + investment account in one plan.**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "But agents must remember that it is **not a pure investment product**. Part of the plan's purpose and cost is providing Takaful protection."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Best For",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Consider Mega Plus for clients who:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Want both **family protection and investment exposure**",
+                    "Are comfortable with investment values going up and down",
+                    "Want access to different Shariah-compliant funds",
+                    "Want a long-term financial plan rather than guaranteed savings",
+                    "Want flexibility to increase contributions later",
+                    "May want to top up their investment account",
+                    "Want optional Critical Illness protection",
+                    "Understand that withdrawals can affect future protection and sustainability",
+                    "Are willing to review the plan periodically instead of treating it as \"buy and forget\""
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Typical Prospect"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"I want protection for my family, but if I'm going to commit money for 20 or 30 years, I also want part of it invested.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Mega Plus may be worth considering."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "**Tip:** Sections marked with ▶ can be clicked or expanded for more details, sales explanations and agent tips."
+      },
+      {
+        "type": "callout",
+        "icon": "🛡️",
+        "color": "blue",
+        "title": "Key Benefits & Features",
+        "blocks": [
+          {
+            "type": "columns",
+            "items": [
+              [
+                {
+                  "type": "toggle",
+                  "title": "❤️ Death Protection",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Upon death, the benefit is the **higher of**:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Basic Sum Covered; or",
+                        "Total Account Value in the Participant's Unit Account"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "If the PUA is below the Basic Sum Covered, the applicable Sum-at-Risk plus the PUA provides the benefit up to the relevant Basic Sum Covered. If the PUA has grown above the Basic Sum Covered, the PUA value becomes the applicable payout."
+                    },
+                    {
+                      "type": "heading",
+                      "level": 3,
+                      "text": "Simple Example"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Basic Sum Covered: **RM500,000** | PUA value: **RM80,000**. The protection mechanism provides the applicable difference between the Basic Sum Covered and PUA, together with the PUA value. If one day the PUA grows beyond RM500,000, the higher PUA value would apply under the benefit formula."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "For actual cases, show the client the current Benefit Illustration rather than relying only on simplified examples."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "♿ Total & Permanent Disability Protection",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "TPD protection is available before the applicable certificate anniversary when the Person Covered reaches **age 70 next birthday**."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The benefit is generally the higher of:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Basic Sum Covered; or",
+                        "Total Account Value in the PUA"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "An overall TPD limit of **RM8 million** applies per Person Covered across the relevant individual and credit-related certificates."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Large TPD Sum-at-Risk amounts may be paid according to the instalment rules stated in the certificate."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🚗 Accidental Death Benefit",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "If accidental death occurs before the applicable certificate anniversary when the Person Covered reaches age 70 next birthday, an additional percentage of Basic Sum Covered may be payable."
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Accident Situation", "Additional Benefit"],
+                      "rows": [
+                        ["Accident in Malaysia", "**100% of BSC**"],
+                        ["Specified accident in Malaysia, such as eligible public conveyance events", "**200% of BSC**"],
+                        ["Accident outside Malaysia", "**300% of BSC**"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "This is payable **on top of the normal Death Benefit**, subject to the plan terms and exclusions."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🎁 Loyalty Benefit",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "At the end of every **5th certificate year during the contribution payment term**, an eligible Loyalty Benefit may be credited into the PUA."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The amount is **5% of the applicable annual Basic Contribution** for the 5-Pay, 10-Pay, 20-Pay and Full-Pay options."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "To qualify:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Contributions must be paid up to date",
+                        "No partial surrender must have been performed during the preceding 5 years"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "If the Basic Contribution has changed, the calculation is based on the applicable lower amount described in the product rules."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🏁 Maturity Booster",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "At maturity, an eligible **Maturity Booster equal to 1% of the applicable Basic Sum Covered** is payable from the Takaful Operator's Fund as Hibah."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "This applies to the contribution-payment terms listed in the internal document and is subject to contributions being paid on time and up to date."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The benefit is calculated based on the lower of the initial Basic Sum Covered or latest Current Basic Sum Covered."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "💰 Maturity Benefit",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "At maturity, the client receives:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "The applicable **Maturity Booster**",
+                        "Plus the **Total Account Value in the PUA**, if any"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The PUA amount depends on the Net Asset Value of the investment units at the applicable valuation date."
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "toggle",
+                  "title": "💵 RM5,000 Compassionate Benefit",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Upon death due to any cause, an additional **RM5,000 per certificate** may be paid to an immediate family member."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The product document states that this can be processed upon satisfactory proof of death without waiting for completion of the full Death Benefit claim."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Payment of the Compassionate Benefit does **not automatically confirm approval of the main Death Benefit**."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "📈 Investment-Linked Account",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Mega Plus uses a Participant's Unit Account. The Total Account Value changes according to:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Contributions allocated into the account",
+                        "Investment performance",
+                        "Tabarru'",
+                        "Service charges",
+                        "Fund management charges",
+                        "Withdrawals",
+                        "Other applicable charges"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The product document specifically states that the Total Account Value varies based on actual unit-fund performance. So:"
+                    },
+                    {
+                      "type": "quote",
+                      "text": "**Do not promise a fixed investment return.**"
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "📊 Shariah-Compliant Fund Choices",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Mega Plus offers access to professionally managed Shariah-compliant funds."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Exact current fund availability should be checked against the latest proposal system / PDS before presenting to clients.**"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The product structure is designed so the client can select fund allocation according to their investment preference and risk tolerance."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "➕ Contribution Flexibility",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "During the contribution payment term, the client may increase the Basic Contribution subject to applicable rules. Minimum increases shown in the internal product document include:"
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Payment Mode", "Minimum Increase"],
+                      "rows": [
+                        ["Monthly", "RM20"],
+                        ["Quarterly", "RM60"],
+                        ["Half-Yearly", "RM120"],
+                        ["Annually", "RM240"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Any increase remains subject to sustainability rules and may affect the Basic Sum Covered depending on the client's request and underwriting requirements."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🩺 Optional Riders",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "The internal product document lists attachable riders including:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "**i-Critical Illness Benefit Rider**",
+                        "**i-Provider on DD Rider**",
+                        "**i-Contributor Benefit Plus Rider**"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "These allow the basic plan to be expanded with Critical Illness and contribution-protection features. Do not tell clients Critical Illness is automatically included in Mega Plus. It requires an applicable rider."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🛡️ No Lapse Facility (First 6 Years)",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Mega Plus includes a **No Lapse Facility for the first 6 certificate years**, subject to important conditions."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The certificate may continue even if its Total Account Value becomes zero or negative during this period, provided conditions such as:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Contributions being paid up to date and within the Grace Period",
+                        "No partial surrender being made"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "are satisfied. From the **7th certificate year onward**, insufficient account value can cause the certificate to lapse."
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How To Position Mega Plus"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Core Idea",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "**Don't Sell It as an Investment Fund.**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Don't say: \"Mega Plus is an investment plan.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Say: **\"This is mainly a protection plan that also invests part of the contribution into Shariah-compliant funds.\"**"
+          },
+          {
+            "type": "paragraph",
+            "text": "That one sentence sets the right expectation from the start."
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🛡️",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "For Someone Who Wants Protection + Growth",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Ask: \"Do you want the plan mainly to protect your family, or do you also want part of your long-term contribution exposed to investment growth?\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "If they say both: **\"That's where Mega Plus becomes interesting. You still establish protection today, while part of the plan builds investment-linked value over time.\"**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "📊",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "For a Client Already Investing",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Don't attack their existing investments."
+                    },
+                    {
+                      "type": "quote",
+                      "text": "\"Keep your investment portfolio if it's doing the job you want. Mega Plus solves a slightly different problem because it combines investment value with an immediate protection amount.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Then ask whether their accumulated investments would already be enough for the family if something happened this year. This separates **money accumulated gradually** from **protection created immediately**."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🌱",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "For Younger Clients",
+                  "blocks": [
+                    {
+                      "type": "quote",
+                      "text": "\"Since you're starting early, the investment account potentially has decades to grow, while you establish your protection from the beginning.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Always add: **\"Investment value isn't guaranteed, so we'll still review the fund performance and sustainability over time.\"**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "For a Client Focused Only on Returns",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Ask: \"If protection wasn't included at all, would you still want this product?\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "If they only want the highest investment return, Mega Plus may not be the right recommendation. **Do not force an ILP onto someone whose only goal is pure investment performance.**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🗣️",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "toggle",
+            "title": "Simple Client Explanation",
+            "blocks": [
+              {
+                "type": "quote",
+                "text": "\"Mega Plus combines Takaful protection and investment in one plan. Part of your contribution goes into an investment-linked account, so the value can grow or fall depending on how the selected funds perform. At the same time, you have a Basic Sum Covered for death and permanent disability. So you're not waiting 20 years to accumulate all the protection yourself: the protection starts based on the certificate, while the investment account builds alongside it. Just remember, the investment value isn't guaranteed and the account also pays for the plan's charges over time.\""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Sales Tools"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🧰",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "🧩 Recommended Concepts",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "[L.I.F.E - Four Needs](#concept/life-four-needs) - balancing protection, income and future goals",
+                        "[Circle Of Life](#concept/circle-of-life) - opening the broader planning conversation",
+                        "[Roots & Trees](#concept/roots-and-trees) - connecting long-term assets to retirement income",
+                        "[Education Funding](#concept/education-funding) - using long-term accumulation for education planning"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🧮 Useful Case Examples",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Young professional who wants family protection plus investment exposure",
+                        "Parent building long-term value while keeping death / TPD protection",
+                        "Client comfortable with market fluctuations and periodic plan reviews",
+                        "Existing investor who also wants Takaful protection in the same long-term plan",
+                        "Client who values contribution flexibility and future top-ups"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "💬 Conversation Practice Ideas",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "\"Is this an investment or a protection plan?\"",
+                        "\"What happens if the investment performs badly?\"",
+                        "\"Can I stop paying and let the account value continue the plan?\"",
+                        "Protection + growth fact finding",
+                        "Long-term affordability review"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "Continue Learning",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) - practise L.I.F.E., Circle of Life, Roots & Trees and Education Funding.",
+              "[Objection Handling](#module/objection-handling) - practise value, affordability and comparison objections.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) - practise natural long-term planning conversations and follow-up."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common Objections"
+      },
+      {
+        "type": "quote",
+        "text": "**Use these as conversation guides, not scripts to memorise word-for-word.**"
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"What return will I get?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may actually mean:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"Is this investment worth it?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"There's no fixed return I can promise because the account value depends on actual fund performance. What I can show you is the Benefit Illustration and how the different funds work.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Are you looking mainly for investment growth, or are you looking for growth together with family protection?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Avoid saying:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Usually you'll get around X%.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Past or illustrated returns are not guaranteed future returns."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Why don't I just buy unit trust?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"You can. A unit trust is mainly an investment. Mega Plus combines investment with a Takaful protection amount, so they're solving different jobs.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"If something happened to you before your investments had time to grow, how much protection would your family need immediately?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Can I withdraw the money?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"There are withdrawal features, but withdrawing money can reduce the account value and may also affect your Basic Sum Covered or how sustainable the certificate is.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Are you planning to use this money regularly, or is it meant for a long-term goal?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Avoid saying:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Yes, it's fully flexible.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Flexible doesn't mean consequence-free. The internal document states that partial surrender can automatically reduce the Basic Sum Covered in certain situations."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Can the investment value go down?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Yes. It's investment-linked, so the value can go up or down. That's why the fund selection needs to match how much investment risk you're comfortable taking.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"If your account dropped temporarily during a bad market year, would you panic and withdraw, or are you comfortable holding long-term?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "That answer matters before choosing a fund."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"If I stop paying, will the plan just continue from the investment?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Possibly for some time if there's enough account value to cover the charges, but it isn't something I'd recommend planning around. Once the account can't support the charges, the certificate can eventually lapse.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Would this monthly contribution still be manageable during a bad financial month?\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-majestik",
+    "notionId": "3bf58ebd-2891-80dd-a0ac-f82549b43956",
+    "slug": "igreat-majestik",
+    "name": "i-Great Majestik",
+    "segment": "Savings",
+    "image": "./assets/notion/product-majestik.png",
+    "summary": "Traditional Savings Hybrid Guaranteed Issuance Offer (GIO) Takaful plan for disciplined future goals, featuring Early Enhancer Bonus, yearly Investment Boosters and up to 400% Maturity Booster.",
+    "youtubeId": "AeOHtwp8PYs",
+    "downloads": [
+      {
+        "label": "i-Great Majestik Slides",
+        "url": "https://drive.google.com/file/d/1wK89kX504Ow1fQekYBOAWtr9Ns_VDCJ6/view?usp=sharing",
+        "note": "Use for product learning, rider explanations and internal revision."
+      },
+      {
+        "label": "Product Disclosure Sheet (PDS)",
+        "url": "https://drive.google.com/file/d/1nnMkTP6R1dpTGveJtXG4U4dLv91o58Wb/view?usp=sharing",
+        "note": "Use when checking current product terms, benefits, exclusions, charges and rider details."
+      },
+      {
+        "label": "Product Brochure",
+        "url": "https://drive.google.com/file/d/1paine8DCSRTV3i5ewm7x6iny_fgk_5Nr/view?usp=sharing",
+        "note": "Use for a simplified overview of the product benefits and examples."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "i-Great Majestik at a glance",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Majestik is a Traditional Savings Hybrid Takaful plan. Majestik is for someone who wants to set aside money systematically for a future goal, while having Takaful protection built around the plan."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Quick Specs"
+      },
+      {
+        "type": "table",
+        "headers": ["Spec", "Details"],
+        "rows": [
+          ["**Core Purpose**", "Long-term Traditional Savings Hybrid Takaful plan helping clients save systematically for a future goal with built-in Takaful protection."],
+          ["**Min Sum Covered / Terms**", "Coverage terms of **10, 15, 20, 25 or 30 years**. **Guaranteed Issuance Offer (GIO)** product. TPD available before age 70 next birthday (overall TPD limit **RM2 million**). Additional Accidental Death Benefit before age 50 next birthday."],
+          ["**Payment Terms**", "**3 Pay 10**, **5 Pay 15**, **10 Pay 20**, **10 Pay 25**, and **20 Pay 30**."],
+          ["**Key Built-In Benefits**", "**Early Enhancer Bonus** (5% at end of Yrs 1 & 2 into PIA); yearly **Investment Booster** (5% to 30% into PUA); **Maturity Booster** (80% to 400% of annual Basic Contribution); Death & TPD protection (Prevailing Sum Covered = 105% total Basic Contribution paid minus Investment Booster credited); Additional Accidental Death (100% / 300% before age 50)."],
+          ["**Optional Riders**", "**i-Saver Rider** (adds an investment-linked savings portion into Shariah-compliant funds, value not guaranteed)."]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "What Majestik is",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Great Majestik is mainly a **long-term savings Takaful plan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The client chooses how long they want to contribute and how long they want the plan to run."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Part of the plan builds value in the **Participant's Individual Account (PIA)**. The plan also provides an **Investment Booster**, which is credited into the Participant's Unit Account (PUA) based on the applicable schedule."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Clients can also add an optional **i-Saver Rider** if they want to allocate additional money into professionally managed Shariah-compliant investment funds."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "The important thing for agents to understand is:"
+                },
+                {
+                  "type": "quote",
+                  "text": "Majestik is **not just an investment account** and it is **not primarily a high-Hibah plan**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Its strongest use is helping a client build money systematically toward a future goal while still having protection during the journey."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Best For",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Consider Majestik for clients who:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Want a **forced or disciplined savings plan**",
+                    "Have difficulty consistently saving money themselves",
+                    "Are planning for retirement",
+                    "Want to build a future lump sum",
+                    "Want to create an education fund",
+                    "Want to build a legacy fund",
+                    "Prefer contributing for a fixed period instead of indefinitely",
+                    "Want some protection while saving",
+                    "Like the idea of bonuses for maintaining the plan consistently",
+                    "May have difficulty qualifying for fully underwritten protection products"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Typical Prospect"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"I earn okay, but somehow every month the money disappears. I want something that forces me to save for the next 10-20 years.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "**Tip:** Sections marked with ▶ can be clicked or expanded for more details, sales explanations and agent tips."
+      },
+      {
+        "type": "callout",
+        "icon": "🛡️",
+        "color": "blue",
+        "title": "Key Benefits & Features",
+        "blocks": [
+          {
+            "type": "columns",
+            "items": [
+              [
+                {
+                  "type": "toggle",
+                  "title": "💰 Flexible Contribution & Coverage Terms",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "The available combinations include:"
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Contribution Term", "Coverage Term"],
+                      "rows": [
+                        ["**3 years**", "10 years"],
+                        ["**5 years**", "15 years"],
+                        ["**10 years**", "20 years"],
+                        ["**10 years**", "25 years"],
+                        ["**20 years**", "30 years"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "This allows clients to choose between:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Paying more over a shorter period, or",
+                        "Spreading contributions over a longer period"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "📈 Investment Booster",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Starting from the end of the **1st certificate year**, an Investment Booster may be credited every year while the certificate remains eligible. The percentage depends on the certificate year and selected payment/coverage term."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "A simplified view:"
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Certificate Year", "Investment Booster"],
+                      "rows": [
+                        ["Years 1-5", "**5% of annualised Basic Contribution**"],
+                        ["Years 6-10", "**10%**"],
+                        ["Later years", "**20%**"],
+                        ["Years 26-30 for 20Pay30", "**30%**"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The applicable booster is credited into the Participant's Unit Account. The certificate must remain in force and contributions must be paid on time and up to date."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "If a booster is missed because contributions were not up to date, that missed booster is **not later back-paid**."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🎁 Early Enhancer Bonus",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "At the end of certificate years **1 and 2**, an eligible client receives **5% of annualised Basic Contribution** credited into the Participant's Individual Account."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The certificate must be in force and contributions must be paid on time and up to date. If the Early Enhancer Bonus is missed, it will not be retrospectively paid later."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🏁 Maturity Booster",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "If the plan reaches maturity and the required contributions are paid up to date, an additional Maturity Booster is payable."
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Plan", "Maturity Booster"],
+                      "rows": [
+                        ["**3 Pay 10**", "80% of annual Basic Contribution"],
+                        ["**5 Pay 15**", "95%"],
+                        ["**10 Pay 20**", "300%"],
+                        ["**10 Pay 25**", "330%"],
+                        ["**20 Pay 30**", "400%"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "This is payable from the Shareholder Fund, subject to the plan conditions."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "✅ Guaranteed Issuance Offer",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "The product document describes Majestik as a **Guaranteed Issuance Offer (GIO)** product. This can make Majestik worth exploring for clients who may have difficulty obtaining products requiring full medical underwriting."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "However, do not promise that every benefit is available without conditions. Always check the latest application and eligibility rules before making a final recommendation."
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "toggle",
+                  "title": "💵 Maturity Benefit",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "At maturity, the applicable payout consists of:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "**Maturity Booster**",
+                        "Cash Value remaining in the **PIA**",
+                        "Total Account Value remaining in the **PUA**"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "This includes applicable values from the Investment Booster and optional i-Saver Rider."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🛡️ Death Protection",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "If the Person Covered dies before maturity, the payout depends on:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Cause of death",
+                        "Certificate year",
+                        "Prevailing Sum Covered",
+                        "Cash Value in the PIA",
+                        "Total Account Value in the PUA"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "For accidental death, the general benefit structure uses the higher of Prevailing Sum Covered or Cash Value in PIA, plus the applicable PUA value."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The plan defines **Prevailing Sum Covered** as: **105% of total Basic Contribution paid minus Investment Booster credited**, subject to the certificate terms."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "♿ Total & Permanent Disability Protection",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "TPD protection is available before the applicable certificate anniversary when the Person Covered reaches **age 70 next birthday**."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The payout structure generally follows the higher of Prevailing Sum Covered or Cash Value in PIA, plus applicable PUA value."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "An overall TPD limit of **RM2 million** applies per Person Covered across the relevant certificates described in the product document."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🚗 Additional Accidental Death Benefit",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Before the applicable certificate anniversary when the Person Covered reaches age 50 next birthday, additional accidental death benefits may apply. According to the product document:"
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Accidental Death Situation", "Additional Benefit"],
+                      "rows": [
+                        ["Accident in Malaysia", "**100% of Total Payout**"],
+                        ["Public conveyance / specified public-building accident in Malaysia", "**300%**"],
+                        ["Accident outside Malaysia", "**300%**"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "This is payable on top of the applicable basic death benefit, subject to the product terms."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "📊 Optional i-Saver Rider",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Clients who want to put additional money into investment funds may attach the i-Saver Rider. This adds an investment-linked savings portion to the plan."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "The value will depend on actual fund performance and is **not guaranteed**."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Agents should clearly separate **Guaranteed / defined product benefits** from **Investment-linked account values that depend on market performance.**"
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How To Position Majestik"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Core Idea",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "**Start With the Goal.**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Don't start with Investment Booster, Maturity Booster and Early Enhancer Bonus."
+          },
+          {
+            "type": "paragraph",
+            "text": "Start with: **\"What are you trying to make sure you have money for 10, 20 or 30 years from now?\"**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Possible answers include retirement, education, a house, business capital, parents, legacy or simply having money later. Then position Majestik as the **system that helps them get there**."
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💬",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "For Someone Who Cannot Save",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Ask: \"If you tried saving RM300 every month yourself for the last three years, how much of it would honestly still be sitting there today?\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "If the answer is \"Probably nothing,\" explain: **\"That's where something structured helps. You're creating a commitment specifically for future-you instead of hoping there's money left every month.\"**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🌳",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "For Retirement",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Don't call Majestik the client's entire retirement plan."
+                    },
+                    {
+                      "type": "quote",
+                      "text": "\"Think of this as one bucket inside your retirement planning. EPF may be one bucket, investments another, and this becomes a separate disciplined fund you're building for yourself.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "For someone without strong EPF accumulation: **\"You're creating your own additional retirement bucket instead of depending on only one source later.\"**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🎓",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "For Parents",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Don't immediately say: \"This is an education plan.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ask: **\"When your child reaches university age, would you rather start looking for RM50,000 then, or slowly prepare the money now?\"**"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Then structure the term around the child's timeline where appropriate."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "📈",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "For a Client With Existing Investments",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Don't argue that Majestik is better than stocks, ASB or unit trusts."
+                    },
+                    {
+                      "type": "quote",
+                      "text": "\"Your investments are for growth. This can serve a different purpose: disciplined money that you're deliberately setting aside for a specific future date.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Then determine whether that additional structure genuinely adds value."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🗣️",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "toggle",
+            "title": "Simple Client Explanation",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "\"Majestik is basically a savings and protection plan."
+              },
+              {
+                "type": "paragraph",
+                "text": "You choose how long you want to contribute, for example 3, 5, 10 or 20 years, and the plan continues for the selected period."
+              },
+              {
+                "type": "paragraph",
+                "text": "While you're building the money, the plan gives you protection if something happens to you."
+              },
+              {
+                "type": "paragraph",
+                "text": "If you stay consistent, there are benefits added along the way, including yearly Investment Boosters and a Maturity Booster when you finish the plan."
+              },
+              {
+                "type": "paragraph",
+                "text": "So the main reason to take it isn't because you want a medical card or huge Hibah. It's because you want to make sure a certain amount of your money actually reaches your future.\""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Sales Tools"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🧰",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "🧩 Recommended Concepts",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "[Education Funding](#concept/education-funding) - building towards a known education deadline",
+                        "[Roots & Trees](#concept/roots-and-trees) - building retirement roots and future income",
+                        "[Technical Retirement Concept](#concept/technical-retirement) - moving into a more analytical retirement discussion",
+                        "[Circle Of Life](#concept/circle-of-life) - connecting today's saving to the client's bigger financial life"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🧮 Useful Case Examples",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Parent building a future education fund",
+                        "Working adult building an additional retirement bucket",
+                        "Client who struggles to save consistently without structure",
+                        "Client preparing a future lump sum for a known goal",
+                        "Client wanting disciplined long-term saving with protection during the journey"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "💬 Conversation Practice Ideas",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "\"Why should I use Takaful to save?\"",
+                        "\"I can just save this myself.\"",
+                        "Education-goal conversation",
+                        "Retirement-bucket conversation",
+                        "Long-term affordability and commitment review"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "Continue Learning",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) - practise Education Funding, Roots & Trees and Technical Retirement.",
+              "[Objection Handling](#module/objection-handling) - practise value, delay and long-term commitment objections.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) - practise goal-based conversations and follow-up."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common Objections"
+      },
+      {
+        "type": "quote",
+        "text": "**Use these as conversation guides, not scripts to memorise word-for-word.**"
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Why don't I just save the money myself?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may actually mean:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"I don't see why I need a Takaful plan to save.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"You absolutely can. If you're disciplined and you know you won't touch the money, self-saving may work perfectly well. Majestik is more useful for someone who wants structure, protection and a long-term commitment around that money.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"When you've tried saving for long-term goals before, do you normally leave the money untouched?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Avoid saying:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"You won't save unless you take this.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "That's insulting and probably false."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Is the return guaranteed?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may actually mean:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"How much exactly am I getting back?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Some parts of the plan are defined benefits, while the investment-linked account value depends on actual fund performance. So I don't want to tell you everything is guaranteed when it isn't.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then show the actual Benefit Illustration."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Would you like me to separate the guaranteed/defined benefits from the projected investment value so it's easier to see?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"The maturity amount doesn't look very high.\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**What they may actually mean:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"I expected investment-like returns.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"That's fair. Majestik isn't designed purely to maximise investment return. Part of what you're paying for is the Takaful protection and the structure that keeps the plan going toward the goal.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Is your main priority maximum investment growth, or having a structured savings plan with protection attached?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "If their answer is purely maximum return, Majestik may not be the best solution."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Why must I lock my money for so long?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"That's actually part of the trade-off. Long-term plans work because the money is meant for a long-term goal. If you think you'll regularly need access to this money, we should probably reduce the amount or use a more liquid solution.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Follow-up question:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"How much could you comfortably commit without needing this money for normal emergencies?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"What if I suddenly can't afford the contribution?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Natural response:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"That's something we should consider before starting. The plan has rules around missed contributions, and some bonuses can be missed if contributions aren't up to date.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Then explain only the relevant options based on the current certificate terms."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Avoid saying:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Never mind, you can always pay later.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Missed Investment Booster or Early Enhancer Bonus may not be recoverable later."
+          }
+        ]
+      }
+    ]
+  }
+]

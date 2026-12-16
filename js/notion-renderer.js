@@ -71,7 +71,7 @@ function renderBlock(block) {
 
     case "quote":
       return `<blockquote class="notion-quote">${formatInline(block.text)}${
-        block.author ? ` <span class="quote-author">— ${escapeHtml(block.author)}</span>` : ""
+        block.author ? ` <span class="quote-author">- ${escapeHtml(block.author)}</span>` : ""
       }</blockquote>`;
 
     case "list": {

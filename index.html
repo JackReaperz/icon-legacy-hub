@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Icon Legacy — Knowledge Hub &amp; Agent LMS</title>
+  <title>Icon Legacy: Knowledge Hub &amp; Agent LMS</title>
   <meta name="description" content="Icon Legacy Great Eastern Takaful Agency Knowledge Hub &amp; Agent Learning Portal." />
   <script>
     (function () {
@@ -17,6 +17,8 @@
         } else {
           document.documentElement.setAttribute("data-theme", "midnight");
         }
+        var l = localStorage.getItem("il_hub_lang");
+        document.documentElement.setAttribute("lang", l === "bm" ? "ms" : "en");
       } catch (e) {}
     })();
   </script>

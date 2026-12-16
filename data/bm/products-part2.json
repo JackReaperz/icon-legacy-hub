@@ -1,0 +1,3150 @@
+[
+  {
+    "id": "igreat-nova",
+    "notionId": "3b458ebd-2891-8035-b192-c7089dfe100e",
+    "slug": "igreat-nova",
+    "name": "i-Great Nova",
+    "segment": "Hibah",
+    "image": "./assets/notion/product-nova.png",
+    "summary": "Pelan Hibah dan perlindungan keluarga berasaskan perlindungan Kematian dan TPD bermula daripada RM250,000 Basic Sum Covered, dengan rider pilihan untuk perlindungan berganda, penyakit kritikal, kematian akibat kemalangan dan simpanan.",
+    "youtubeId": "EKhFIm6vl7U",
+    "downloads": [
+      {
+        "label": "Slaid Latihan i-Great Nova",
+        "url": "https://drive.google.com/file/d/1gmwbuL1jrb2QQJwRMTPCE08MaWrFUSEV/view?usp=sharing",
+        "note": "Gunakan untuk belajar produk, penerangan rider dan ulang kaji dalaman."
+      },
+      {
+        "label": "Helaian Pendedahan Produk (PDS)",
+        "url": "https://drive.google.com/file/d/1vn9XmtltOyGqIM4pEwx8ZsiO38swMHUr/view?usp=sharing",
+        "note": "Gunakan semasa menyemak terma produk terkini, manfaat, pengecualian, caj dan perincian rider."
+      },
+      {
+        "label": "Risalah Produk (Brochure)",
+        "url": "https://drive.google.com/file/d/1572RLv2mPlQ8lrTR5p6LHIDN8hUEZjDW/view?usp=sharing",
+        "note": "Gunakan untuk gambaran ringkas manfaat produk dan contoh."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "Sekilas Pandang i-Great Nova",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Nova ialah pelan Hibah dan perlindungan keluarga yang dibina di sekitar perlindungan Kematian dan TPD, bermula daripada RM250,000 Basic Sum Covered. Rider pilihan boleh menambah perlindungan yang meningkat, penyakit kritikal, kematian akibat kemalangan dan ciri simpanan."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "📚",
+        "color": "yellow",
+        "title": "Cara Belajar Pelan Ini",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Mulakan dengan video dahulu, kemudian gunakan slaid di bawah apabila anda mahu faham dengan lebih mendalam.** Video memberi anda idea utama dan cara positioning dahulu; slaid dan PDS pula ada apabila anda perlukan perincian produk."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Spesifikasi Ringkas"
+      },
+      {
+        "type": "table",
+        "headers": ["Spesifikasi", "Perincian"],
+        "rows": [
+          ["**Tujuan Utama**", "Perlindungan keluarga, Hibah dan perancangan legasi (Kematian dan Hilang Upaya Kekal dan Menyeluruh / TPD)."],
+          ["**Min Sum Covered / Tempoh**", "Bermula daripada **RM250,000** Basic Sum Covered. Perlindungan boleh dipilih sehingga umur **60, 70 atau 80 tahun**, tertakluk kepada kelayakan dan terma produk (dengan pilihan Auto-Extension selepas umur tamat asal)."],
+          ["**Tempoh Caruman**", "Pilihan **10 tahun, 20 tahun atau bayaran penuh (full-pay)** bergantung kepada tempoh perlindungan yang dipilih."],
+          ["**Manfaat Terbina Utama**", "Perlindungan Kematian & TPD; **RM2,000** Manfaat Ihsan Tambahan (Additional Compassionate Benefit) apabila berlaku kematian; tambahan **+100% Basic Sum Covered** bagi kematian bukan akibat kemalangan yang layak semasa menunaikan **Haji / Umrah**; pilihan Auto-Extension."],
+          ["**Rider Pilihan**", "**i-Protection Booster Rider**, **i-Additional Lifetime Critical Illness Term Rider**, **i-Provider Critical Illness Term Rider**, **i-Accidental Death Benefit Term Rider**, **i-Saver Rider** (95% diperuntukkan ke dalam PUA)."]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Apa Itu Nova",
+              "blocks": [
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**Tujuan utama:** Perlindungan keluarga, Hibah dan perancangan legasi.",
+                    "**Perlindungan teras:** Kematian dan Hilang Upaya Kekal dan Menyeluruh (TPD).",
+                    "**Minimum Basic Sum Covered:** Bermula daripada **RM250,000**.",
+                    "**Pilihan tempoh perlindungan:** Perlindungan boleh dipilih sehingga umur **60, 70 atau 80 tahun**, tertakluk kepada kelayakan dan terma produk.",
+                    "**Pilihan caruman:** Pilihan **10 tahun, 20 tahun atau full-pay** tersedia bergantung kepada tempoh perlindungan yang dipilih.",
+                    "**Manfaat Ihsan Tambahan (Compassionate Benefit):** **RM2,000** dibayar apabila berlaku kematian Orang Yang Dilindungi.",
+                    "**Manfaat Haji / Umrah:** Bagi kematian bukan akibat kemalangan yang layak semasa menunaikan Haji atau Umrah, tambahan **100% daripada Basic Sum Covered** dibayar di atas Manfaat Kematian biasa.",
+                    "**Auto-Extension:** Perlindungan boleh dilanjutkan secara automatik melepasi umur tamat asal mengikut terma yang terpakai, dengan caruman tambahan diperlukan sebaik sahaja lanjutan diaktifkan."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Paling Sesuai Untuk",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Great Nova sangat berguna apabila bercakap dengan:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "**Ibu bapa yang ada anak kecil** dan mahu pastikan ada duit tersedia untuk masa depan keluarga jika sesuatu berlaku kepada mereka.",
+                    "**Pencari nafkah utama (breadwinner)** yang pasangan, anak-anak atau ibu bapanya sangat bergantung kepada pendapatan mereka.",
+                    "**Klien yang perlindungan kematiannya tidak mencukupi** walaupun sudah mempunyai kad perubatan atau sijil Takaful lama.",
+                    "**Pemilik rumah atau individu dengan komitmen kewangan besar** seperti pinjaman perumahan, pembiayaan kereta atau pendidikan anak-anak.",
+                    "**Individu yang mahu tinggalkan Hibah / sokongan kewangan** untuk keluarga tanpa bergantung semata-mata pada simpanan sedia ada.",
+                    "**Dewasa muda bekerja yang tanggungjawab kewangannya dijangka meningkat** apabila berkahwin, membeli rumah, menimang cahaya mata dan gaji meningkat.",
+                    "**Klien yang mahukan pelan perlindungan jangka lebih panjang** dengan fleksibiliti menambah baik pelan melalui rider pilihan."
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "**Tip:** Bahagian bertanda ▶ boleh diklik atau dibuka untuk perincian lanjut, penerangan jualan dan tip ejen."
+      },
+      {
+        "type": "callout",
+        "icon": "🛡️",
+        "color": "blue",
+        "title": "Manfaat & Ciri Utama",
+        "blocks": [
+          {
+            "type": "columns",
+            "items": [
+              [
+                {
+                  "type": "toggle",
+                  "title": "🛡️ Perlindungan Asas Tinggi",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "i-Great Nova bermula daripada **RM250,000 Basic Sum Covered**, membolehkan pelan ini berfungsi sebagai perlindungan pendapatan keluarga dan legasi yang bermakna, bukan sekadar manfaat kematian yang kecil."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Tip ejen:** Mulakan perbualan dengan berapa banyak wang yang keluarga sebenarnya perlukan, bukan sekadar berapa murah caruman bulanan boleh dibuat."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "📈 Perlindungan Yang Boleh Meningkat: i-Protection Booster Rider",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Rider pilihan **i-Protection Booster Rider** menyediakan perlindungan tambahan Kematian atau TPD. Jumlah Perlindungan Rider (Rider Sum Covered) meningkat secara automatik sebanyak **100% daripada Rider Sum Covered asal setiap lima tahun**, sehingga sembilan kali kenaikan sepanjang tempoh rider."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ini membolehkan perlindungan berkembang seiring tanggungjawab klien yang berpotensi meningkat dari semasa ke semasa."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Tip ejen:** Sangat berguna untuk klien muda yang menjangkakan pendapatan, saiz keluarga, komitmen rumah dan kos gaya hidup mereka akan bertambah pada masa depan."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🕋 Manfaat Kematian Tambahan Haji / Umrah",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jika Orang Yang Dilindungi meninggal dunia akibat **punca bukan kemalangan yang layak semasa menunaikan Haji atau Umrah**, tambahan **100% daripada Basic Sum Covered** akan dibayar di atas Manfaat Kematian biasa."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Tip ejen:** Ini relevan dalam perbualan legasi bersama klien Muslim, tetapi ia patut kekal sebagai ciri tambahan dan bukannya sebab utama untuk mengesyorkan Nova."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "❤️ Perlindungan Penyakit Kritikal: Rider Pilihan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "**i-Additional Lifetime Critical Illness Term Rider** menyediakan pembayaran apabila disahkan menghidap penyakit kritikal yang dilindungi. Ia juga merangkumi perlindungan penyakit kritikal kanak-kanak tambahan bagi Orang Yang Dilindungi yang layak berumur antara 1 hingga 18 tahun hari lahir berikutnya."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Tip ejen:** Hibah menyelesaikan kesan kewangan akibat kematian; perlindungan penyakit kritikal (CI) pula membantu menangani kesan kewangan jika terselamat dan hidup dengan penyakit serius."
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "toggle",
+                  "title": "🔄 Perlindungan Caruman: i-Provider Critical Illness Term Rider",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "**i-Provider Critical Illness Term Rider** menyediakan pembayaran caruman masa hadapan untuk pelan asas dan rider terlampir yang layak daripada Dana Tabarru' jika Orang Yang Dilindungi menghidap penyakit kritikal yang dilindungi, tertakluk kepada terma rider."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Tip ejen:** Tujuannya ialah kesinambungan. Penyakit serius tidak sepatutnya menyebabkan perlindungan klien menjadi tidak mampu dibayar tepat pada waktu mereka paling memerlukannya."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🚗 Perlindungan Kematian Akibat Kemalangan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Rider pilihan **i-Accidental Death Benefit Term Rider** menyediakan manfaat tambahan apabila kematian berlaku akibat kemalangan. Bergantung pada keadaan yang layak, manfaat boleh menjadi lebih tinggi bagi kejadian kemalangan tertentu."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Tip ejen:** Berguna untuk klien yang gaya hidup, pekerjaan atau kekerapan perjalanannya menjadikan perlindungan kemalangan tambahan lebih relevan."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "💰 Pilihan Simpanan: i-Saver Rider",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "**i-Saver Rider** ialah rider tambah nilai (top-up) berkaitan pelaburan pilihan untuk tujuan simpanan dan pelaburan. **95% daripada caruman yang dibayar ke dalam rider ini diperuntukkan ke dalam Participant's Unit Account (PUA)**, di mana dana yang tersedia boleh dipilih."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Tip ejen:** Anggap ini sebagai komponen simpanan pilihan. Tujuan utama Nova tetap perlindungan dan Hibah."
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cara Position Nova"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Idea Teras",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "**Nova adalah untuk duit yang keluarga anda masih perlukan jika pendapatan anda tiba-tiba hilang.**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Kebanyakan klien secara semula jadi hanya memikirkan komitmen bulanan sekarang, tetapi kesan kewangan kematian boleh berlarutan bertahun-tahun. Rumah, pendidikan, belanja sara hidup, hutang dan sokongan untuk tanggungan tidak hilang hanya kerana pencari nafkah tiada."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Tukar risiko yang kabur itu kepada satu angka kewangan yang jelas.**"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💬",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Memulakan Perbualan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Daripada buka dengan: *\"Pelan ini bagi anda RM500,000 Hibah.\"*"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Mulakan dengan: *\"Kalau sesuatu berlaku kepada anda esok, berapa lama anda mahu keluarga anda teruskan hidup tanpa perlu terus jual aset, pinjam duit atau ubah gaya hidup mereka?\"*"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Kira tanggungjawab kewangan dahulu, barulah bincang Sum Covered yang diperlukan."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🧮",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Menerangkan Sum Covered",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "**Jangan jual RM250,000, RM500,000 atau RM1 juta sebagai angka yang gah. Jual tempoh masa bernafas (financial breathing room) yang angka itu boleh cipta.**"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Hibah RM500,000 boleh mewakili belanja isi rumah, pembiayaan rumah, pendidikan anak-anak, simpanan kecemasan, sokongan untuk tanggungan yang tinggal, atau gabungan semua tanggungjawab ini."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "📈",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Perlindungan Yang Berkembang Mengikut Hidup",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Seorang dewasa muda bekerja mungkin ada sedikit komitmen hari ini. Lima atau sepuluh tahun kemudian, orang yang sama mungkin sudah ada pasangan, anak-anak, pinjaman rumah, kereta, belanja isi rumah yang lebih tinggi, ibu bapa yang semakin tua serta gaji lebih tinggi yang keluarga harapkan."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Di sinilah **i-Protection Booster Rider** menjadi mudah untuk diterangkan."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Ayat mudah ejen:** *\"Komitmen anda biasanya tak kekal sama selama 20 atau 30 tahun, jadi perlindungan anda pun tak semestinya kekal statik.\"*"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🗣️",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Penerangan Mudah Untuk Klien",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "\"Nova ni pada asasnya pelan perlindungan keluarga dan Hibah. Ideanya ialah cipta satu jumlah tunai sekaligus yang keluarga anda boleh guna kalau pendapatan anda hilang disebabkan kematian atau TPD. Kita kira dulu apa yang keluarga anda betul-betul perlukan, lepas tu baru pilih jumlah perlindungan ikut tanggungjawab tu, bukan main pilih angka besar secara rawak.\""
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Alat Jualan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🧰",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "🧩 Konsep Yang Disyorkan",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "[Father's Concept](#concept/fathers-concept) - memahami nilai pendapatan yang keluarga harapkan",
+                        "[Debt Cancellation](#concept/debt-cancellation) - menghubungkan perlindungan kepada hutang dan liabiliti tertunggak",
+                        "[Circle Of Life](#concept/circle-of-life) - membuka perbualan perancangan kewangan yang lebih luas",
+                        "[L.I.F.E - Four Needs](#concept/life-four-needs) - mencari jurang perancangan terbesar klien"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🧮 Contoh Kes Berguna",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Profesional muda bujang yang mula ambil perlindungan Hibah",
+                        "Pencari nafkah berkahwin bersama pasangan",
+                        "Ibu bapa dengan anak-anak kecil",
+                        "Klien sedia ada dengan manfaat kematian yang tidak mencukupi",
+                        "Klien yang perlukan perlindungan lebih tinggi dengan bajet terhad"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "💬 Idea Latihan Perbualan",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Perbualan tanggungjawab keluarga",
+                        "Perbualan pembukaan Hibah",
+                        "Semakan perlindungan sedia ada",
+                        "Fact finding jurang perlindungan",
+                        "Perbualan minta referral"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "Teruskan Pembelajaran",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) - latih Father's Concept, Debt Cancellation dan L.I.F.E.",
+              "[Objection Handling](#module/objection-handling) - latih bantahan bajet, perlindungan sedia ada dan keputusan.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) - latih memulakan perbualan perlindungan keluarga dan follow-up."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Bantahan Lazim"
+      },
+      {
+        "type": "quote",
+        "text": "**Gunakan ini sebagai panduan perbualan, bukan skrip untuk dihafal bulat-bulat.**"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "\"RM250,000 / RM500,000 bunyi macam banyak sangat.\"",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Daripada berdebat sama ada angka itu besar, tukarkannya kepada tanggungjawab."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "*\"Memang bunyi macam jumlah yang besar bila sebut satu angka. Tapi kalau RM500,000 tu kena ganti pendapatan, langsai sebahagian pinjaman rumah, bayar pendidikan anak-anak dan sara keluarga beberapa tahun, tiba-tiba banyak kerja yang duit tu kena buat.\"*"
+                }
+              ]
+            },
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "\"Saya dah ada Takaful.\"",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Anggap ini sebagai jemputan untuk menyemak semula, bukannya menggantikan terus."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "*\"Bagus tu. Jadi soalannya bukan sama ada anda ada Takaful atau tidak; soalannya ialah sama ada jumlah yang anda ada sekarang masih sepadan dengan tanggungjawab anda hari ini.\"*"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "toggle",
+              "color": "orange",
+              "title": "\"Saya kena fikir dulu.\"",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Kenal pasti bahagian mana yang sebenarnya perlukan pertimbangan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "*\"Boleh, tiada masalah. Sebelum kita tamat, boleh saya tanya bahagian mana yang anda paling nak fikirkan: jumlah perlindungannya, komitmen bulanan, atau sama ada anda perlukan pelan ni langsung? Supaya saya tahu sama ada saya dah terangkan dengan jelas atau belum.\"*"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-chinta",
+    "notionId": "3bf58ebd-2891-80c6-87c3-c028a0e24604",
+    "slug": "igreat-chinta",
+    "name": "i-Great Chinta",
+    "segment": "Hibah",
+    "image": "./assets/notion/product-chinta.png",
+    "summary": "Pelan Hibah berteraskan perlindungan tinggi untuk klien yang mahukan Basic Sum Covered besar bagi Kematian dan TPD, dilengkapi Manfaat Ihsan RM5,000, Loyalty Benefit 5%/8% dan +100% manfaat Haji/Umrah.",
+    "youtubeId": "gLYprduNuWA",
+    "downloads": [
+      {
+        "label": "Slaid Latihan i-Great Chinta",
+        "url": "https://drive.google.com/file/d/1S_1esphw6ZyYP2-gZ374jZ-YUSIw5ZWf/view?usp=drive_link",
+        "note": "Gunakan untuk belajar produk, penerangan rider dan ulang kaji dalaman."
+      },
+      {
+        "label": "Helaian Pendedahan Produk (PDS)",
+        "url": "https://drive.google.com/file/d/1q-1x0jbBdnAKrZI7uqpNjrYB16j0vwlO/view?usp=sharing",
+        "note": "Gunakan semasa menyemak terma produk terkini, manfaat, pengecualian, caj dan perincian rider."
+      },
+      {
+        "label": "Risalah Produk (Brochure)",
+        "url": "https://drive.google.com/file/d/1bncWWEvNqf9-ilK37q_w5O0NnDQ1St3B/view?usp=sharing",
+        "note": "Gunakan untuk gambaran ringkas manfaat produk dan contoh."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "Sekilas Pandang i-Great Chinta",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Chinta ialah pelan Hibah terutamanya untuk klien yang mahukan **jumlah perlindungan keluarga yang besar**, khususnya apabila keutamaan mereka adalah meninggalkan dana yang kukuh jika mereka meninggal dunia atau hilang upaya kekal dan menyeluruh."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Spesifikasi Ringkas"
+      },
+      {
+        "type": "table",
+        "headers": ["Spesifikasi", "Perincian"],
+        "rows": [
+          ["**Tujuan Utama**", "Pelan Takaful berteraskan perlindungan (protection-first) yang menyediakan Basic Sum Covered besar bagi Kematian dan Hilang Upaya Kekal dan Menyeluruh (TPD)."],
+          ["**Min Sum Covered / Tempoh**", "Tempoh perlindungan: **10 tahun, 20 tahun, atau sehingga umur 60, 70 atau 80 tahun** (Auto-Extension hingga umur 100 bagi tempoh berasaskan umur yang layak; tidak terpakai untuk tempoh tetap 10/20 tahun). TPD sehingga umur 70 tahun hari lahir berikutnya (had TPD keseluruhan **RM8 juta** merentasi sijil GETB berkaitan)."],
+          ["**Tempoh Caruman**", "**5 tahun, 10 tahun, 20 tahun, atau Full Pay** (ketersediaan bergantung kepada tempoh perlindungan dan umur kemasukan)."],
+          ["**Manfaat Terbina Utama**", "Kematian & TPD (mana lebih tinggi antara Basic Sum Covered atau Nilai Tunai dalam PIA, tambah i-Saver jika dilampirkan); **RM5,000 Manfaat Ihsan (Compassionate Benefit)**; **+100% BSC** Manfaat Kematian Haji/Umrah bukan akibat kemalangan; **Loyalty Benefit** setiap tahun sijil ke-5 (5% di bawah RM1 juta BSC; 8% untuk RM1 juta ke atas); Manfaat Matang (baki PIA + i-Saver)."],
+          ["**Rider Pilihan**", "**i-Additional Lifetime Critical Illness Term Rider** (termasuk CI kanak-kanak umur 1 hingga 18 tahun hari lahir berikutnya), **i-Provider Critical Illness Term Rider**, **i-Contributor Protection Plus Term Rider**, **i-Saver Rider** (Dana i-Makmur, Dana i-Mekar, Dana i-Majmuk, Dana i-Ekuiti Global)."]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Apa Itu Chinta",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Great Chinta ialah **pelan Takaful yang mengutamakan perlindungan (protection-first)**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Tujuan terasnya bukan bil perubatan atau simpanan jangka pendek. Tugas utamanya ialah menyediakan **Basic Sum Covered yang besar** untuk kematian dan Hilang Upaya Kekal dan Menyeluruh (TPD)."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Klien boleh memilih tempoh bayaran dan tempoh perlindungan yang berbeza, serta boleh menambah rider pilihan untuk:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Penyakit kritikal",
+                    "Perlindungan caruman",
+                    "Simpanan/pelaburan melalui i-Saver"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pelan asas itu sendiri turut membina nilai dalam Participant's Individual Account (PIA), manakala i-Saver (jika ditambah) masuk ke dalam Participant's Unit Account (PUA) yang berasingan."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Paling Sesuai Untuk",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pertimbangkan Chinta untuk klien yang:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Mahukan **perlindungan keluarga / Hibah yang tinggi**",
+                    "Mempunyai pasangan, anak-anak atau ibu bapa yang bergantung dari segi kewangan",
+                    "Mempunyai tanggungjawab kewangan besar seperti pinjaman perumahan atau perbelanjaan keluarga",
+                    "Mahu meninggalkan jumlah tunai sekaligus yang besar untuk orang tersayang",
+                    "Mahukan jumlah perlindungan tinggi berbanding mengutamakan manfaat perubatan",
+                    "Lebih suka pilihan untuk tamatkan caruman lebih awal sambil mengekalkan perlindungan lebih lama",
+                    "Mahukan perlindungan Penyakit Kritikal pilihan ditambah pada pelan yang sama",
+                    "Mahukan bahagian simpanan/pelaburan pilihan tanpa menjadikan simpanan sebagai tujuan utama pelan"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Prospek Tipikal"
+                },
+                {
+                  "type": "quote",
+                  "text": "Berkahwin, ada anak, pendapatan baik, ada komitmen dan berkata: \"Kalau sesuatu berlaku pada saya, saya nak keluarga saya ada duit yang cukup untuk teruskan hidup mereka.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "**Tip:** Bahagian bertanda ▶ boleh diklik atau dibuka untuk perincian lanjut, penerangan jualan dan tip ejen."
+      },
+      {
+        "type": "callout",
+        "icon": "🛡️",
+        "color": "blue",
+        "title": "Manfaat & Ciri Utama",
+        "blocks": [
+          {
+            "type": "columns",
+            "items": [
+              [
+                {
+                  "type": "toggle",
+                  "title": "❤️ Perlindungan Kematian Tinggi",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Apabila berlaku kematian, manfaat lazimnya adalah **mana yang lebih tinggi** antara:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Basic Sum Covered; atau",
+                        "Nilai Tunai dalam Participant's Individual Account (PIA)"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Ditambah** nilai dalam akaun i-Saver, jika berkenaan."
+                    },
+                    {
+                      "type": "heading",
+                      "level": 3,
+                      "text": "Contoh Mudah Ejen"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jika klien mempunyai **RM800,000 Basic Sum Covered** dan PIA masih di bawah RM800,000, manfaat kematian distrukturkan untuk menyediakan jumlah yang terpakai sehingga Basic Sum Covered, ditambah sebarang nilai akaun i-Saver jika dilampirkan."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Untuk penerangan sebut harga sebenar, sentiasa rujuk Benefit Illustration dan terma sijil."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "♿ Perlindungan Hilang Upaya Kekal dan Menyeluruh (TPD)",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Perlindungan TPD tersedia selagi sijil berkuat kuasa, sehingga ulang tahun sijil yang berkenaan apabila Orang Yang Dilindungi mencapai umur 70 tahun hari lahir berikutnya."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Manfaat lazimnya adalah **mana yang lebih tinggi** antara:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Basic Sum Covered; atau",
+                        "Nilai Tunai dalam PIA"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Ditambah** sebarang nilai akaun i-Saver."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Had TPD keseluruhan sebanyak **RM8 juta** terpakai bagi setiap Orang Yang Dilindungi merentasi sijil GETB berkaitan yang dinyatakan dalam dokumen produk."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🕋 Manfaat Kematian Tambahan Haji / Umrah",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jika Orang Yang Dilindungi meninggal dunia akibat **punca bukan kemalangan yang layak semasa menunaikan Haji atau Umrah**, tambahan **100% daripada Basic Sum Covered** akan dibayar di atas Manfaat Kematian biasa."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Tip ejen:** Ini relevan dalam perbualan legasi dengan klien Muslim, tetapi ia patut kekal sebagai ciri tambahan dan bukannya sebab utama mengesyorkan Chinta."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "❤️ Perlindungan Penyakit Kritikal: Rider Pilihan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "**i-Additional Lifetime Critical Illness Term Rider** menyediakan pembayaran apabila disahkan menghidap penyakit kritikal yang dilindungi. Ia juga merangkumi perlindungan penyakit kritikal kanak-kanak tambahan bagi Orang Yang Dilindungi yang layak berumur antara 1 hingga 18 tahun hari lahir berikutnya."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Tip ejen:** Hibah menyelesaikan kesan kewangan kematian; perlindungan CI membantu menangani kesan kewangan jika hidup dengan penyakit serius."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🔄 Lanjutan Automatik Perlindungan (Auto-Extension)",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Bagi tempoh perlindungan berasaskan umur yang layak, pelan ini boleh dilanjutkan secara automatik:"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Umur 60 -> Umur 70 -> Umur 80 -> Umur 100** atau **Umur 70 -> Umur 80 -> Umur 100** atau **Umur 80 -> Umur 100**, bergantung kepada umur tamat asal."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Caruman tambahan akan diperlukan sepanjang tempoh perlindungan lanjutan."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Auto-extension **tidak terpakai kepada tempoh perlindungan tetap 10 tahun dan 20 tahun**."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🏁 Manfaat Matang",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jika sijil mencapai tempoh matang, klien menerima:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Sebarang baki jumlah dalam Participant's Individual Account (PIA)",
+                        "Ditambah sebarang nilai dalam akaun i-Saver, jika dilampirkan"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jangan position Chinta sebagai produk matang atau pelaburan semata-mata. Tujuan utamanya ialah **perlindungan**."
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "toggle",
+                  "title": "⏳ Tempoh Caruman & Perlindungan Fleksibel",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Tempoh bayaran caruman yang tersedia termasuk:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "5 tahun",
+                        "10 tahun",
+                        "20 tahun",
+                        "Full Pay"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Perlindungan boleh distrukturkan untuk:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "10 tahun",
+                        "20 tahun",
+                        "Sehingga umur 60 tahun",
+                        "Sehingga umur 70 tahun",
+                        "Sehingga umur 80 tahun"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Tidak semua gabungan tempoh bayaran tersedia bagi setiap tempoh perlindungan atau umur kemasukan."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🩺 Rider Penyakit Kritikal Pilihan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Chinta membenarkan lampiran **i-Additional Lifetime Critical Illness Term Rider**. Ini menyediakan perlindungan Penyakit Kritikal berasingan tertakluk kepada terma rider tersebut."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ejen tidak boleh menerangkan CI sebagai terbina secara automatik dalam Chinta. Ia ialah **rider pilihan**."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "💵 Manfaat Ihsan RM5,000 (Compassionate Benefit)",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Apabila berlaku kematian disebabkan apa-apa punca, **Manfaat Ihsan RM5,000** bagi setiap sijil boleh dibayar kepada ahli keluarga terdekat."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Dokumen produk menyatakan bahawa ini boleh diproses selepas penyerahan bukti kematian yang memuaskan tanpa menunggu tuntutan kematian penuh selesai."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Penting:** Pembayaran Manfaat Ihsan **tidak bermakna Manfaat Kematian penuh telah diluluskan secara automatik**."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🎁 Manfaat Kesetiaan (Loyalty Benefit)",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Pada penghujung setiap **tahun sijil ke-5**, Loyalty Benefit yang layak boleh dikreditkan ke dalam PIA jika:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Sijil masih berkuat kuasa",
+                        "Caruman dibayar sehingga terkini (up to date)"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Manfaat bergantung kepada Basic Sum Covered:"
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Basic Sum Covered", "Loyalty Benefit"],
+                      "rows": [
+                        ["Di bawah RM1 juta", "**5% daripada Caruman Asas Tahunan (Annualised Basic Contribution)**"],
+                        ["RM1 juta dan ke atas", "**8% daripada Caruman Asas Tahunan (Annualised Basic Contribution)**"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Loyalty Benefit dibayar daripada Dana Pengendali Takaful sebagai Hibah."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jika Loyalty Benefit yang layak terlepas kerana caruman tidak terkini, manfaat yang terlepas itu tidak akan dibayar balik kemudian."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🛡️ Perlindungan Caruman Pilihan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Rider perlindungan caruman yang tersedia termasuk:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "i-Provider Critical Illness Term Rider",
+                        "i-Contributor Protection Plus Term Rider"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ini boleh membantu melindungi caruman masa hadapan apabila kejadian dilindungi yang dinyatakan berlaku, tertakluk kepada syarat setiap rider."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "💰 i-Saver Rider Pilihan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Klien yang mahukan elemen simpanan/pelaburan tambahan boleh menambah **i-Saver Rider**. Caruman i-Saver dilaburkan ke dalam Participant's Unit Account menggunakan dana patuh Shariah yang tersedia."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Dokumen produk menyenaraikan dana termasuk:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Dana i-Makmur",
+                        "Dana i-Mekar",
+                        "Dana i-Majmuk",
+                        "Dana i-Ekuiti Global"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Pulangan pelaburan adalah **tidak dijamin** dan bergantung kepada prestasi dana."
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cara Position Chinta"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Idea Teras",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "**Mulakan Dengan Keluarga, Bukan Produk.**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Jangan buka dengan: \"Chinta bagi anda perlindungan RM800,000.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Sebaliknya tanya: **\"Kalau pendapatan anda terhenti selama-lamanya esok, berapa banyak duit yang keluarga anda sebenarnya perlukan?\"**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian kira ke belakang melalui perbelanjaan keluarga, rumah, pendidikan, nafkah ibu bapa, simpanan sedia ada dan Takaful sedia ada. **Tunjukkan jurang perlindungan sebelum tunjukkan produk.**"
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "👨‍👩‍👧",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Untuk Ibu Bapa Berkahwin",
+                  "blocks": [
+                    {
+                      "type": "quote",
+                      "text": "\"Soalannya bukan setakat sama ada keluarga anda dapat duit kalau anda tiada. Soalan lebih besar ialah berapa lama duit tu boleh teruskan kehidupan mereka.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Contoh: Perbelanjaan keluarga = RM6,000/bulan. RM800,000 dibahagikan dengan RM6,000 bersamaan kira-kira **133 bulan**, sebelum hutang, pendidikan dan perbelanjaan lain. Itu lebih kurang **11 tahun perbelanjaan hari ini**."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🏠",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Untuk Klien Dengan Pinjaman Besar",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jangan position keseluruhan perlindungan semata-mata untuk selesaikan hutang."
+                    },
+                    {
+                      "type": "quote",
+                      "text": "\"Selesaikan pinjaman rumah tu satu bahagian. Tapi keluarga anda masih perlukan duit barang dapur, yuran sekolah, pengangkutan dan belanja harian selepas pinjaman tu selesai.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Fikir: **Liabiliti + Keperluan Pendapatan Keluarga Masa Hadapan.**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🌙",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Untuk Klien Muslim Yang Minat Hibah",
+                  "blocks": [
+                    {
+                      "type": "quote",
+                      "text": "\"Tujuannya ialah cipta duit khusus untuk orang yang anda mahu lindungi sekiranya anda sudah tiada.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Kemudian terangkan penamaan/Hibah secara berasingan dan betul. Jangan buat janji menyeluruh seperti \"Ini automatik pintas semua benda.\" Layanan penamaan dan Hibah mesti mengikut struktur yang terpakai dan dokumen sijil."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "💰",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Klien Mahukan Perlindungan RM1 Juta",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jangan balas dengan: \"Wah, RM1 juta tinggi sangat.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Tanya: **\"Apa yang anda nak RM1 juta tu selesaikan?\"**"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ia mungkin mewakili RM300k hutang rumah + RM400k penggantian pendapatan + RM200k pendidikan + RM100k rizab keluarga. Sekarang cadangan anda ada sebab yang jelas."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🗣️",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "toggle",
+            "title": "Penerangan Mudah Untuk Klien",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "\"Chinta ni pada asasnya pelan Takaful perlindungan tinggi."
+              },
+              {
+                "type": "paragraph",
+                "text": "Jadi daripada fokus pada bil hospital, kita fokus pada duit yang keluarga anda perlukan kalau anda meninggal dunia atau hilang upaya kekal."
+              },
+              {
+                "type": "paragraph",
+                "text": "Perlindungan permulaannya memang sudah cukup tinggi, dan kita boleh susun berapa lama anda nak mencarum dan berapa lama anda nak perlindungan tu."
+              },
+              {
+                "type": "paragraph",
+                "text": "Kalau nak, kita juga boleh lampirkan perlindungan Penyakit Kritikal atau bahagian simpanan tambahan, tapi tugas utama Chinta tetap perlindungan keluarga.\""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Alat Jualan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🧰",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "🧩 Konsep Yang Disyorkan",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "[Father's Concept](#concept/fathers-concept) - memahami nilai pendapatan pencari nafkah",
+                        "[Debt Cancellation](#concept/debt-cancellation) - menghubungkan perlindungan kepada hutang dan liabiliti",
+                        "[Circle Of Life](#concept/circle-of-life) - melihat keseluruhan hidup kewangan klien sebelum memilih penyelesaian",
+                        "[L.I.F.E - Four Needs](#concept/life-four-needs) - mengenal pasti keperluan perancangan mana yang perlu diutamakan dahulu"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🧮 Contoh Kes Berguna",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Profesional muda bujang yang mula ambil perlindungan Hibah",
+                        "Pencari nafkah berkahwin bersama pasangan",
+                        "Ibu bapa dengan anak-anak kecil",
+                        "Klien sedia ada dengan manfaat kematian yang tidak mencukupi",
+                        "Klien yang perlukan perlindungan lebih tinggi dengan bajet terhad"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "💬 Idea Latihan Perbualan",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Perbualan tanggungjawab keluarga",
+                        "Perbualan pembukaan Hibah",
+                        "Semakan perlindungan sedia ada",
+                        "Fact finding jurang perlindungan",
+                        "Perbualan minta referral"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "Teruskan Pembelajaran",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) - latih Father's Concept, Debt Cancellation dan L.I.F.E.",
+              "[Objection Handling](#module/objection-handling) - latih bantahan bajet, perlindungan sedia ada dan keputusan.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) - latih perbualan perlindungan keluarga yang natural dan follow-up."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Bantahan Lazim"
+      },
+      {
+        "type": "quote",
+        "text": "**Gunakan ini sebagai panduan perbualan, bukan skrip untuk dihafal bulat-bulat.**"
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"RM800,000 tu banyak sangat. Saya tak perlukan sebanyak tu.\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka sebenarnya maksudkan:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"Angka tu bunyi terlalu besar sebab saya belum pernah kira keperluan sebenar keluarga saya.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Memang bunyi besar sebagai satu jumlah sekaligus. Jangan buat keputusan daripada angka tu dulu. Jom kita tengok apa yang duit tu sebenarnya perlu tanggung.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian kira: **Hutang + perbelanjaan keluarga + keperluan anak-anak - aset/perlindungan sedia ada**"
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau pendapatan anda hilang, berapa tahun anda nak keluarga anda berada dalam keadaan kewangan yang okay?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Elakkan cakap:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Keluarga anda perlukan sekurang-kurangnya RM1 juta.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Jangan reka keperluan."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Kenapa saya kena bayar untuk perlindungan kematian yang banyak sangat?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka maksudkan:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"Saya sendiri tak dapat guna duit ni.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Betul, manfaat kematian ni memang bukan untuk anda sendiri. Ia menggantikan peranan kewangan yang anda sedang galas sekarang untuk orang yang bergantung pada anda.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Siapa yang akan rasa kesan kewangan paling besar kalau pendapatan anda tiba-tiba hilang?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Saya dah ada RM200,000 Hibah.\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Bagus, jadi kita tak mula dari kosong. Soalan seterusnya ialah sama ada RM200,000 tu cukup untuk apa yang anda mahu duit tu selesaikan.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Masa anda ambil RM200,000 tu dulu, anda niatkan ia untuk cover apa: hutang, pendapatan keluarga, pendidikan, atau sekadar perlindungan umum?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian kira jurang yang masih berbaki."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Boleh ke saya dapat balik duit saya?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka maksudkan:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"Saya tak nak semua caruman saya hilang macam tu saja kalau tak ada apa-apa berlaku.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Boleh ada nilai dalam Participant's Individual Account, dan kalau anda lampirkan i-Saver boleh ada nilai akaun pelaburan juga. Masa matang, baki nilai yang terpakai akan dibayar. Tapi saya tak akan syorkan Chinta kalau matlamat utama anda ialah pulangan pelaburan; tugas utamanya ialah perlindungan tinggi.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Keutamaan lebih besar anda sekarang untuk kembangkan duit, atau cipta jumlah perlindungan besar untuk keluarga anda?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Kenapa tak saya laburkan saja duit tu sendiri?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Anda memang boleh melabur. Bezanya ialah masa. Pelaburan terbina secara beransur-ansur. Perlindungan pula cipta jumlah yang jauh lebih besar serta-merta sebaik sahaja sijil berkuat kuasa dan tuntutan layak.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Contoh: Seseorang mungkin belum ada RM800,000 dilaburkan hari ini. Tetapi mereka berpotensi mewujudkan RM800,000 perlindungan Takaful hari ini, tertakluk kepada pengunderaitan dan kelulusan."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Elakkan cakap:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Takaful lebih bagus daripada melabur.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kedua-duanya menyelesaikan masalah yang berbeza."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-mega-plus",
+    "notionId": "3bf58ebd-2891-80d9-af3f-e6fad6b2bca3",
+    "slug": "igreat-mega-plus",
+    "name": "i-Great Mega Plus",
+    "segment": "Hibah",
+    "image": "./assets/notion/product-mega-plus.png",
+    "summary": "Pelan Takaful berkaitan pelaburan (ILP) di mana nilai akaun klien dilaburkan dalam dana patuh Shariah, menggabungkan perlindungan keluarga (sehingga 300% kematian akibat kemalangan) dengan nilai akaun jangka panjang.",
+    "youtubeId": "",
+    "downloads": [
+      {
+        "label": "Slaid Latihan i-Great Mega Plus",
+        "url": "https://drive.google.com/file/d/16MtwBuTu9lzg17tLdU6Aei2YW8VI5IHG/view?usp=sharing",
+        "note": "Gunakan untuk belajar produk, penerangan rider dan ulang kaji dalaman."
+      },
+      {
+        "label": "Helaian Pendedahan Produk (PDS)",
+        "url": "https://www.greateasterntakaful.com/content/dam/corp-site/takaful/geltk/i-great-mega-plus/getb-mktg-pd-i-great-mega-plus-pds.pdf",
+        "note": "Gunakan semasa menyemak terma produk terkini, manfaat, pengecualian, caj dan perincian rider."
+      },
+      {
+        "label": "Risalah Produk (Brochure)",
+        "url": "https://drive.google.com/file/d/1Wjs7iW-u0E-QWVcd-mMr2u5VE4Z3Oa5B/view?usp=drive_link",
+        "note": "Gunakan untuk gambaran ringkas manfaat produk dan contoh."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "Sekilas Pandang i-Great Mega Plus",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Mega Plus ialah pelan perlindungan di mana nilai akaun klien dilaburkan terus ke dalam dana patuh Shariah, jadi mereka boleh memiliki perlindungan keluarga sambil membina nilai berkaitan pelaburan untuk jangka panjang."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "📚",
+        "color": "yellow",
+        "title": "Cara Belajar Pelan Ini",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Belum ada video latihan khusus Mega Plus yang dimasukkan di sini lagi.** Buat masa ini, gunakan slaid latihan Mega Plus di atas sebagai pelajaran utama anda. Fokus dahulu pada idea mudah: **perlindungan + akaun berkaitan pelaburan**, kemudian kembali kepada perincian manfaat, caj dan mekanik dana apabila anda memerlukannya."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Spesifikasi Ringkas"
+      },
+      {
+        "type": "table",
+        "headers": ["Spesifikasi", "Perincian"],
+        "rows": [
+          ["**Tujuan Utama**", "Takaful berkaitan pelaburan (ILP) yang menggabungkan perlindungan keluarga (Kematian & TPD) dengan pertumbuhan dana PUA patuh Shariah."],
+          ["**Min Sum Covered / Tempoh**", "Kematian & TPD = mana lebih tinggi antara Basic Sum Covered atau Jumlah Nilai Akaun dalam PUA. TPD tersedia sebelum umur **70 tahun hari lahir berikutnya** (had TPD keseluruhan **RM8 juta** merentasi sijil individu dan berkaitan kredit yang berkenaan)."],
+          ["**Tempoh Caruman**", "Pilihan **5-Pay, 10-Pay, 20-Pay dan Full-Pay**. Fleksibiliti kenaikan caruman (min **RM20** bulanan / **RM60** suku tahunan / **RM120** setengah tahunan / **RM240** tahunan)."],
+          ["**Manfaat Terbina Utama**", "Manfaat Kematian Akibat Kemalangan sebelum umur 70 tahun (**100%** di Malaysia, **200%** pengangkutan awam tertentu di Malaysia, **300%** di luar Malaysia); Manfaat Ihsan **RM5,000**; Loyalty Benefit **5%** setiap tahun sijil ke-5 sepanjang tempoh caruman (tiada serahan separa); Maturity Booster **1% BSC**; **No Lapse Facility (6 tahun pertama)**."],
+          ["**Rider Pilihan**", "**i-Critical Illness Benefit Rider**, **i-Provider on DD Rider**, **i-Contributor Benefit Plus Rider**."]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Apa Itu Mega Plus",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Great Mega Plus ialah **pelan Takaful berkaitan pelaburan (investment-linked Takaful plan)**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Klien membayar caruman ke dalam pelan, dan selepas caj pendahuluan yang terpakai, jumlah yang diperuntukkan akan masuk ke dalam **Participant's Unit Account (PUA)**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "PUA dilaburkan ke dalam dana patuh Shariah pilihan klien atau gabungan beberapa dana. Ini bermakna nilai akaun boleh:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Meningkat apabila pelaburan berprestasi baik",
+                    "Menurun apabila pelaburan berprestasi lemah",
+                    "Berkurang disebabkan Tabarru', caj perkhidmatan dan caj pelan lain yang terpakai"
+                  ]
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Pada masa yang sama, pelan ini menyediakan perlindungan Kematian dan TPD berdasarkan Basic Sum Covered. Jadi cara paling mudah untuk faham Mega Plus ialah:"
+                },
+                {
+                  "type": "quote",
+                  "text": "**Perlindungan + akaun pelaburan dalam satu pelan.**"
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Namun ejen mesti ingat bahawa ia **bukan produk pelaburan tulen**. Sebahagian daripada tujuan dan kos pelan adalah untuk menyediakan perlindungan Takaful."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Paling Sesuai Untuk",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pertimbangkan Mega Plus untuk klien yang:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Mahukan kedua-dua **perlindungan keluarga dan pendedahan pelaburan**",
+                    "Selesa dengan nilai pelaburan yang naik dan turun",
+                    "Mahukan akses kepada pelbagai dana patuh Shariah",
+                    "Mahukan pelan kewangan jangka panjang berbanding simpanan terjamin",
+                    "Mahukan fleksibiliti untuk menaikkan caruman kemudian",
+                    "Mungkin mahu tambah nilai (top up) akaun pelaburan mereka",
+                    "Mahukan perlindungan Penyakit Kritikal pilihan",
+                    "Faham bahawa pengeluaran boleh menjejaskan perlindungan masa hadapan dan kemampanan sijil",
+                    "Sanggup menyemak pelan secara berkala dan bukannya anggap ia sebagai \"beli dan lupa\""
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Prospek Tipikal"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Saya nak perlindungan untuk keluarga saya, tapi kalau saya kena komited duit selama 20 atau 30 tahun, saya juga nak sebahagiannya dilaburkan.\""
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Mega Plus mungkin berbaloi untuk dipertimbangkan."
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "**Tip:** Bahagian bertanda ▶ boleh diklik atau dibuka untuk perincian lanjut, penerangan jualan dan tip ejen."
+      },
+      {
+        "type": "callout",
+        "icon": "🛡️",
+        "color": "blue",
+        "title": "Manfaat & Ciri Utama",
+        "blocks": [
+          {
+            "type": "columns",
+            "items": [
+              [
+                {
+                  "type": "toggle",
+                  "title": "❤️ Perlindungan Kematian",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Apabila berlaku kematian, manfaat adalah **mana yang lebih tinggi** antara:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Basic Sum Covered; atau",
+                        "Jumlah Nilai Akaun (Total Account Value) dalam Participant's Unit Account (PUA)"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jika PUA di bawah Basic Sum Covered, Sum-at-Risk yang terpakai bersama PUA menyediakan manfaat sehingga Basic Sum Covered yang berkenaan. Jika PUA telah berkembang melebihi Basic Sum Covered, nilai PUA menjadi pembayaran yang terpakai."
+                    },
+                    {
+                      "type": "heading",
+                      "level": 3,
+                      "text": "Contoh Mudah"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Basic Sum Covered: **RM500,000** | Nilai PUA: **RM80,000**. Mekanisme perlindungan menyediakan perbezaan yang terpakai antara Basic Sum Covered dan PUA, bersama nilai PUA tersebut. Jika suatu hari PUA berkembang melebihi RM500,000, nilai PUA yang lebih tinggi akan terpakai di bawah formula manfaat."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Untuk kes sebenar, tunjukkan klien Benefit Illustration terkini dan bukannya bergantung pada contoh ringkas semata-mata."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "♿ Perlindungan Hilang Upaya Kekal dan Menyeluruh (TPD)",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Perlindungan TPD tersedia sebelum ulang tahun sijil yang berkenaan apabila Orang Yang Dilindungi mencapai **umur 70 tahun hari lahir berikutnya**."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Manfaat lazimnya adalah mana yang lebih tinggi antara:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Basic Sum Covered; atau",
+                        "Jumlah Nilai Akaun dalam PUA"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Had TPD keseluruhan sebanyak **RM8 juta** terpakai bagi setiap Orang Yang Dilindungi merentasi sijil individu dan berkaitan kredit yang berkenaan."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jumlah TPD Sum-at-Risk yang besar boleh dibayar mengikut peraturan ansuran yang dinyatakan dalam sijil."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🚗 Manfaat Kematian Akibat Kemalangan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jika kematian akibat kemalangan berlaku sebelum ulang tahun sijil yang berkenaan apabila Orang Yang Dilindungi mencapai umur 70 tahun hari lahir berikutnya, peratusan tambahan daripada Basic Sum Covered boleh dibayar."
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Situasi Kemalangan", "Manfaat Tambahan"],
+                      "rows": [
+                        ["Kemalangan di Malaysia", "**100% daripada BSC**"],
+                        ["Kemalangan tertentu di Malaysia, seperti kejadian pengangkutan awam yang layak", "**200% daripada BSC**"],
+                        ["Kemalangan di luar Malaysia", "**300% daripada BSC**"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ini dibayar **di atas Manfaat Kematian biasa**, tertakluk kepada terma dan pengecualian pelan."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🎁 Manfaat Kesetiaan (Loyalty Benefit)",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Pada penghujung setiap **tahun sijil ke-5 sepanjang tempoh bayaran caruman**, Loyalty Benefit yang layak boleh dikreditkan ke dalam PUA."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jumlahnya ialah **5% daripada Caruman Asas tahunan yang terpakai** untuk pilihan 5-Pay, 10-Pay, 20-Pay dan Full-Pay."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Untuk layak:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Caruman mestilah dibayar sehingga terkini",
+                        "Tiada serahan separa (partial surrender) dilakukan sepanjang 5 tahun sebelumnya"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jika Caruman Asas telah berubah, pengiraan adalah berdasarkan jumlah lebih rendah yang terpakai seperti dinyatakan dalam peraturan produk."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🏁 Maturity Booster",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Pada tempoh matang, **Maturity Booster yang layak bersamaan 1% daripada Basic Sum Covered yang terpakai** akan dibayar daripada Dana Pengendali Takaful sebagai Hibah."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ini terpakai kepada tempoh bayaran caruman yang disenaraikan dalam dokumen dalaman dan tertakluk kepada caruman dibayar tepat pada masanya dan terkini."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Manfaat dikira berdasarkan mana yang lebih rendah antara Basic Sum Covered permulaan atau Current Basic Sum Covered terkini."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "💰 Manfaat Matang",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Pada tempoh matang, klien menerima:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "**Maturity Booster** yang terpakai",
+                        "Ditambah **Jumlah Nilai Akaun dalam PUA**, jika ada"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jumlah PUA bergantung kepada Nilai Aset Bersih (Net Asset Value) unit pelaburan pada tarikh penilaian yang terpakai."
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "toggle",
+                  "title": "💵 Manfaat Ihsan RM5,000 (Compassionate Benefit)",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Apabila berlaku kematian disebabkan apa-apa punca, tambahan **RM5,000 bagi setiap sijil** boleh dibayar kepada ahli keluarga terdekat."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Dokumen produk menyatakan bahawa ini boleh diproses selepas bukti kematian yang memuaskan tanpa menunggu tuntutan Manfaat Kematian penuh selesai."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Pembayaran Manfaat Ihsan **tidak mengesahkan kelulusan Manfaat Kematian utama secara automatik**."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "📈 Akaun Berkaitan Pelaburan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Mega Plus menggunakan Participant's Unit Account (PUA). Jumlah Nilai Akaun berubah mengikut:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Caruman yang diperuntukkan ke dalam akaun",
+                        "Prestasi pelaburan",
+                        "Tabarru'",
+                        "Caj perkhidmatan",
+                        "Caj pengurusan dana",
+                        "Pengeluaran",
+                        "Caj lain yang terpakai"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Dokumen produk menyatakan secara khusus bahawa Jumlah Nilai Akaun berubah berdasarkan prestasi sebenar dana unit. Jadi:"
+                    },
+                    {
+                      "type": "quote",
+                      "text": "**Jangan janjikan pulangan pelaburan yang tetap.**"
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "📊 Pilihan Dana Patuh Shariah",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Mega Plus menawarkan akses kepada dana patuh Shariah yang diuruskan secara profesional."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "**Ketersediaan dana terkini yang tepat hendaklah disemak pada sistem cadangan / PDS terkini sebelum dibentangkan kepada klien.**"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Struktur produk direka supaya klien boleh memilih peruntukan dana mengikut keutamaan pelaburan dan toleransi risiko mereka."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "➕ Fleksibiliti Caruman",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Sepanjang tempoh bayaran caruman, klien boleh menaikkan Caruman Asas tertakluk kepada peraturan yang terpakai. Kenaikan minimum yang ditunjukkan dalam dokumen produk dalaman termasuk:"
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Mod Bayaran", "Kenaikan Minimum"],
+                      "rows": [
+                        ["Bulanan", "RM20"],
+                        ["Suku Tahunan", "RM60"],
+                        ["Setengah Tahunan", "RM120"],
+                        ["Tahunan", "RM240"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Sebarang kenaikan kekal tertakluk kepada peraturan kemampanan dan boleh menjejaskan Basic Sum Covered bergantung kepada permintaan klien serta keperluan pengunderaitan."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🩺 Rider Pilihan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Dokumen produk dalaman menyenaraikan rider yang boleh dilampirkan termasuk:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "**i-Critical Illness Benefit Rider**",
+                        "**i-Provider on DD Rider**",
+                        "**i-Contributor Benefit Plus Rider**"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ini membolehkan pelan asas dikembangkan dengan ciri Penyakit Kritikal dan perlindungan caruman. Jangan beritahu klien bahawa Penyakit Kritikal terbina secara automatik dalam Mega Plus. Ia memerlukan rider yang berkenaan."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🛡️ Kemudahan Tiada Luput / No Lapse Facility (6 Tahun Pertama)",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Mega Plus menyertakan **No Lapse Facility untuk 6 tahun sijil pertama**, tertakluk kepada syarat penting."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Sijil boleh diteruskan walaupun Jumlah Nilai Akaunnya menjadi sifar atau negatif dalam tempoh ini, dengan syarat perkara seperti:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Caruman dibayar sehingga terkini dan dalam Tempoh Ihsan (Grace Period)",
+                        "Tiada serahan separa (partial surrender) dibuat"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "dipenuhi. Bermula dari **tahun sijil ke-7 dan seterusnya**, nilai akaun yang tidak mencukupi boleh menyebabkan sijil luput."
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cara Position Mega Plus"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Idea Teras",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "**Jangan Jual Sebagai Dana Pelaburan.**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Jangan cakap: \"Mega Plus ialah pelan pelaburan.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Cakap: **\"Ini terutamanya pelan perlindungan yang turut melaburkan sebahagian caruman ke dalam dana patuh Shariah.\"**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Satu ayat itu menetapkan jangkaan yang betul sejak awal lagi."
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🛡️",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Untuk Seseorang Yang Mahu Perlindungan + Pertumbuhan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Tanya: \"Anda nak pelan ni terutamanya untuk lindungi keluarga, atau anda juga nak sebahagian caruman jangka panjang anda terdedah kepada pertumbuhan pelaburan?\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jika mereka kata kedua-duanya: **\"Di sinilah Mega Plus jadi menarik. Anda tetap wujudkan perlindungan hari ini, sambil sebahagian pelan membina nilai berkaitan pelaburan dari semasa ke semasa.\"**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "📊",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Untuk Klien Yang Sudah Melabur",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jangan serang pelaburan sedia ada mereka."
+                    },
+                    {
+                      "type": "quote",
+                      "text": "\"Kekalkan portfolio pelaburan anda kalau ia buat kerja yang anda mahu. Mega Plus selesaikan masalah yang sedikit berbeza sebab ia gabungkan nilai pelaburan dengan jumlah perlindungan serta-merta.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Kemudian tanya sama ada pelaburan terkumpul mereka sudah cukup untuk keluarga jika sesuatu berlaku tahun ini. Ini membezakan **duit yang dikumpul secara beransur-ansur** daripada **perlindungan yang dicipta serta-merta**."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🌱",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Untuk Klien Lebih Muda",
+                  "blocks": [
+                    {
+                      "type": "quote",
+                      "text": "\"Memandangkan anda mula awal, akaun pelaburan berpotensi ada berpuluh tahun untuk berkembang, sambil anda wujudkan perlindungan dari awal.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Sentiasa tambah: **\"Nilai pelaburan tak dijamin, jadi kita tetap akan semak prestasi dana dan kemampanan pelan dari semasa ke semasa.\"**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎯",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Untuk Klien Yang Fokus Pada Pulangan Sahaja",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Tanya: \"Kalau perlindungan tak dimasukkan langsung, anda masih nak produk ni ke?\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jika mereka hanya mahukan pulangan pelaburan paling tinggi, Mega Plus mungkin bukan cadangan yang tepat. **Jangan paksa ILP kepada seseorang yang satu-satunya matlamat ialah prestasi pelaburan tulen.**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🗣️",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "toggle",
+            "title": "Penerangan Mudah Untuk Klien",
+            "blocks": [
+              {
+                "type": "quote",
+                "text": "\"Mega Plus gabungkan perlindungan Takaful dan pelaburan dalam satu pelan. Sebahagian caruman anda masuk ke dalam akaun berkaitan pelaburan, jadi nilainya boleh naik atau turun bergantung pada prestasi dana yang dipilih. Pada masa sama, anda ada Basic Sum Covered untuk kematian dan hilang upaya kekal. Jadi anda tak tunggu 20 tahun untuk kumpul semua perlindungan tu sendiri: perlindungan bermula berdasarkan sijil, sambil akaun pelaburan terbina di sebelahnya. Cuma ingat, nilai pelaburan tak dijamin dan akaun tu juga menampung caj pelan dari semasa ke semasa.\""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Alat Jualan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🧰",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "🧩 Konsep Yang Disyorkan",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "[L.I.F.E - Four Needs](#concept/life-four-needs) - mengimbangi perlindungan, pendapatan dan matlamat masa hadapan",
+                        "[Circle Of Life](#concept/circle-of-life) - membuka perbualan perancangan yang lebih luas",
+                        "[Roots & Trees](#concept/roots-and-trees) - menghubungkan aset jangka panjang kepada pendapatan persaraan",
+                        "[Education Funding](#concept/education-funding) - menggunakan pengumpulan jangka panjang untuk perancangan pendidikan"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🧮 Contoh Kes Berguna",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Profesional muda yang mahu perlindungan keluarga ditambah pendedahan pelaburan",
+                        "Ibu bapa yang membina nilai jangka panjang sambil kekalkan perlindungan kematian / TPD",
+                        "Klien yang selesa dengan turun naik pasaran dan semakan pelan berkala",
+                        "Pelabur sedia ada yang turut mahukan perlindungan Takaful dalam pelan jangka panjang yang sama",
+                        "Klien yang menghargai fleksibiliti caruman dan top-up masa hadapan"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "💬 Idea Latihan Perbualan",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "\"Ini pelan pelaburan ke pelan perlindungan?\"",
+                        "\"Apa jadi kalau pelaburan berprestasi teruk?\"",
+                        "\"Boleh ke saya berhenti bayar dan biar nilai akaun teruskan pelan?\"",
+                        "Fact finding perlindungan + pertumbuhan",
+                        "Semakan kemampuan jangka panjang"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "Teruskan Pembelajaran",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) - latih L.I.F.E., Circle of Life, Roots & Trees dan Education Funding.",
+              "[Objection Handling](#module/objection-handling) - latih bantahan nilai, kemampuan dan perbandingan.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) - latih perbualan perancangan jangka panjang yang natural dan follow-up."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Bantahan Lazim"
+      },
+      {
+        "type": "quote",
+        "text": "**Gunakan ini sebagai panduan perbualan, bukan skrip untuk dihafal bulat-bulat.**"
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Berapa pulangan yang saya akan dapat?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka sebenarnya maksudkan:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"Adakah pelaburan ni berbaloi?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Tak ada pulangan tetap yang saya boleh janjikan sebab nilai akaun bergantung pada prestasi sebenar dana. Apa yang saya boleh tunjukkan ialah Benefit Illustration dan macam mana dana-dana berbeza tu berfungsi.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Anda tengah cari pertumbuhan pelaburan semata-mata, atau anda cari pertumbuhan bersama perlindungan keluarga?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Elakkan cakap:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Biasanya anda akan dapat sekitar X%.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Pulangan lepas atau yang diilustrasikan bukanlah pulangan masa hadapan yang dijamin."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Kenapa tak saya beli unit trust saja?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Anda boleh saja beli. Unit trust tu terutamanya pelaburan. Mega Plus gabungkan pelaburan dengan jumlah perlindungan Takaful, jadi kedua-duanya buat kerja yang berbeza.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau sesuatu berlaku pada anda sebelum pelaburan anda sempat membesar, berapa banyak perlindungan yang keluarga anda perlukan serta-merta?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Boleh ke saya keluarkan duit tu?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Ada ciri pengeluaran, tapi keluarkan duit boleh mengurangkan nilai akaun dan mungkin juga menjejaskan Basic Sum Covered atau tahap kemampanan sijil anda.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Anda rancang nak guna duit ni secara berkala, atau ia memang untuk matlamat jangka panjang?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Elakkan cakap:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Ya, ia fleksibel sepenuhnya.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Fleksibel tidak bermakna tanpa kesan. Dokumen dalaman menyatakan bahawa serahan separa boleh mengurangkan Basic Sum Covered secara automatik dalam situasi tertentu."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Boleh ke nilai pelaburan turun?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Ya. Ia berkaitan pelaburan, jadi nilainya boleh naik atau turun. Sebab tu pemilihan dana perlu padan dengan tahap risiko pelaburan yang anda selesa ambil.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Kalau akaun anda turun sementara masa tahun pasaran lemah, anda akan panik dan keluarkan, atau anda selesa pegang untuk jangka panjang?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Jawapan itu penting sebelum memilih dana."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Kalau saya berhenti bayar, pelan akan terus berjalan dari pelaburan tu ke?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Mungkin untuk beberapa tempoh kalau ada nilai akaun yang cukup untuk tampung caj, tapi ia bukan sesuatu yang saya syorkan untuk anda rancang bergantung padanya. Bila akaun dah tak dapat tampung caj, sijil akhirnya boleh luput.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Adakah caruman bulanan ni masih mampu diuruskan masa bulan kewangan yang agak sempit?\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "igreat-majestik",
+    "notionId": "3bf58ebd-2891-80dd-a0ac-f82549b43956",
+    "slug": "igreat-majestik",
+    "name": "i-Great Majestik",
+    "segment": "Savings",
+    "image": "./assets/notion/product-majestik.png",
+    "summary": "Pelan Takaful Hibrid Simpanan Tradisional dengan Tawaran Terbitan Terjamin (GIO) untuk matlamat masa hadapan berdisiplin, dilengkapi Early Enhancer Bonus, Investment Booster tahunan dan Maturity Booster sehingga 400%.",
+    "youtubeId": "AeOHtwp8PYs",
+    "downloads": [
+      {
+        "label": "Slaid i-Great Majestik",
+        "url": "https://drive.google.com/file/d/1wK89kX504Ow1fQekYBOAWtr9Ns_VDCJ6/view?usp=sharing",
+        "note": "Gunakan untuk belajar produk, penerangan rider dan ulang kaji dalaman."
+      },
+      {
+        "label": "Helaian Pendedahan Produk (PDS)",
+        "url": "https://drive.google.com/file/d/1nnMkTP6R1dpTGveJtXG4U4dLv91o58Wb/view?usp=sharing",
+        "note": "Gunakan semasa menyemak terma produk terkini, manfaat, pengecualian, caj dan perincian rider."
+      },
+      {
+        "label": "Risalah Produk (Brochure)",
+        "url": "https://drive.google.com/file/d/1paine8DCSRTV3i5ewm7x6iny_fgk_5Nr/view?usp=sharing",
+        "note": "Gunakan untuk gambaran ringkas manfaat produk dan contoh."
+      }
+    ],
+    "blocks": [
+      {
+        "type": "callout",
+        "icon": "🧭",
+        "color": "purple",
+        "title": "Sekilas Pandang i-Great Majestik",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "i-Great Majestik ialah pelan Takaful Hibrid Simpanan Tradisional. Majestik adalah untuk seseorang yang mahu mengetepikan wang secara sistematik bagi matlamat masa hadapan, sambil mempunyai perlindungan Takaful terbina di sekeliling pelan tersebut."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Spesifikasi Ringkas"
+      },
+      {
+        "type": "table",
+        "headers": ["Spesifikasi", "Perincian"],
+        "rows": [
+          ["**Tujuan Utama**", "Pelan Takaful Hibrid Simpanan Tradisional jangka panjang yang membantu klien menabung secara sistematik untuk matlamat masa hadapan dengan perlindungan Takaful terbina."],
+          ["**Min Sum Covered / Tempoh**", "Tempoh perlindungan **10, 15, 20, 25 atau 30 tahun**. Produk **Guaranteed Issuance Offer (GIO)**. TPD tersedia sebelum umur 70 tahun hari lahir berikutnya (had TPD keseluruhan **RM2 juta**). Manfaat Kematian Akibat Kemalangan Tambahan sebelum umur 50 tahun hari lahir berikutnya."],
+          ["**Tempoh Caruman**", "**3 Pay 10**, **5 Pay 15**, **10 Pay 20**, **10 Pay 25**, dan **20 Pay 30**."],
+          ["**Manfaat Terbina Utama**", "**Early Enhancer Bonus** (5% pada penghujung Tahun 1 & 2 ke dalam PIA); **Investment Booster** tahunan (5% hingga 30% ke dalam PUA); **Maturity Booster** (80% hingga 400% daripada Caruman Asas tahunan); perlindungan Kematian & TPD (Prevailing Sum Covered = 105% jumlah Caruman Asas dibayar tolak Investment Booster dikreditkan); Kematian Akibat Kemalangan Tambahan (100% / 300% sebelum umur 50)."],
+          ["**Rider Pilihan**", "**i-Saver Rider** (menambah bahagian simpanan berkaitan pelaburan ke dalam dana patuh Shariah, nilai tidak dijamin)."]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Apa Itu Majestik",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "i-Great Majestik terutamanya ialah **pelan Takaful simpanan jangka panjang**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Klien memilih berapa lama mereka mahu mencarum dan berapa lama mereka mahu pelan itu berjalan."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Sebahagian pelan membina nilai dalam **Participant's Individual Account (PIA)**. Pelan ini juga menyediakan **Investment Booster**, yang dikreditkan ke dalam Participant's Unit Account (PUA) mengikut jadual yang terpakai."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Klien juga boleh menambah **i-Saver Rider** pilihan jika mahu memperuntukkan wang tambahan ke dalam dana pelaburan patuh Shariah yang diuruskan secara profesional."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Perkara penting untuk difahami oleh ejen ialah:"
+                },
+                {
+                  "type": "quote",
+                  "text": "Majestik **bukan sekadar akaun pelaburan** dan ia **bukan terutamanya pelan Hibah tinggi**."
+                },
+                {
+                  "type": "paragraph",
+                  "text": "Kegunaan paling kuatnya ialah membantu klien membina wang secara sistematik ke arah matlamat masa hadapan sambil masih mempunyai perlindungan sepanjang perjalanan."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "❓",
+              "color": "green",
+              "title": "Paling Sesuai Untuk",
+              "blocks": [
+                {
+                  "type": "paragraph",
+                  "text": "Pertimbangkan Majestik untuk klien yang:"
+                },
+                {
+                  "type": "list",
+                  "ordered": false,
+                  "items": [
+                    "Mahukan **pelan simpanan paksa atau berdisiplin**",
+                    "Sukar untuk menabung secara konsisten sendiri",
+                    "Merancang untuk persaraan",
+                    "Mahu membina jumlah tunai sekaligus masa hadapan",
+                    "Mahu mencipta dana pendidikan",
+                    "Mahu membina dana legasi",
+                    "Lebih suka mencarum untuk tempoh tetap dan bukannya selama-lamanya",
+                    "Mahukan sedikit perlindungan sambil menyimpan",
+                    "Suka idea bonus kerana mengekalkan pelan secara konsisten",
+                    "Mungkin sukar layak untuk produk perlindungan yang memerlukan pengunderaitan penuh"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "level": 3,
+                  "text": "Prospek Tipikal"
+                },
+                {
+                  "type": "quote",
+                  "text": "\"Gaji saya okay, tapi entah macam mana tiap-tiap bulan duit habis macam tu saja. Saya nak sesuatu yang paksa saya menyimpan untuk 10-20 tahun akan datang.\""
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "**Tip:** Bahagian bertanda ▶ boleh diklik atau dibuka untuk perincian lanjut, penerangan jualan dan tip ejen."
+      },
+      {
+        "type": "callout",
+        "icon": "🛡️",
+        "color": "blue",
+        "title": "Manfaat & Ciri Utama",
+        "blocks": [
+          {
+            "type": "columns",
+            "items": [
+              [
+                {
+                  "type": "toggle",
+                  "title": "💰 Tempoh Caruman & Perlindungan Fleksibel",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Gabungan yang tersedia termasuk:"
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Tempoh Caruman", "Tempoh Perlindungan"],
+                      "rows": [
+                        ["**3 tahun**", "10 tahun"],
+                        ["**5 tahun**", "15 tahun"],
+                        ["**10 tahun**", "20 tahun"],
+                        ["**10 tahun**", "25 tahun"],
+                        ["**20 tahun**", "30 tahun"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ini membolehkan klien memilih antara:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Membayar lebih dalam tempoh yang lebih singkat, atau",
+                        "Mengagihkan caruman dalam tempoh yang lebih panjang"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "📈 Investment Booster",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Bermula dari penghujung **tahun sijil pertama**, Investment Booster boleh dikreditkan setiap tahun selagi sijil kekal layak. Peratusannya bergantung kepada tahun sijil serta tempoh bayaran/perlindungan yang dipilih."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Gambaran ringkas:"
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Tahun Sijil", "Investment Booster"],
+                      "rows": [
+                        ["Tahun 1-5", "**5% daripada Caruman Asas tahunan**"],
+                        ["Tahun 6-10", "**10%**"],
+                        ["Tahun-tahun berikutnya", "**20%**"],
+                        ["Tahun 26-30 bagi 20Pay30", "**30%**"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Booster yang terpakai dikreditkan ke dalam Participant's Unit Account (PUA). Sijil mesti kekal berkuat kuasa dan caruman mesti dibayar tepat pada masanya serta terkini."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jika booster terlepas kerana caruman tidak terkini, booster yang terlepas itu **tidak akan dibayar balik kemudian**."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🎁 Early Enhancer Bonus",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Pada penghujung tahun sijil **1 dan 2**, klien yang layak menerima **5% daripada Caruman Asas tahunan** dikreditkan ke dalam Participant's Individual Account (PIA)."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Sijil mesti berkuat kuasa dan caruman mesti dibayar tepat pada masanya serta terkini. Jika Early Enhancer Bonus terlepas, ia tidak akan dibayar secara retrospektif kemudian."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🏁 Maturity Booster",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jika pelan mencapai tempoh matang dan caruman yang diperlukan dibayar sehingga terkini, Maturity Booster tambahan akan dibayar."
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Pelan", "Maturity Booster"],
+                      "rows": [
+                        ["**3 Pay 10**", "80% daripada Caruman Asas tahunan"],
+                        ["**5 Pay 15**", "95%"],
+                        ["**10 Pay 20**", "300%"],
+                        ["**10 Pay 25**", "330%"],
+                        ["**20 Pay 30**", "400%"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ini dibayar daripada Dana Pemegang Saham (Shareholder Fund), tertakluk kepada syarat pelan."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "✅ Tawaran Terbitan Terjamin (Guaranteed Issuance Offer / GIO)",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Dokumen produk menyifatkan Majestik sebagai produk **Guaranteed Issuance Offer (GIO)**. Ini menjadikan Majestik berbaloi diterokai untuk klien yang mungkin sukar mendapatkan produk yang memerlukan pengunderaitan perubatan penuh."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Namun begitu, jangan janjikan bahawa setiap manfaat tersedia tanpa syarat. Sentiasa semak peraturan permohonan dan kelayakan terkini sebelum membuat cadangan akhir."
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "toggle",
+                  "title": "💵 Manfaat Matang",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Pada tempoh matang, pembayaran yang terpakai terdiri daripada:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "**Maturity Booster**",
+                        "Nilai Tunai yang berbaki dalam **PIA**",
+                        "Jumlah Nilai Akaun yang berbaki dalam **PUA**"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ini termasuk nilai terpakai daripada Investment Booster dan i-Saver Rider pilihan."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🛡️ Perlindungan Kematian",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jika Orang Yang Dilindungi meninggal dunia sebelum matang, pembayaran bergantung kepada:"
+                    },
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Punca kematian",
+                        "Tahun sijil",
+                        "Prevailing Sum Covered",
+                        "Nilai Tunai dalam PIA",
+                        "Jumlah Nilai Akaun dalam PUA"
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Bagi kematian akibat kemalangan, struktur manfaat umum menggunakan mana yang lebih tinggi antara Prevailing Sum Covered atau Nilai Tunai dalam PIA, ditambah nilai PUA yang terpakai."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Pelan mentakrifkan **Prevailing Sum Covered** sebagai: **105% daripada jumlah Caruman Asas dibayar tolak Investment Booster yang telah dikreditkan**, tertakluk kepada terma sijil."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "♿ Perlindungan Hilang Upaya Kekal dan Menyeluruh (TPD)",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Perlindungan TPD tersedia sebelum ulang tahun sijil yang berkenaan apabila Orang Yang Dilindungi mencapai **umur 70 tahun hari lahir berikutnya**."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Struktur pembayaran lazimnya mengikut mana yang lebih tinggi antara Prevailing Sum Covered atau Nilai Tunai dalam PIA, ditambah nilai PUA yang terpakai."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Had TPD keseluruhan sebanyak **RM2 juta** terpakai bagi setiap Orang Yang Dilindungi merentasi sijil berkaitan yang dinyatakan dalam dokumen produk."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🚗 Manfaat Kematian Akibat Kemalangan Tambahan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Sebelum ulang tahun sijil yang berkenaan apabila Orang Yang Dilindungi mencapai umur 50 tahun hari lahir berikutnya, manfaat kematian akibat kemalangan tambahan boleh terpakai. Menurut dokumen produk:"
+                    },
+                    {
+                      "type": "table",
+                      "headers": ["Situasi Kematian Akibat Kemalangan", "Manfaat Tambahan"],
+                      "rows": [
+                        ["Kemalangan di Malaysia", "**100% daripada Jumlah Pembayaran (Total Payout)**"],
+                        ["Kemalangan pengangkutan awam / bangunan awam tertentu di Malaysia", "**300%**"],
+                        ["Kemalangan di luar Malaysia", "**300%**"]
+                      ]
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ini dibayar di atas manfaat kematian asas yang terpakai, tertakluk kepada terma produk."
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "📊 i-Saver Rider Pilihan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Klien yang mahu memasukkan wang tambahan ke dalam dana pelaburan boleh melampirkan i-Saver Rider. Ini menambah bahagian simpanan berkaitan pelaburan kepada pelan."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Nilainya akan bergantung kepada prestasi sebenar dana dan **tidak dijamin**."
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Ejen hendaklah mengasingkan dengan jelas antara **manfaat produk yang dijamin / ditetapkan** daripada **nilai akaun berkaitan pelaburan yang bergantung kepada prestasi pasaran.**"
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cara Position Majestik"
+      },
+      {
+        "type": "callout",
+        "icon": "🎯",
+        "color": "yellow",
+        "title": "Idea Teras",
+        "blocks": [
+          {
+            "type": "quote",
+            "text": "**Mulakan Dengan Matlamat.**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Jangan mulakan dengan Investment Booster, Maturity Booster dan Early Enhancer Bonus."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mulakan dengan: **\"Apa yang anda cuba pastikan anda ada duitnya untuk 10, 20 atau 30 tahun dari sekarang?\"**"
+          },
+          {
+            "type": "paragraph",
+            "text": "Jawapan yang mungkin termasuk persaraan, pendidikan, rumah, modal perniagaan, ibu bapa, legasi atau sekadar mempunyai wang pada masa depan. Kemudian position Majestik sebagai **sistem yang membantu mereka sampai ke sana**."
+          }
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "💬",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Untuk Seseorang Yang Susah Menyimpan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Tanya: \"Kalau anda cuba simpan RM300 setiap bulan sendiri selama tiga tahun lepas, berapa banyak yang jujurnya masih ada dalam akaun hari ini?\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Jika jawapannya \"Mungkin tak ada apa-apa,\" terangkan: **\"Di situlah sesuatu yang berstruktur membantu. Anda wujudkan satu komitmen khusus untuk diri anda pada masa depan, bukannya mengharap ada duit lebih setiap bulan.\"**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🌳",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Untuk Persaraan",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jangan panggil Majestik sebagai keseluruhan pelan persaraan klien."
+                    },
+                    {
+                      "type": "quote",
+                      "text": "\"Anggap pelan ni sebagai satu bakul dalam perancangan persaraan anda. KWSP mungkin satu bakul, pelaburan satu lagi, dan ini jadi satu dana berdisiplin berasingan yang anda bina untuk diri sendiri.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Untuk seseorang tanpa simpanan KWSP yang kukuh: **\"Anda sedang mencipta bakul persaraan tambahan anda sendiri dan bukannya bergantung pada satu sumber sahaja nanti.\"**"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🎓",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Untuk Ibu Bapa",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jangan terus cakap: \"Ini pelan pendidikan.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Tanya: **\"Bila anak anda masuk umur universiti nanti, anda lebih rela mula cari RM50,000 masa tu, atau sediakan duit tu perlahan-lahan dari sekarang?\"**"
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Kemudian susun tempoh pelan mengikut garis masa anak di mana bersesuaian."
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "📈",
+              "color": "green",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "Untuk Klien Dengan Pelaburan Sedia Ada",
+                  "blocks": [
+                    {
+                      "type": "paragraph",
+                      "text": "Jangan berhujah bahawa Majestik lebih baik daripada saham, ASB atau unit trust."
+                    },
+                    {
+                      "type": "quote",
+                      "text": "\"Pelaburan anda tu untuk pertumbuhan. Yang ini boleh berfungsi untuk tujuan berbeza: duit berdisiplin yang anda sengaja ketepikan untuk satu tarikh masa hadapan yang khusus.\""
+                    },
+                    {
+                      "type": "paragraph",
+                      "text": "Kemudian nilai sama ada struktur tambahan itu benar-benar memberi nilai tambah."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "🗣️",
+        "color": "green",
+        "blocks": [
+          {
+            "type": "toggle",
+            "title": "Penerangan Mudah Untuk Klien",
+            "blocks": [
+              {
+                "type": "paragraph",
+                "text": "\"Majestik ni pada asasnya pelan simpanan dan perlindungan."
+              },
+              {
+                "type": "paragraph",
+                "text": "Anda pilih berapa lama nak mencarum, contohnya 3, 5, 10 atau 20 tahun, dan pelan tu berjalan untuk tempoh yang dipilih."
+              },
+              {
+                "type": "paragraph",
+                "text": "Sambil anda bina duit tu, pelan ni bagi perlindungan kalau sesuatu berlaku kepada anda."
+              },
+              {
+                "type": "paragraph",
+                "text": "Kalau anda kekal konsisten, ada manfaat tambahan sepanjang perjalanan, termasuk Investment Booster tahunan dan Maturity Booster bila anda habiskan pelan."
+              },
+              {
+                "type": "paragraph",
+                "text": "Jadi sebab utama untuk ambil bukanlah sebab anda nak kad perubatan atau Hibah besar. Ia sebab anda nak pastikan sejumlah duit anda betul-betul sampai ke masa depan anda.\""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Alat Jualan"
+      },
+      {
+        "type": "columns",
+        "items": [
+          [
+            {
+              "type": "callout",
+              "icon": "🧰",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "🧩 Konsep Yang Disyorkan",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "[Education Funding](#concept/education-funding) - membina dana ke arah tarikh akhir pendidikan yang diketahui",
+                        "[Roots & Trees](#concept/roots-and-trees) - membina akar persaraan dan pendapatan masa hadapan",
+                        "[Technical Retirement Concept](#concept/technical-retirement) - melangkah ke perbincangan persaraan yang lebih analitikal",
+                        "[Circle Of Life](#concept/circle-of-life) - menghubungkan simpanan hari ini kepada kehidupan kewangan klien yang lebih besar"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "toggle",
+                  "title": "🧮 Contoh Kes Berguna",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "Ibu bapa yang membina dana pendidikan masa hadapan",
+                        "Dewasa bekerja yang membina bakul persaraan tambahan",
+                        "Klien yang sukar menabung secara konsisten tanpa struktur",
+                        "Klien yang menyediakan jumlah tunai sekaligus masa hadapan untuk matlamat jelas",
+                        "Klien yang mahukan simpanan jangka panjang berdisiplin bersama perlindungan sepanjang tempoh"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "callout",
+              "icon": "🎭",
+              "color": "blue",
+              "blocks": [
+                {
+                  "type": "toggle",
+                  "title": "💬 Idea Latihan Perbualan",
+                  "blocks": [
+                    {
+                      "type": "list",
+                      "ordered": false,
+                      "items": [
+                        "\"Kenapa saya kena guna Takaful untuk menyimpan?\"",
+                        "\"Saya boleh simpan sendiri saja.\"",
+                        "Perbualan matlamat pendidikan",
+                        "Perbualan bakul persaraan",
+                        "Semakan kemampuan dan komitmen jangka panjang"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "➡️",
+        "color": "blue",
+        "title": "Teruskan Pembelajaran",
+        "blocks": [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              "[Concept Selling](#module/concept-selling) - latih Education Funding, Roots & Trees dan Technical Retirement.",
+              "[Objection Handling](#module/objection-handling) - latih bantahan nilai, tangguh dan komitmen jangka panjang.",
+              "[Prospecting & Scripts](#module/prospecting-scripts) - latih perbualan berasaskan matlamat dan follow-up."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Bantahan Lazim"
+      },
+      {
+        "type": "quote",
+        "text": "**Gunakan ini sebagai panduan perbualan, bukan skrip untuk dihafal bulat-bulat.**"
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Kenapa tak saya simpan saja duit tu sendiri?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka sebenarnya maksudkan:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"Saya tak nampak kenapa saya perlukan pelan Takaful untuk menabung.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Anda memang boleh simpan sendiri. Kalau anda berdisiplin dan anda tahu anda tak akan sentuh duit tu, simpan sendiri boleh berjaya dengan baik. Majestik lebih berguna untuk orang yang nak struktur, perlindungan dan komitmen jangka panjang di sekeliling duit tu.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Masa anda cuba simpan untuk matlamat jangka panjang sebelum ni, selalunya anda memang biarkan duit tu tak disentuh ke?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Elakkan cakap:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Anda tak akan menyimpan kalau tak ambil ni.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Ayat begitu kedengaran menghina dan berkemungkinan salah."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Adakah pulangannya dijamin?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka sebenarnya maksudkan:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"Berapa tepat yang saya akan dapat balik?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Sebahagian pelan adalah manfaat yang ditetapkan, manakala nilai akaun berkaitan pelaburan bergantung pada prestasi sebenar dana. Jadi saya tak nak beritahu anda semuanya dijamin sedangkan ia tidak begitu.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian tunjukkan Benefit Illustration sebenar."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Nak saya asingkan manfaat yang dijamin/ditetapkan daripada unjuran nilai pelaburan supaya lebih mudah dilihat?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Jumlah matang nampak tak berapa tinggi.\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Apa yang mungkin mereka sebenarnya maksudkan:**"
+          },
+          {
+            "type": "paragraph",
+            "text": "\"Saya jangkakan pulangan macam pelaburan.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Adil pandangan tu. Majestik tak direka semata-mata untuk maksimumkan pulangan pelaburan. Sebahagian daripada apa yang anda bayar ialah untuk perlindungan Takaful dan struktur yang pastikan pelan ni terus bergerak ke arah matlamat tu.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Keutamaan utama anda ialah pertumbuhan pelaburan maksimum, atau mempunyai pelan simpanan berstruktur dengan perlindungan terlampir?\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Jika jawapan mereka semata-mata pulangan maksimum, Majestik mungkin bukan penyelesaian terbaik."
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Kenapa saya kena kunci duit saya lama sangat?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Itu sebenarnya sebahagian daripada tukar gantinya. Pelan jangka panjang berkesan sebab duit tu memang diniatkan untuk matlamat jangka panjang. Kalau anda rasa anda kerap perlukan akses pada duit ni, kita mungkin patut kurangkan jumlahnya atau guna penyelesaian yang lebih cair.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "**Soalan susulan:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Berapa jumlah yang anda boleh komited dengan selesa tanpa perlukan duit ni untuk kecemasan biasa?\""
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "color": "orange",
+        "title": "\"Macam mana kalau tiba-tiba saya tak mampu bayar caruman?\"",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "**Respons natural:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Itu sesuatu yang kita patut fikirkan sebelum mula. Pelan ni ada peraturan mengenai caruman yang terlepas, dan sesetengah bonus boleh terlepas kalau caruman tak terkini.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Kemudian terangkan hanya pilihan yang relevan berdasarkan terma sijil terkini."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Elakkan cakap:**"
+          },
+          {
+            "type": "quote",
+            "text": "\"Tak apa, nanti boleh bayar kemudian.\""
+          },
+          {
+            "type": "paragraph",
+            "text": "Investment Booster atau Early Enhancer Bonus yang terlepas mungkin tidak boleh didapatkan semula kemudian."
+          }
+        ]
+      }
+    ]
+  }
+]

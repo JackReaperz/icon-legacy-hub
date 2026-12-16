@@ -1,5 +1,5 @@
 /**
- * Icon Legacy Knowledge Hub & LMS — Configuration
+ * Icon Legacy Knowledge Hub & LMS - Configuration
  *
  * Connected to Firebase project: icon-legacy-hub
  */

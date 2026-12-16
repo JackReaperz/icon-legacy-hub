@@ -1,0 +1,1954 @@
+{
+  "meta": {
+    "title": "Icon Legacy : Knowledge Hub",
+    "subtitle": "Pangkalan Ilmu & LMS Agensi Great Eastern Takaful",
+    "unitManager": "Mushir",
+    "syncedAt": "2026-12-16T15:52:00+08:00",
+    "source": "notion-live-seed"
+  },
+  "home": {
+    "roadmapImage": "./assets/notion/first-7-days-emerald-home.svg",
+    "welcomeVideo": {
+      "title": "Tonton: Mesej Aluan daripada Pengurus Unit Mushir",
+      "subtitle": "Ruang video tersedia untuk rakaman aluan Pengurus Unit Mushir (tampal pautan YouTube selepas dirakam).",
+      "youtubeId": ""
+    },
+    "managerWelcome": {
+      "label": "DARI MEJA PENGURUS UNIT MUSHIR",
+      "headline": "Selamat datang ke Icon Legacy Knowledge Hub.",
+      "paragraphs": [
+        "Dalam industri ini, kejayaan anda berkait rapat dengan kepantasan anda bertindak dan kedalaman ilmu anda. Kami membina platform ini untuk memberi anda kelebihan dari hari pertama lagi. Tiada teka-teki di sini. Setiap skrip, sistem dan strategi produk yang anda perlukan untuk melindungi keluarga, menutup kes bernilai tinggi, serta membina kerjaya Takaful yang kukuh ada di dalam ini.",
+        "Kuasai asas dalam hub ini, percayakan prosesnya, dan ambil tindakan yang besar.",
+        "Saya benar-benar percaya kita adalah yang terbaik dan kita mampu menyediakan perlindungan terbaik kepada bakal klien kita di luar sana."
+      ],
+      "signOff": "- Mushir, Pengurus Unit, Icon Legacy"
+    },
+    "introText": "Anda tidak perlu belajar semua benda sekaligus. Baca **Sales & Mindset** dahulu, kemudian mulakan **7 Hari Pertama Anda**. Gunakan Product Academy untuk faham produk, kemudian kembali ke Prospecting, Concept Selling dan Objection Handling apabila anda mula bercakap dengan orang sebenar. Matlamatnya mudah: **belajar sedikit, praktis, guna, kemudian datang semula untuk bahagian seterusnya.**",
+    "quickPaths": [
+      {
+        "icon": "🐣",
+        "title": "Ejen Baru",
+        "text": "Baca Sales & Mindset dahulu. Kemudian mulakan Hari 1 dalam 7 Hari Pertama Anda di bawah: pelajari asas perubatan dan bina senarai prospek pertama anda.",
+        "actionLabel": "Mula Sales & Mindset",
+        "route": "#module/sales-mindset"
+      },
+      {
+        "icon": "🎯",
+        "title": "Buat persediaan jumpa klien",
+        "text": "Semak produk berkaitan dalam Product Academy, kemudian guna Concept Selling untuk berlatih terangkan keperluan sebelum produk.",
+        "actionLabel": "Buka Product Academy",
+        "route": "#module/product-academy"
+      },
+      {
+        "icon": "💬",
+        "title": "Tersangkut semasa jualan",
+        "text": "Gunakan Objection Handling untuk faham apa yang klien mungkin maksudkan sebenarnya dan berlatih guna LAER.",
+        "actionLabel": "Buka Objection Handling",
+        "route": "#module/objection-handling"
+      }
+    ],
+    "whenYouGetStuck": [
+      {
+        "icon": "🤔",
+        "title": "\"Saya tak faham produk ni.\"",
+        "text": "Kembali ke Product Academy dan fokus pada tujuan utama produk itu dahulu.",
+        "route": "#module/product-academy"
+      },
+      {
+        "icon": "💬",
+        "title": "\"Saya tak tahu nak cakap apa.\"",
+        "text": "Gunakan Prospecting & Scripts. Pilih situasi yang paling dekat dengan anda dan olah contoh itu secara natural.",
+        "route": "#module/prospecting-scripts"
+      },
+      {
+        "icon": "🧠",
+        "title": "\"Saya tahu produk, tapi tak pandai nak terangkan kenapa ia penting.\"",
+        "text": "Gunakan Concept Selling dan berlatih satu konsep visual yang ringkas.",
+        "route": "#module/concept-selling"
+      },
+      {
+        "icon": "😶",
+        "title": "\"Klien bagi bantahan dan saya terus kaku.\"",
+        "text": "Itu perkara biasa. Buka Objection Handling dan berlatih LAER dengan bantahan yang paling hampir.",
+        "route": "#module/objection-handling"
+      }
+    ],
+    "first7Days": [
+      {
+        "key": "day1",
+        "day": "Hari 1",
+        "focus": "🏥 Perubatan + Mulakan Senarai Anda",
+        "whatYouDo": "Pelajari i-Great Evo MediShield & Evolusi dalam Product Academy. Mulakan membina Shooting List anda.",
+        "target": "20 prospek disenaraikan + faham kegunaan utama Evo",
+        "route": "#product/igreat-evo-evolusi"
+      },
+      {
+        "key": "day2",
+        "day": "Hari 2",
+        "focus": "📚 Kenali Produk Teras Anda",
+        "whatYouDo": "Pelajari tujuan utama Nova, Chinta, Majestik, Mega Plus dan Yaqeen. Jangan hafal setiap ciri lagi. Fokus pada masalah utama yang setiap produk direka untuk selesaikan. Tambah lagi nama dalam Shooting List anda.",
+        "target": "40 prospek kesemuanya • terangkan tujuan utama setiap produk teras dalam bahasa mudah",
+        "route": "#module/product-academy"
+      },
+      {
+        "key": "day3",
+        "day": "Hari 3",
+        "focus": "🎯 Mula Prospecting",
+        "whatYouDo": "Gunakan bahagian Prospecting untuk pilih siapa mahu didekati dan caranya. Hubungi 5-10 orang daripada senarai anda.",
+        "target": "5-10 pendekatan dibuat + respons direkodkan",
+        "route": "#module/prospecting-scripts"
+      },
+      {
+        "key": "day4",
+        "day": "Hari 4",
+        "focus": "💬 Belajar Mengendalikan Perbualan",
+        "whatYouDo": "Gunakan Prospecting & Scripts untuk berlatih membuka perbualan, bertanya soalan dan membawa ke arah temu janji. Teruskan outreach anda di mana perlu.",
+        "target": "1 latihan perbualan • sasarkan 3 temu janji / follow-up",
+        "route": "#module/prospecting-scripts"
+      },
+      {
+        "key": "day5",
+        "day": "Hari 5",
+        "focus": "🛡️ Terangkan Keperluan + Tangani Bantahan",
+        "whatYouDo": "Berlatih satu pelajaran Concept Selling supaya anda boleh terangkan masalah kewangan sebelum produk. Kemudian berlatih tiga bantahan biasa menggunakan LAER. Gunakan Product Academy untuk padankan keperluan klien dengan produk yang sesuai.",
+        "target": "1 konsep dilatih • 3 bantahan dilatih • 2 padanan keperluan → produk",
+        "route": "#module/concept-selling"
+      },
+      {
+        "key": "day6",
+        "day": "Hari 6",
+        "focus": "🎭 Gabungkan Semuanya",
+        "whatYouDo": "Berlatih satu perbualan klien yang lengkap dari pembukaan → soalan → konsep / keperluan → cadangan → bantahan → langkah seterusnya. Buat follow-up dengan prospek yang dihubungi sebelum ini.",
+        "target": "1 roleplay penuh selesai • follow-up prospek dibuat",
+        "route": "#module/objection-handling"
+      },
+      {
+        "key": "day7",
+        "day": "Hari 7",
+        "focus": "✅ Semak Minggu Anda",
+        "whatYouDo": "Lihat semula bahagian yang terasa sukar. Semak semula pelajaran Product Academy, Prospecting, Concept Selling atau Objection Handling yang berkaitan. Lengkapkan semakan pengetahuan produk yang telah dipelajari, kemudian pilih satu kemahiran untuk diperbaiki pada Minggu 2.",
+        "target": "1 semakan kendiri ringkas selesai • fokus Minggu 2 jelas",
+        "route": "#quizzes"
+      }
+    ],
+    "week1Targets": [
+      "Senaraikan 40 Prospek dalam Shooting List",
+      "5-10 Pendekatan Dibuat",
+      "Sasarkan 3 Temu Janji / Follow-Up",
+      "2 Padanan Keperluan → Produk",
+      "1 Konsep + 3 Bantahan Dilatih",
+      "1 Roleplay Penuh",
+      "Fokus Minggu 2 Ditulis"
+    ],
+    "featuredVideo": {
+      "title": "Universal Concept Presentation for Insurance Sales",
+      "youtubeId": "hV_rDPEpLEc",
+      "url": "https://youtu.be/hV_rDPEpLEc?si=t8SUOWK_gWZgrUEy"
+    },
+    "rookieReminders": {
+      "quote": "You don't have to be great to start, but you have to start to be great.",
+      "author": "Zig Ziglar",
+      "points": [
+        "**Anda tidak perlu tahu segala-galanya sebelum bercakap dengan orang.** Belajar secukupnya untuk bermula, kemudian terus perbaiki.",
+        "**Tanya sebelum mencadang.** Produk yang betul bermula dengan memahami orang itu dahulu.",
+        "**Fahami ideanya, bukan sekadar skrip.** Perbualan menjadi lebih natural apabila anda faham apa yang anda cuba capai.",
+        "**\"Belum masa lagi\" bukan satu kegagalan.** Kadangkala langkah seterusnya yang berguna hanyalah follow-up kemudian.",
+        "**Tugas anda adalah memahami keperluan dan bantu jika mampu.** Tidak semua perbualan perlu berakhir dengan jualan."
+      ]
+    },
+    "everydayTools": [
+      {
+        "icon": "📱",
+        "name": "i-Great Partner (IGP)",
+        "desc": "Buat sebut harga & e-submission",
+        "url": "http://igreatpartner.greateasterntakaful.com/",
+        "external": true
+      },
+      {
+        "icon": "📊",
+        "name": "Prospect Shooting List",
+        "desc": "Templat Google Sheet untuk rekod 40+ nama",
+        "url": "https://docs.google.com/spreadsheets/d/1TYirLC7j8F3UYO8gO90-BQrH58Go5tYQ/edit?usp=sharing",
+        "external": true
+      },
+      {
+        "icon": "📝",
+        "name": "Semakan Pengetahuan Evolusi",
+        "desc": "Kuiz terbina LMS: rekod terus ke profil anda",
+        "url": "#quizzes",
+        "external": false
+      }
+    ]
+  },
+  "modules": [
+    {
+      "id": "sales-mindset",
+      "notionId": "26358ebd-2891-8329-9047-01d4f7ee93e5",
+      "slug": "sales-mindset",
+      "title": "Sales & Mindset",
+      "status": "✅ Live",
+      "icon": "🧭",
+      "order": 1,
+      "track": "Mula Di Sini",
+      "summary": "Bina asas yang betul sebelum menekan butang Hantar: atasi keraguan, tabiat identiti, WOOP, dan permainan mental Minggu 1 anda.",
+      "nextSlug": "product-academy",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**Mulakan di sini. Ambil 5 minit yang tenang dan baca dari atas ke bawah.**" },
+            { "type": "paragraph", "text": "Jangan baca sepintas lalu macam buku teks sekolah. Ambil buku nota atau buka nota telefon anda. Semua yang anda bina di Icon Legacy bermula dengan apa yang berlaku dalam kepala anda *sebelum* anda tekan Hantar." }
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "Anda tidak datang ke sini secara kebetulan." },
+        { "type": "paragraph", "text": "Mari berterus terang selama tiga puluh saat." },
+        { "type": "paragraph", "text": "Anda tidak sertai Icon Legacy sebab anda bosan. Anda tidak mendaftar untuk Takaful sebab anda suka baca risalah tengah malam." },
+        { "type": "paragraph", "text": "Anda datang ke sini sebab ada sesuatu dalam hidup anda yang perlu *berubah*." },
+        { "type": "paragraph", "text": "Mungkin anda penat buat kira-kira dalam kepala setiap kali bil sampai. Mungkin anda mahu hulur duit kepada ibu bapa tanpa perlu semak baki bank secara diam-diam dulu. Mungkin, jauh di sudut hati, anda cuma mahu lihat cermin setahun dari sekarang dan rasa *bangga betul* dengan sesuatu yang anda bina dengan tangan sendiri." },
+        { "type": "paragraph", "text": "Dan sebelum kita pergi satu baris lagi?" },
+        { "type": "paragraph", "text": "**Hormat untuk anda.** Serius." },
+        { "type": "paragraph", "text": "Kebanyakan orang habiskan seumur hidup merungut tentang gaji mereka, berharap benda berubah, tetapi tidak buat *apa-apa*. Anda pula berani angkat tangan. Anda melangkah masuk ke kerjaya di mana pendapatan anda bergantung pada keberanian, konsistensi, dan sejauh mana anda berkhidmat untuk orang sebenar. Itu sahaja sudah perlukan keberanian." },
+        { "type": "paragraph", "text": "**Sekarang mari cakap tentang bahagian yang tiada siapa bagi amaran...**" },
+        { "type": "paragraph", "text": "Anda buka senarai prospek anda. Anda pilih nama paling atas. Anda buka WhatsApp." },
+        { "type": "paragraph", "text": "Anda taip *\"Hey, lama tak sembang!\"* ... lepas itu padam. Anda taip ayat yang lebih lancar ... lepas itu padam juga." },
+        { "type": "paragraph", "text": "Tiba-tiba, otak anda mula main filem seram: *Macam mana kalau dia tinggal blue tick? Macam mana kalau dia screenshot dan gelak dalam group chat? Macam mana kalau dia fikir aku ni ejen insurans yang memaksa lagi?*" },
+        { "type": "paragraph", "text": "Jadi anda tutup WhatsApp." },
+        { "type": "paragraph", "text": "Anda buka video latihan lain pula. *Kononnya nak \"lebih bersedia.\"*" },
+        { "type": "paragraph", "text": "Dua jam berlalu. Anda rasa sibuk. Anda rasa berilmu." },
+        { "type": "paragraph", "text": "**Mesej dihantar: KOSONG.**" },
+        { "type": "paragraph", "text": "Dan rasa berat yang senyap dalam dada anda pukul 10 malam itu? Itu bukan malas. Itu bukan kurang bakat." },
+        { "type": "paragraph", "text": "**Itu ketakutan yang memakai topeng produktiviti.**" },
+        {
+          "type": "callout",
+          "icon": "🧠",
+          "color": "blue",
+          "title": "Apa Itu Mindset Sebenarnya",
+          "blocks": [
+            { "type": "paragraph", "text": "Mindset bukan positif palsu atau menjerit depan cermin. Ia hanyalah himpunan kepercayaan halimunan yang berjalan di latar belakang otak anda. Ia menentukan sama ada anda tekan Hantar atau tutup aplikasi. Ia menentukan sama ada satu mesej tidak berbalas merosakkan seluruh minggu anda, atau jadi bahan bakar untuk panggilan seterusnya." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🌱 1. Tengok apa yang anda SUDAH ada" },
+        { "type": "paragraph", "text": "Ejen baru suka beritahu diri sendiri: *\"Saya bermula dari kosong.\"*" },
+        { "type": "paragraph", "text": "Berhenti. Itu tidak betul." },
+        { "type": "paragraph", "text": "Anda tidak masuk ke bidang ini dengan tangan kosong. Anda sudah ada kisah hidup, orang yang percaya pada anda, telinga yang tahu mendengar, dan pasukan yang sedia menyokong anda. Satu-satunya benda yang kurang sekarang ialah *latihan ulangan (reps)*. Bukan magik. Bukan karisma. Cuma latihan ulangan." },
+        {
+          "type": "table",
+          "headers": ["Apa yang anda sudah bawa hari ini", "Apa yang anda masih bina", "Siapa anda sedang jadi"],
+          "rows": [
+            ["Sebab sebenar untuk cari rezeki, berkembang, dan lindungi masa depan anda", "Menghubungkan sebab itu dengan tindakan kecil hari ini", "Seseorang yang terus bergerak walaupun motivasi jatuh"],
+            ["Kenalan yang anda kenal dan keupayaan untuk ikhlas mengambil berat", "Latihan membuka perbualan kerja yang jujur", "Penasihat yang mendekati orang dengan hormat dan tenang"],
+            ["Latihan, skrip, dan akses terus kepada leader anda", "Menerangkan perlindungan secara ringkas dengan suara anda sendiri", "Kecekapan sebenar yang klien boleh rasa dan percaya"],
+            ["Jam yang anda boleh pilih untuk lindungi setiap minggu", "Rutin ringkas (dan cara bangkit semula bila tergelincir)", "Profesional dengan jadual mingguan yang boleh diulang dan diperbesar"]
+          ]
+        },
+        { "type": "paragraph", "text": "Perhatikan betul-betul lajur tengah itu. Berterus terang dengan diri sendiri: *jurang mana yang sebenarnya menghentikan anda hari ini?*" },
+        { "type": "paragraph", "text": "Jadi orang baru bukan sesuatu yang memalukan. Jadi orang baru ialah **kuasa besar** anda. Ia memberi anda kebenaran untuk tanya soalan yang tajam, masuk sesi latihan dalam keadaan tak pasti, dan keluar dengan tahu *tepat* apa yang perlu diperbaiki." },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🔥 2. Beri kerja anda sebab yang betul-betul menggerakkan anda" },
+        { "type": "paragraph", "text": "Ini kebenaran pahit tentang Takaful: **\"Saya nak buat duit lebih\" terlalu lemah.**" },
+        { "type": "paragraph", "text": "Kali pertama kawan buat tak endah mesej anda, \"duit lebih\" tidak akan buat anda angkat telefon semula." },
+        { "type": "paragraph", "text": "Anda perlukan sebab yang anda boleh *rasa* dalam perut anda." },
+        { "type": "paragraph", "text": "Bayangkan hari Selasa sebenar enam bulan dari sekarang. Macam mana rasanya bila semua bil sudah dibayar dan masih ada ruang bernafas? Macam mana rupa wajah mak atau ayah anda bila anda uruskan sesuatu untuk mereka tanpa berfikir dua kali? Macam mana rasanya tahu anda bantu sebuah keluarga muda kunci perlindungan *sebelum* bil hospital memusnahkan simpanan mereka?" },
+        { "type": "paragraph", "text": "Sekarang pusingkan kamera. Tengok 90 hari ke depan jika anda terus bersembunyi di sebalik video latihan dan tunggu rasa \"bersedia.\"" },
+        { "type": "paragraph", "text": "Rutin sama. Baki bank sama. Kekecewaan senyap kerana tahu anda *sebenarnya* boleh cuba lebih kuat, tapi tidak buat." },
+        { "type": "paragraph", "text": "Hidup memang sibuk. Bil, keluarga, dan malam yang penat itu nyata. Tiada siapa berpura-pura ini mudah. Soalannya mudah: **dalam hidup anda yang sebenar sekarang, anda mahu lindungi alasan anda, atau lindungi masa depan anda?**" },
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "blue",
+          "title": "Rangka Kerja Untuk Diingat: Standards → Beliefs → Strategy",
+          "blocks": [
+            { "type": "paragraph", "text": "Tony Robbins memecahkan perubahan diri yang sebenar kepada tiga bahagian. Beginilah rupanya dalam minggu pertama anda:" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Standards (Apa yang anda enggan terima):** Anda tentukan siapa diri anda. Hadir dalam keadaan bersedia, menerangkan dengan jujur, dan menepati kata ialah pilihan, bukan bakat.",
+                "**Beliefs (Cerita yang anda beritahu diri sendiri):** Tangkap pembohongan yang buat anda kaku. Uji *\"Saya menyusahkan orang\"* dengan kebenaran: *\"Saya menawarkan perlindungan yang orang memang perlukan, dan mereka bebas untuk kata tidak.\"*",
+                "**Strategy (Laluan langkah demi langkah anda):** Berhenti meneka. Ikut skrip dalam hub, roleplay bersama leader anda, dan laksanakan peta 7 hari di bahagian bawah halaman ini."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "✍️",
+          "color": "yellow",
+          "title": "Berhenti sebentar di sini. Tulis ini dalam nota anda sendiri sebelum tatal ke bawah:",
+          "blocks": [
+            { "type": "paragraph", "text": "*\"Saya mahu kerjaya ini bantu saya ______ kerana ______. Minggu ini, saya sokong sebab itu dengan menghabiskan 7 Hari Pertama saya.\"*" },
+            { "type": "paragraph", "text": "Jangan tulis jawapan cantik macam LinkedIn. Tulis jawapan jujur yang betul-betul membangunkan anda." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🚀 3. Berhenti tunggu rasa bersedia! (Peralihan)" },
+        {
+          "type": "callout",
+          "icon": "🚫",
+          "color": "red",
+          "title": "HARD STOP: Bunuh pembohongan rookie ini sekarang juga.",
+          "blocks": [
+            { "type": "paragraph", "text": "*\"Saya akan mula mesej orang bila saya dah rasa yakin.\"*" },
+            { "type": "paragraph", "text": "Hari itu TIDAK PERNAH tiba. Keyakinan tidak muncul *sebelum* anda tekan Hantar. Keyakinan ialah ganjaran yang anda dapat *selepas* anda tekan Hantar dengan tangan yang menggigil dan tetap bertahan." }
+          ]
+        },
+        {
+          "type": "image",
+          "src": "./assets/notion/hesitation-vs-evidence-loop.svg",
+          "alt": "Gelung Keraguan vs Gelung Bukti"
+        },
+        { "type": "paragraph", "text": "Tengok dua gelung di atas. Setiap ejen baru bermula di sebelah kiri. **Setiap top producer buat satu keputusan: lompat ke sebelah kanan.**" },
+        { "type": "paragraph", "text": "Anda tekan Hantar. Perut anda masih berdebar sedikit. Anda semak WhatsApp tiga kali dalam sepuluh minit. Mungkin mereka ambil masa empat jam untuk balas." },
+        { "type": "paragraph", "text": "*Tak kisah.*" },
+        { "type": "paragraph", "text": "Sesuatu yang besar baru sahaja berubah. Anda bukan lagi penonton yang sekadar berfikir tentang Takaful. Anda baru beri otak anda **bukti hidup** bahawa anda ialah seseorang yang bertindak." },
+        { "type": "paragraph", "text": "James Clear panggil ini **tabiat berasaskan identiti (identity-based habits)**. Setiap tindakan kecil ialah satu undi untuk diri anda yang sedang dibentuk. Hubungi semula seperti yang dijanjikan? Itu satu undi untuk *\"Saya boleh diharap.\"* Berlatih penerangan, dibetulkan, dan cuba lagi? Itu satu undi untuk *\"Saya profesional sebenar.\"*" },
+        {
+          "type": "callout",
+          "icon": "🌱",
+          "color": "blue",
+          "title": "Confidence vs. Competence (Tahu bezanya)",
+          "blocks": [
+            { "type": "paragraph", "text": "**Confidence (Keyakinan)** ialah percaya bahawa anda boleh tangani apa sahaja yang berlaku selepas ini. **Competence (Kecekapan)** ialah kemahiran sebenar yang anda guna dengan klien. Anda boleh bina KEDUA-DUANYA melalui persediaan, tindakan yang tak sempurna, dan maklum balas jujur, walaupun lutut anda masih menggeletar." }
+          ]
+        },
+        { "type": "paragraph", "text": "Ada satu rasa bangga yang tenang sedang menanti anda di sini. Kali pertama anda terangkan kad perubatan dengan jelas. Kali pertama anda kata *\"Biar saya semak semula butiran itu supaya saya beri jawapan yang tepat\"* dan datang semula dengan fakta. Kali pertama seseorang berkongsi kerisauan kewangan yang mereka malu nak tanya orang lain." },
+        { "type": "paragraph", "text": "Anda tidak boleh dapat perasaan itu dengan menonton video. Anda perolehinya pada **Hari 1 dan 2**: pelajari pelan teras dalam [Product Academy](#module/product-academy), dan bina Shooting List sebenar anda dalam [Prospecting & Scripts](#module/prospecting-scripts). Ingat: setiap nama dalam senarai itu ialah manusia sebenar dengan kisah yang anda belum dengar lagi." },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "💬 4. Dua blue tick BUKAN hukuman ke atas nilai diri anda" },
+        { "type": "paragraph", "text": "Menjelang Hari 3, anda sudah berada di gelanggang." },
+        { "type": "paragraph", "text": "Seorang kawan balas dengan mesra. Seorang lagi tinggal blue tick. Ada pula yang bagi *\"Bro, aku dah ada insurans.\"*" },
+        { "type": "paragraph", "text": "Dan jika anda manusia biasa, otak anda akan cuba heret satu balasan canggung itu terus ke seluruh petang anda." },
+        { "type": "paragraph", "text": "**Berhenti. Asingkan FAKTA daripada CERITA.**" },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "**Fakta:** *\"Mereka belum balas lagi.\"*",
+            "**Cerita yang otak anda reka:** *\"Semua orang fikir aku menyusahkan. Aku tak sesuai buat jualan.\"*"
+          ]
+        },
+        { "type": "paragraph", "text": "Nampak betapa cepatnya otak anda tukar kesunyian menjadi serangan peribadi? Mungkin mereka sedang memandu. Mungkin anak mereka menangis. Mungkin mereka ternampak mesej semasa mesyuarat lalu terlupa. Atau mungkin mereka memang tidak perlukan Takaful buat masa ini." },
+        { "type": "paragraph", "text": "*Dan itu langsung tidak mengapa.*" },
+        { "type": "paragraph", "text": "Tugas anda BUKAN memaksa semua orang kata ya. Tugas anda ialah hadir dengan penuh hormat, fahami jika ada jurang sebenar, dan terima jawapan \"tidak\" yang jelas seperti seorang pro." },
+        {
+          "type": "table",
+          "headers": ["Apa yang baru berlaku", "Soalan yang lebih bijak untuk ditanya", "Ke mana perlu pergi seterusnya"],
+          "rows": [
+            ["Anda kaku sebelum menghantar mesej pertama", "Adakah pembukaan saya ringkas, bersifat manusia, dan hormat?", "[Prospecting & Scripts](#module/prospecting-scripts)"],
+            ["Mereka belum nampak kenapa perlindungan penting lagi", "Adakah saya tunjukkan risiko kewangan sebelum mencadang pelan?", "[Concept Selling](#module/concept-selling)"],
+            ["Mereka balas dengan bantahan", "Apa yang mereka *sebenarnya* risaukan di sebalik ayat itu?", "[Objection Handling](#module/objection-handling)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🤝",
+          "color": "yellow",
+          "title": "Miliki apa yang di tangan anda. Lepaskan apa yang bukan.",
+          "blocks": [
+            { "type": "paragraph", "text": "**Tanggungjawab** bermakna memiliki persediaan anda, sikap anda, tindakan susulan anda, dan kesediaan anda untuk memperbaiki diri. Klien memiliki pilihan mereka sendiri. Rekodkan usaha anda, semak apa yang berkesan, ubah suai apa yang kurang menjadi, dan jaga maruah anda dalam setiap perbualan." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🌧️ 5. Rancang untuk petang Khamis (bila semangat mula turun)" },
+        { "type": "paragraph", "text": "Mari berterus terang. Hari 1 memang seronok. Anda bermotivasi. Anda rasa tak terkalahkan." },
+        { "type": "paragraph", "text": "Kemudian **petang Khamis** pun muncul." },
+        { "type": "paragraph", "text": "Anda penat. Hujan lebat. Urusan kerja atau keluarga bertimbun. Tiada siapa balas sejak Selasa. Tiba-tiba, suara kecil dalam kepala anda berbisik: *\"Ponteng hari ni. Mula baru hari Isnin.\"*" },
+        { "type": "paragraph", "text": "Dengar baik-baik: **setiap ejen akan jumpa petang Khamis.** Apa yang membezakan ejen yang berhenti pada Bulan 2 dengan mereka yang membina kerjaya sebenar bukanlah motivasi luar biasa." },
+        { "type": "paragraph", "text": "Ia ialah mempunyai **pelan sandaran untuk hari-hari yang penat.**" },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "**Motivasi** buat anda teruja pada Hari 1.",
+            "**Disiplin** ialah menepati janji kecil yang realistik pada Hari 4 ketika anda langsung tak rasa mahu buat.",
+            "**Daya tahan (Resilience)** ialah bangkit semula selepas hari yang sukar dan bukannya menghilang selama dua minggu."
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🧩",
+          "color": "blue",
+          "title": "Alat Anti-Kaku Anda: WOOP (Wish → Outcome → Obstacle → Plan)",
+          "blocks": [
+            { "type": "paragraph", "text": "Dicipta oleh ahli psikologi Gabriele Oettingen, WOOP lebih berkesan daripada angan-angan kosong kerana ia menyediakan anda untuk saat sebenar otak anda cuba berhenti:" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Wish (Hasrat):** Habiskan 5 hingga 10 pendekatan Hari 3.",
+                "**Outcome (Hasil):** Bayangkan anda tutup telefon malam ini dengan rasa puas kerana betul-betul buat kerja. Rasai kelegaan itu.",
+                "**Obstacle (Halangan):** Namakan pencetus sebenar yang menghentikan anda (contohnya menulis semula ayat WhatsApp yang sama lima kali kerana takut).",
+                "**Plan (If / Then):** *\"Jika saya sedar diri saya menulis semula teks yang sama lebih daripada dua kali, maka saya akan pilih satu contoh dari hub, ubah satu baris supaya bunyi macam saya sendiri, dan tekan Hantar dalam masa 60 saat.\"*"
+              ]
+            }
+          ]
+        },
+        { "type": "paragraph", "text": "Sebelum setiap blok kerja, buka hanya 5 nama dan satu halaman hub yang anda perlukan. Letakkan blok itu dalam ruang masa yang realistik dalam hari anda. Apabila selesai, tulis langkah pertama untuk esok supaya anda tidak pernah bangun pagi merenung skrin kosong." },
+        { "type": "paragraph", "text": "Dan kalau anda terlepas satu hari? **Jangan tunggu hari Isnin.** Sambung sahaja langkah seterusnya esok. Terlepas satu hari itu normal. Menjadikan satu hari yang terlepas sebagai alasan untuk berhenti itu pilihan." },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🏁 6. Tengok siapa anda menjelang malam Ahad" },
+        { "type": "paragraph", "text": "Pejamkan mata lima saat dan bayangkan diri anda malam Ahad ini." },
+        { "type": "paragraph", "text": "Shooting List anda sudah tertulis. Mesej sebenar pertama anda sudah keluar ke dunia. Anda sudah ada perbualan sebenar. Anda sudah berlatih menangani bantahan dengan suara kuat dan melalui satu roleplay penuh." },
+        { "type": "paragraph", "text": "Adakah semuanya lancar? Mungkin tidak. Adakah anda tersasul pada beberapa jawapan? Hampir pasti ya." },
+        { "type": "paragraph", "text": "**NAMUN BEGITU, ANDA SUDAH BERUBAH HAMPIR TIDAK DIKENALI.**" },
+        { "type": "paragraph", "text": "Sebab anda tidak lagi meneka dalam gelap. Anda boleh datang kepada Mushir atau leader anda dan berkata: *\"Ini senarai saya, ini bahagian di mana orang membalas, dan ini bahagian tepat di mana saya tersangkut. Bantu saya perbaiki ini.\"*" },
+        { "type": "paragraph", "text": "Begitulah cara producer sebenar dibina. Satu minggu yang jujur dan tidak sempurna pada satu masa." },
+        {
+          "type": "table",
+          "headers": ["Hari", "Siapa anda sedang jadi", "Kerja sebenar di peta anda"],
+          "rows": [
+            ["**1**", "Seseorang yang betul-betul bermula", "Pelajari Evo MediShield dan Evolusi; senaraikan 20 prospek pertama anda."],
+            ["**2**", "Seseorang yang menerangkan dengan ringkas", "Pelajari tugas utama Nova, Chinta, Majestik, Mega Plus, dan Yaqeen; tambah hingga 40 nama."],
+            ["**3**", "Seseorang yang ada keberanian sebenar", "Buat 5 hingga 10 pendekatan sebenar dan rekod setiap respons."],
+            ["**4**", "Seseorang yang mendengar dengan rasa ingin tahu", "Berlatih satu perbualan; sasarkan 3 temu janji atau follow-up."],
+            ["**5**", "Seseorang yang kekal tenang di bawah tekanan", "Berlatih 1 konsep dan 3 bantahan LAER; buat 2 padanan keperluan-ke-produk."],
+            ["**6**", "Seseorang yang bersedia untuk kes sebenar", "Lengkapkan 1 roleplay penuh dari awal hingga akhir dan follow-up prospek terdahulu."],
+            ["**7**", "Seseorang yang menajamkan kemahiran dan berkembang", "Semak minggu sebenar anda, lihat semula bahagian sukar, dan pilih 1 kemahiran Minggu 2."]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "➡️ Halaman seterusnya anda ialah Hari 1. Jom mula." },
+        { "type": "paragraph", "text": "Pergi semula dan baca ayat yang anda tulis dalam Bahagian 2." },
+        { "type": "paragraph", "text": "Anda sudah buat bahagian yang paling susah: anda putuskan anda mahukan sesuatu yang lebih baik dalam hidup anda, dan anda hadir. Anda tidak perlu menjadi tidak takut hari ini. Anda tidak perlu tahu setiap rider dalam Great Eastern Takaful hari ini." },
+        { "type": "paragraph", "text": "Anda cuma perlu ambil **Langkah 1**." },
+        { "type": "paragraph", "text": "Ini Peta 7 Hari Pertama penuh anda supaya anda sentiasa tahu dengan tepat ke mana arah anda seterusnya:" },
+        {
+          "type": "image",
+          "src": "./assets/notion/first-7-days-emerald-mindset.svg",
+          "alt": "7 Hari Pertama Anda di Icon Legacy"
+        },
+        {
+          "type": "callout",
+          "icon": "🚀",
+          "color": "green",
+          "title": "Mulakan Hari 1 sekarang juga.",
+          "blocks": [
+            { "type": "paragraph", "text": "Buka [Product Academy](#module/product-academy) dan mulakan dengan **i-Great Evo (MediShield)** dan **i-Great Evo (Evolusi)**. Kemudian buka [Prospecting & Scripts](#module/prospecting-scripts) dan tulis 20 nama pertama anda." },
+            { "type": "paragraph", "text": "Anda boleh kembali ke peta ini bila-bila masa di [Icon Legacy : Knowledge Hub](#home). Mari bina sesuatu yang anda banggakan." }
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "Sumber dan bacaan lanjut",
+          "color": "gray",
+          "blocks": [
+            { "type": "paragraph", "text": "Ini ialah panduan pembelajaran asal Icon Legacy yang dibina untuk ejen sebenar di lapangan. Situasi di dalamnya menggambarkan pengalaman sebenar ejen baru dan bukannya testimoni klien." },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Tony Robbins:** [Re-Awaken the Giant Within](https://go.tonyrobbins.com/hubfs/Re-Awaken_the_Giant_Within_Highres.pdf?hsLang=en) (Rangka kerja standards, beliefs, dan strategy)",
+                "**James Clear:** [Identity-Based Habits](https://jamesclear.com/identity-based-habits) (Menghubungkan siapa anda mahu jadi dengan bukti sebenar daripada tindakan)",
+                "**Gabriele Oettingen:** [WOOP practice resources](https://woopmylife.org/en/practice) (Wish, Outcome, Obstacle, dan Plan)",
+                "**Stephen Covey / FranklinCovey:** [Private Victories](https://content.franklincovey.com/private-victories) (Tanggungjawab, hala tuju, dan keutamaan)",
+                "**Mary Shier:** [Student Success](https://opentextbc.ca/studentsuccess/) (Pelan tindakan pembelajaran dan jadual yang realistik)",
+                "**OpenStax:** [How to Manage Time](https://openstax.org/books/college-success/pages/3-4-how-to-manage-time) (Menyemak berapa lama kerja sebenarnya diambil)",
+                "**Og Mandino:** [The Greatest Salesman in the World](https://www.penguinrandomhouse.com/books/106912/the-greatest-salesman-in-the-world-by-og-mandino/paperback/) (Rujukan untuk mengajar jualan melalui penceritaan)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product-academy",
+      "notionId": "de558ebd-2891-829e-9b7a-81decde9c70c",
+      "slug": "product-academy",
+      "title": "Product Academy",
+      "status": "✅ Live",
+      "icon": "📚",
+      "order": 2,
+      "track": "Produk Takaful",
+      "summary": "Kesemua 8 pelan Great Eastern Takaful disusun mengikut kategori (Perubatan, Hibah, Simpanan, Penyakit Kritikal), lengkap dengan skrip posisi, PDS & video latihan.",
+      "nextSlug": "prospecting-scripts",
+      "blocks": [
+        { "type": "quote", "text": "\"You don't understand anything until you learn it more than one way.\"", "author": "Marvin Minsky" },
+        {
+          "type": "callout",
+          "icon": "🌱",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**Jika anda baru, jangan cuba hafal setiap ciri pada lawatan pertama anda.** Mulakan dengan empat perkara: **untuk apa produk itu, siapa yang sesuai, pertukaran (trade-off) penting, dan cara menerangkannya dengan ringkas.** Kemudian datang semula kepada manfaat terperinci apabila anda memerlukannya." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🏥",
+                "color": "blue",
+                "title": "Bermula dengan perubatan?",
+                "blocks": [
+                  { "type": "paragraph", "text": "Pelajari **i-Great Evo (MediShield)** dan **i-Great Evo (Evolusi)** dahulu. Fokus pada perbezaan antara dua pendekatan perubatan ini dan apa yang klien mungkin perlu bayar sendiri." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🧭",
+                "color": "yellow",
+                "title": "Belajar rangkaian produk yang lebih luas?",
+                "blocks": [
+                  { "type": "paragraph", "text": "Untuk setiap produk, tanya diri anda: **Masalah apa yang ia selesaikan? Untuk siapa ia? Apa yang membuatkan saya pilih ini berbanding pilihan lain?**" }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "Pilihan Produk" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🏥",
+                "color": "gray",
+                "title": "Perubatan",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Pilihan perubatan i-Great Evo**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "[i-Great Evo (MediShield)](#product/igreat-evo-medishield)",
+                      "[i-Great Evo (Evolusi)](#product/igreat-evo-evolusi)",
+                      "[i-Great Evo (i-Medi Signature)](#product/igreat-evo-signature)"
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🛡️",
+                "color": "gray",
+                "title": "Hibah",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Perlindungan keluarga dan perancangan legasi**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "[i-Great Nova](#product/igreat-nova)",
+                      "[i-Great Chinta](#product/igreat-chinta)",
+                      "[i-Great Mega Plus](#product/igreat-mega-plus) - perlindungan keluarga dengan akaun berkaitan pelaburan."
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "💰",
+                "color": "gray",
+                "title": "Simpanan",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Simpanan berstruktur untuk matlamat masa depan**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "[i-Great Majestik](#product/igreat-majestik)"
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "❤️",
+                "color": "gray",
+                "title": "Penyakit Kritikal",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Pelajari perlindungan penyakit kritikal**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "[i-Great Yaqeen](#product/igreat-yaqeen)"
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🧩",
+          "color": "gray",
+          "title": "Rider Individu",
+          "blocks": [
+            { "type": "paragraph", "text": "**Ruang khusus untuk mempelajari setiap rider secara berasingan.**" },
+            { "type": "paragraph", "text": "Gunakan tab galeri **Individual Riders** untuk halaman khusus rider. Segmen ini sedia untuk pelajaran baharu; tiada halaman rider berasingan ditambah setakat ini." },
+            { "type": "paragraph", "text": "Untuk setiap rider, sertakan tujuannya, pelan asas yang serasi, manfaat, syarat utama dan sumber latihan." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prospecting-scripts",
+      "notionId": "74258ebd-2891-8347-b52c-01c68aa0deb0",
+      "slug": "prospecting-scripts",
+      "title": "Prospecting & Scripts",
+      "status": "✅ Live",
+      "icon": "🎯",
+      "order": 3,
+      "track": "Kemahiran Jualan",
+      "summary": "Bina Shooting List 40 nama, pilih pembuka mesra/rujukan/sambung semula/dingin, balas dengan natural, dan bawa ke arah temu janji.",
+      "nextSlug": "concept-selling",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "💡",
+          "color": "blue",
+          "blocks": [
+            { "type": "paragraph", "text": "**Prospecting jadi lebih mudah bila anda berhenti cuba cakap ayat yang sempurna.** Tugas anda ialah cari orang, mulakan perbualan yang normal, faham apa yang penting bagi mereka, dan tentukan sama ada ada sesuatu yang berguna untuk anda bantu." },
+            { "type": "paragraph", "text": "Anda **tidak** perlu tahu siapa yang akan membeli sebelum anda hubungi mereka. Anda hanya perlukan sebab yang masuk akal untuk bermula." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "1. Perjalanan Prospecting Anda" },
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "Kalau anda rasa sesat, datang semula ke sini. Prospecting bukan satu kemahiran besar. Ia hanyalah beberapa langkah kecil yang dibuat mengikut urutan." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              { "type": "callout", "icon": "1️⃣", "color": "gray", "title": "Bina Senarai Anda", "blocks": [{ "type": "paragraph", "text": "Tulis nama orang yang munasabah untuk anda ajak bercakap. Jangan tentukan apa yang mereka perlukan lagi." }] },
+              { "type": "callout", "icon": "4️⃣", "color": "gray", "title": "Fahami Situasi Mereka", "blocks": [{ "type": "paragraph", "text": "Gunakan jawapan mereka untuk tentukan soalan seterusnya. Jangan terus lompat ke produk." }] }
+            ],
+            [
+              { "type": "callout", "icon": "2️⃣", "color": "gray", "title": "Pilih Pendekatan Anda", "blocks": [{ "type": "paragraph", "text": "Kenalan mesra, rujukan (referral), sambung semula atau prospek dingin. Hubungan berbeza perlukan pembukaan berbeza." }] },
+              { "type": "callout", "icon": "5️⃣", "color": "gray", "title": "Pilih Langkah Seterusnya", "blocks": [{ "type": "paragraph", "text": "Lebih banyak soalan, semakan perlindungan, sebut harga, temu janji, atau kadangkala tiada tindakan langsung." }] }
+            ],
+            [
+              { "type": "callout", "icon": "3️⃣", "color": "gray", "title": "Mulakan Perbualan", "blocks": [{ "type": "paragraph", "text": "Beri sedikit konteks, tanya satu soalan mudah, kemudian dengar." }] },
+              { "type": "callout", "icon": "6️⃣", "color": "gray", "title": "Follow Up Dengan Betul", "blocks": [{ "type": "paragraph", "text": "Buat follow-up dengan sebab yang jelas. Kalau tiada minat, hormati keputusan itu dan teruskan." }] }
+            ]
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "🚫 Sebelum Anda Hantar Apa-Apa (Hard Stops)",
+          "color": "red",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Jangan mula dengan menghantar risalah.",
+                "Jangan hantar sebut harga sebelum faham apa yang mereka cari.",
+                "Jangan terangkan keseluruhan produk dalam satu mesej WhatsApp yang panjang lebar.",
+                "Tanya **satu soalan berguna pada satu masa**.",
+                "Bercakap macam diri sendiri. Jelas dan normal jauh lebih baik daripada berbunyi macam iklan.",
+                "Kalau tiada keperluan atau tiada minat, itu tidak mengapa. Prospecting juga ialah cara untuk tahu siapa yang **belum** perlukan apa-apa buat masa ini."
+              ]
+            }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "2. Bina Senarai Prospek Anda" },
+        { "type": "paragraph", "text": "**Jangan mula dengan \"Siapa nak beli Takaful?\"** Soalan itu terlalu susah sebab anda belum tahu lagi." },
+        { "type": "paragraph", "text": "Mula dengan soalan yang jauh lebih senang:" },
+        { "type": "quote", "text": "**\"Siapa yang munasabah untuk saya ajak bersembang?\"**" },
+        { "type": "paragraph", "text": "Kemudian tulis nama mereka dahulu. Anda boleh fikir cara pendekatannya selepas itu." },
+        { "type": "heading", "level": 2, "text": "👀 Di mana boleh cari?" },
+        {
+          "type": "table",
+          "headers": ["Di mana mahu cari", "Fikir tentang…", "Sudut permulaan yang mungkin sesuai"],
+          "rows": [
+            ["👨‍👩‍👧 Keluarga & saudara-mara", "Adik-beradik, sepupu, pak cik/mak cik, saudara yang sudah berkahwin, ibu bapa baru", "Semakan perlindungan, tanggungjawab keluarga, perubatan"],
+            ["🧑‍🤝‍🧑 Rakan-rakan", "Sekolah, kolej, geng game, sukan, kumpulan sosial", "Perlindungan semasa, perubatan, perlindungan permulaan"],
+            ["💼 Kerja & profesional", "Rakan sekerja, bekas rakan sekerja, klien, pembekal", "Manfaat syarikat, perlindungan peribadi, risiko pendapatan"],
+            ["🔄 Orang yang lama terputus hubungan", "Rakan sekelas lama, bekas rakan sekerja, pelanggan lama", "Sambung semula dahulu, kemudian lihat apa yang relevan"],
+            ["🏪 Pemilik perniagaan & profesional", "Pemilik kedai, PKS, pengasas, peguam, akauntan, golongan profesional", "Kebergantungan pendapatan, perlindungan keluarga, perlindungan sedia ada"],
+            ["🤝 Rujukan (Referrals)", "Orang yang diperkenalkan oleh klien, rakan atau keluarga", "Mula daripada sebab mereka diperkenalkan"],
+            ["🌐 Prospek awam / dingin", "Perniagaan dan golongan profesional yang boleh dihubungi secara sopan", "Gunakan sebab yang jelas dan relevan untuk menghubungi"]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🧠",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "**Sudut permulaan hanyalah petunjuk.** Sudah berkahwin tidak automatik bermakna Hibah. Pemilik bisnes tidak automatik bermakna CI. Gunakan sudut itu untuk mulakan perbualan, kemudian biar orang itu sendiri beritahu apa yang sebenarnya penting." }
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "✍️ Senarai anda boleh jadi ringkas" },
+        { "type": "paragraph", "text": "Anda boleh guna spreadsheet, buku nota, atau sehelai kertas sekalipun. Yang penting anda nampak **siapa yang anda mahu hubungi dan apa langkah anda seterusnya**." },
+        {
+          "type": "table",
+          "headers": ["Nama", "Bagaimana Saya Kenal", "Sudut Permulaan", "Pendekatan Pertama", "Langkah Seterusnya"],
+          "rows": [
+            ["Ahmad", "Bekas rakan sekerja", "Baru menimang cahaya mata", "Mesra / perubahan hidup", "Mesej"],
+            ["Mei", "Kawan", "Baru tukar kerja", "Mesra / perlindungan syarikat", "Tanya tentang manfaat"],
+            ["Kumar", "Pemilik perniagaan", "Pendapatan sangat bergantung padanya", "Bisnes / profesional", "Mulakan perbualan"],
+            ["Aina", "Rakan sekelas lama", "Belum tahu lagi", "Sambung semula", "Tegur khabar dahulu"]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "📊",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**Lebih suka digital?** Gunakan [**Prospect Shooting List Spreadsheet**](https://docs.google.com/spreadsheets/d/1TYirLC7j8F3UYO8gO90-BQrH58Go5tYQ/edit?usp=sharing&ouid=110338775307875397998&rtpof=true&sd=true) (klik untuk muat turun) yang disediakan bersama LMS ini. Spreadsheet hanyalah alat untuk membantu anda menjejak. Jangan habiskan lebih banyak masa menghias senarai berbanding menghubungi orang di dalamnya. 😄" }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🎯",
+          "color": "green",
+          "title": "Cabaran Senarai Prospek 20 Minit",
+          "blocks": [
+            { "type": "paragraph", "text": "**5 minit:** Keluarga + saudara-mara" },
+            { "type": "paragraph", "text": "**5 minit:** Kawan-kawan + orang yang anda kenali sekarang" },
+            { "type": "paragraph", "text": "**5 minit:** Orang yang pernah anda kenali dahulu" },
+            { "type": "paragraph", "text": "**5 minit:** Kenalan kerja, perniagaan dan komuniti" },
+            { "type": "paragraph", "text": "**Sasaran:** 30-40 nama. Jangan fikir terlalu lama untuk setiap nama. Tulis dahulu, susun kemudian." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "3. Pilih Cara Mendekati Mereka" },
+        {
+          "type": "callout",
+          "icon": "🗣️",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "**Ini ialah rangka kerja, bukan skrip yang wajib dihafal.** Kekalkan ideanya, kemudian tukar ayat supaya berbunyi macam diri anda. Pembukaan yang baik patut berbunyi macam orang sebenar yang memang ada sebab untuk bertanya khabar." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "🟢 Kenalan Mesra (Warm Contact)",
+                "blocks": [
+                  { "type": "paragraph", "text": "**👤 SIAPA MEREKA**" },
+                  { "type": "paragraph", "text": "Seseorang yang anda memang sudah berbual: kawan, saudara, rakan sekerja, pelanggan, kawan sukan, kenalan komuniti, dan lain-lain." },
+                  { "type": "paragraph", "text": "**🎯 MATLAMAT ANDA**" },
+                  { "type": "paragraph", "text": "Mulakan perbualan normal tentang situasi mereka. Anda bukan mahu tukar persahabatan menjadi pembentangan mengejut." },
+                  { "type": "paragraph", "text": "**🧩 RANGKA KERJA RINGKAS**" },
+                  { "type": "paragraph", "text": "**Konteks → soalan mudah → dengar**" },
+                  { "type": "paragraph", "text": "**💬 VERSI NEUTRAL**" },
+                  { "type": "quote", "text": "\"Eh by the way, nak tanya sikit secara random boleh? Awak tahu tak secara kasar Takaful atau insurans awak sekarang cover apa?\"" },
+                  { "type": "paragraph", "text": "**💬 VERSI SANTAI**" },
+                  { "type": "quote", "text": "\"Eh, soalan random. Kau sebenarnya tahu tak coverage kau sekarang ni cover apa?\"" },
+                  { "type": "paragraph", "text": "Kalau mereka tahu:" },
+                  { "type": "quote", "text": "\"Nice. Itu kebanyakannya medical sahaja, atau ada perlindungan lain sekali?\"" },
+                  { "type": "paragraph", "text": "Kalau mereka kurang pasti:" },
+                  { "type": "quote", "text": "\"Memang ramai macam tu sebenarnya. Kalau nak, saya boleh tolong semakkan apa yang awak dah ada dulu.\"" },
+                  { "type": "paragraph", "text": "**🌱 VERSI PERUBAHAN HIDUP**" },
+                  { "type": "paragraph", "text": "Gunakan hanya bila ada sesuatu yang betul-betul berubah." },
+                  { "type": "quote", "text": "\"Sejak tukar kerja / kahwin / dapat baby ni, pernah semak tak sama ada coverage awak masih sesuai dengan situasi sekarang?\"" },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "paragraph", "text": "Jangan mula dengan **\"Boleh support bisnes aku?\"** Perbualan patut bermula daripada situasi mereka, bukan sasaran jualan anda." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🟡 Sambung Semula (Reconnect)",
+                "blocks": [
+                  { "type": "paragraph", "text": "**👤 SIAPA MEREKA**" },
+                  { "type": "paragraph", "text": "Seseorang yang anda betul-betul kenal tetapi sudah lama tidak berbual." },
+                  { "type": "paragraph", "text": "**🎯 MATLAMAT ANDA**" },
+                  { "type": "paragraph", "text": "Sambung semula dengan jujur. Anda tidak perlu sorok hakikat bahawa kerja adalah sebahagian daripada sebab anda menghubungi mereka." },
+                  { "type": "paragraph", "text": "**💬 VERSI NATURAL**" },
+                  { "type": "quote", "text": "\"Hey [Nama], lama tak dengar khabar. Sihat ke sekarang?\"" },
+                  { "type": "paragraph", "text": "Berbual secara normal dahulu. Jika perbualan terbuka:" },
+                  { "type": "quote", "text": "\"By the way, tak tahu awak tahu ke tak, saya sekarang buat Takaful sepenuh masa. Saya banyak bantu orang semak apa yang mereka dah ada dan apa yang mungkin tertinggal.\"" },
+                  { "type": "paragraph", "text": "Kemudian:" },
+                  { "type": "quote", "text": "\"Awak tahu tak secara kasar macam mana rupa perlindungan awak sekarang?\"" },
+                  { "type": "paragraph", "text": "**💬 VERSI LEBIH TERUS TERANG**" },
+                  { "type": "quote", "text": "\"Hey [Nama], mesej random lepas sekian lama 😂 Saya buat Takaful sekarang dan tengah contact balik kawan-kawan yang saya kenal. Awak ada semak coverage medical atau perlindungan baru-baru ni?\"" },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "paragraph", "text": "Basa-basi yang dibuat-buat terasa lebih teruk daripada basa-basi yang jujur. Anda tidak perlu hantar dua belas mesej tentang kucing mereka sebelum mengaku kenapa anda hubungi mereka." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "🩷 Rujukan (Referral)",
+                "blocks": [
+                  { "type": "paragraph", "text": "**👤 SIAPA MEREKA**" },
+                  { "type": "paragraph", "text": "Seseorang yang diperkenalkan oleh klien, rakan atau ahli keluarga, di mana anda ada keizinan atau sebab sebenar untuk menghubungi mereka." },
+                  { "type": "paragraph", "text": "**🎯 MATLAMAT ANDA**" },
+                  { "type": "paragraph", "text": "Gunakan pengenalan tersebut untuk membina kepercayaan yang cukup bagi memulakan perbualan. Jangan berpura-pura perujuk memberitahu lebih daripada apa yang sebenarnya berlaku." },
+                  { "type": "paragraph", "text": "**🧩 RANGKA KERJA RINGKAS**" },
+                  { "type": "paragraph", "text": "**Siapa perkenalkan → kenapa anda hubungi → satu soalan**" },
+                  { "type": "paragraph", "text": "**💬 MULA**" },
+                  { "type": "quote", "text": "\"Hi [Nama], saya [Nama Ejen] dari Great Eastern Takaful. [Nama Perujuk] ada maklumkan saya boleh hubungi awak.\"" },
+                  { "type": "paragraph", "text": "Kemudian:" },
+                  { "type": "quote", "text": "\"Dia cakap awak mungkin terbuka nak tengok coverage medical / perlindungan / pelan sedia ada. Memang ada terfikir ke pasal ni?\"" },
+                  { "type": "paragraph", "text": "**JIKA RUJUKAN ITU BERSIFAT UMUM**" },
+                  { "type": "quote", "text": "\"Tak apa. Saya biasanya bantu orang faham apa yang mereka dah ada dan sama ada masih ada jurang. Awak sekarang ada mana-mana Takaful atau insurans peribadi?\"" },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "paragraph", "text": "Jangan kata **\"[Nama Perujuk] cakap awak perlukan insurans\"** melainkan itu memang yang dipersetujui. Pastikan pengenalan kekal tepat." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🔵 Prospek Dingin (Cold Contact)",
+                "blocks": [
+                  { "type": "paragraph", "text": "**👤 SIAPA MEREKA**" },
+                  { "type": "paragraph", "text": "Seseorang yang tidak mengenali anda secara peribadi." },
+                  { "type": "paragraph", "text": "**🎯 MATLAMAT ANDA**" },
+                  { "type": "paragraph", "text": "Beri mereka sebab yang jelas untuk terus mendengar. Bila kepercayaan masih rendah, anda perlukan lebih banyak konteks dan kurang berbelit." },
+                  { "type": "paragraph", "text": "**🧩 RANGKA KERJA RINGKAS**" },
+                  { "type": "paragraph", "text": "**Konteks → sebab jujur → minta izin → satu soalan**" },
+                  { "type": "paragraph", "text": "**📞 PANGGILAN DINGIN (COLD CALL)**" },
+                  { "type": "quote", "text": "\"Hi [Nama], saya [Nama Ejen] dari Great Eastern Takaful. Maaf call secara mengejut, saya buat ringkas sahaja. Saya bantu orang uruskan perlindungan perubatan dan peribadi. Boleh saya tanya satu soalan cepat?\"" },
+                  { "type": "paragraph", "text": "Jika ya:" },
+                  { "type": "quote", "text": "\"Sekarang awak lebih bergantung pada perlindungan peribadi, atau manfaat syarikat?\"" },
+                  { "type": "paragraph", "text": "**💬 WHATSAPP / MESEJ DINGIN**" },
+                  { "type": "quote", "text": "\"Hi [Nama], saya [Nama Ejen] dari Great Eastern Takaful. Maaf mesej secara random. Saya bantu orang semak sama ada perlindungan perubatan dan peribadi mereka masih relevan. Boleh saya tanya, sekarang awak lebih bergantung pada perlindungan peribadi atau manfaat syarikat?\"" },
+                  { "type": "paragraph", "text": "**🏪 PERNIAGAAN / PROFESIONAL**" },
+                  { "type": "quote", "text": "\"Hi [Nama], saya [Nama Ejen] dari Great Eastern Takaful. Saya banyak bantu golongan profesional dan pemilik bisnes tentang perlindungan peribadi serta risiko pendapatan. Boleh saya tanya bagaimana anda lindungi pendapatan anda sekarang kalau tak dapat bekerja untuk tempoh yang lama?\"" },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "paragraph", "text": "Poster produk gergasi diikuti dengan **\"Berminat?\"** langsung tidak memberi sebab kepada orang asing untuk membalas." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "4. Mereka Sudah Balas - Sekarang Berbual" },
+        {
+          "type": "callout",
+          "icon": "👂",
+          "color": "blue",
+          "title": "Satu soalan, kemudian dengar",
+          "blocks": [
+            { "type": "paragraph", "text": "Cara paling mudah untuk bunyi natural ialah berhenti cuba mengingati lima soalan seterusnya. Tanya **satu soalan yang sesuai dengan apa yang mereka baru cakap**, dengar betul-betul, kemudian sambung daripada jawapan mereka." }
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "Rangka kerja perbualan ringkas" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "1️⃣",
+                "color": "gray",
+                "title": "Tanya sesuatu yang mudah",
+                "blocks": [
+                  { "type": "paragraph", "text": "Mulakan dengan apa yang mereka tahu sekarang." },
+                  { "type": "quote", "text": "\"Awak tahu tak secara kasar apa yang awak ada sekarang?\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "2️⃣",
+                "color": "gray",
+                "title": "Dalami satu tahap lagi",
+                "blocks": [
+                  { "type": "paragraph", "text": "Gunakan jawapan mereka sendiri." },
+                  { "type": "quote", "text": "\"Cerita sikit lagi pasal tu.\"" },
+                  { "type": "quote", "text": "\"Apa yang buat benda tu penting untuk awak?\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "3️⃣",
+                "color": "gray",
+                "title": "Pilih apa yang berlaku seterusnya",
+                "blocks": [
+                  { "type": "paragraph", "text": "Anda mungkin perlukan satu lagi soalan, semakan, sebut harga, atau temu janji yang betul." }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "🧭 Soalan yang boleh jadi sandaran",
+          "blocks": [
+            { "type": "paragraph", "text": "Anda **tidak** perlu tanya semua soalan ini. Pilih satu yang masuk akal berdasarkan apa yang orang itu baru katakan." },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "\"Sekarang awak ada mana-mana Takaful atau insurans peribadi?\"",
+                "\"Awak tahu tak secara kasar apa yang ia cover?\"",
+                "\"Perlindungan perubatan awak jenis peribadi atau kebanyakannya dari syarikat?\"",
+                "\"Bila kali terakhir awak semak pelan tu?\"",
+                "\"Bahagian perlindungan mana yang paling penting untuk awak sekarang?\"",
+                "\"Ada apa-apa tentang coverage awak sekarang yang awak rasa tak pasti?\"",
+                "\"Apa yang buat awak mula terfikir pasal benda ni sekarang?\"",
+                "\"Cerita sikit lagi pasal tu.\""
+              ]
+            },
+            {
+              "type": "callout",
+              "icon": "🙂",
+              "color": "yellow",
+              "blocks": [
+                { "type": "paragraph", "text": "Kalau anda masih baru dan fikiran jadi kosong, **\"Cerita sikit lagi pasal tu\"** sudah memadai. Anda tidak perlu nampak pandai. Anda cuma perlu ada rasa ingin tahu." }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "Cara mengelakkan bunyi macam sesi temu duga",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "Jangan tembak soalan bertubi-tubi semata-mata sebab ia ada dalam senarai." },
+            { "type": "paragraph", "text": "**Klien:** \"Saya ada medical syarikat.\"" },
+            { "type": "paragraph", "text": "Daripada tanya:" },
+            { "type": "quote", "text": "\"Berapa limit? Ada deductible ke? Ada CI? Dah kahwin? Ada anak?\"" },
+            { "type": "paragraph", "text": "Cuba:" },
+            { "type": "quote", "text": "\"Bagus tu, sangat membantu. Awak tahu tak secara kasar pelan syarikat tu cover apa?\"" },
+            { "type": "paragraph", "text": "Dengar." },
+            { "type": "paragraph", "text": "Kemudian guna jawapan itu untuk tentukan soalan seterusnya. Perbualan jualan yang baik patut terasa macam perbualan, bukan borang yang dibaca dengan kuat." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "5. Gerakkan Perbualan Ke Hadapan" },
+        {
+          "type": "callout",
+          "icon": "➡️",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "Perbualan prospecting yang baik akhirnya perlu membawa ke arah yang jelas. Itu **tidak** semestinya bermakna jualan. Langkah seterusnya mungkin semakan, sebut harga, temu janji, follow-up, rujukan, atau sekadar memberi mereka ruang buat masa ini." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "📭 Tiada Balasan",
+                "blocks": [
+                  { "type": "paragraph", "text": "Tiada balasan tidak automatik bermaksud penolakan. Mereka mungkin sibuk, terlupa, tak pasti mahu cakap apa, atau memang tidak berminat." },
+                  { "type": "paragraph", "text": "**FOLLOW-UP PERTAMA**" },
+                  { "type": "quote", "text": "\"Hey [Nama], naikkan balik mesej ni takut tenggelam 😅 Tak rushing pun. Sempat tengok ke?\"" },
+                  { "type": "paragraph", "text": "**FOLLOW-UP KEDUA**" },
+                  { "type": "quote", "text": "\"Hi [Nama], check sekali lagi sebelum saya berhenti kacau 😂 Benda ni sesuatu yang awak masih terbuka nak bincang, atau lebih baik saya tutup dulu buat masa ni?\"" },
+                  { "type": "paragraph", "text": "Jika masih tiada balasan, berhenti mengejar. Anda boleh berhubung semula jauh lebih lewat jika ada sebab yang munasabah." },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "paragraph", "text": "Lima mesej berturut-turut berisi \"Hi?\", \"Ada update?\", \"Morning\", \"Hello?\" dan \"👋\". Kita bukannya nak hubungi kapal selam." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "💬 Mereka Berminat",
+                "blocks": [
+                  { "type": "paragraph", "text": "Balasan positif itu bagus. Ia **bukan** isyarat untuk terus hantar enam risalah sekaligus." },
+                  { "type": "paragraph", "text": "Cuba:" },
+                  { "type": "quote", "text": "\"Boleh. Sebelum saya cadangkan apa-apa, boleh saya fahamkan dulu apa yang awak dah ada sekarang?\"" },
+                  { "type": "paragraph", "text": "Kemudian tanya satu atau dua soalan relevan dan tentukan sama ada langkah seterusnya ialah lebih banyak soalan, semakan, sebut harga atau temu janji." },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "paragraph", "text": "Jangan terus cadangkan produk dan caruman bulanan bila anda hampir tidak tahu apa-apa tentang orang itu lagi." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "📄 Mereka Minta Sebut Harga (Quotation)",
+                "blocks": [
+                  { "type": "paragraph", "text": "Sebelum menghantar apa-apa, pastikan anda faham sekurang-kurangnya:" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Apa yang mereka cuba lindungi",
+                      "Anggaran perlindungan atau keperluan",
+                      "Julat caruman yang selesa"
+                    ]
+                  },
+                  { "type": "paragraph", "text": "Kemudian terangkan apa yang perlu dilihat:" },
+                  { "type": "quote", "text": "\"Nanti saya hantar. Tiga benda utama yang saya nak awak tengok ialah apa yang pelan ni lindungi, jumlah perlindungan utama, dan caruman bulanan.\"" },
+                  { "type": "paragraph", "text": "Persetujui bila anda akan bercakap semula. Sebut harga patut menyokong perbualan, bukan menggantikannya." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "📅 Minta Temu Janji",
+                "blocks": [
+                  { "type": "paragraph", "text": "Gunakan temu janji apabila perbualan perlukan penerangan lebih lanjut daripada apa yang WhatsApp atau panggilan ringkas boleh tampung." },
+                  { "type": "quote", "text": "\"Lagi senang kalau saya tunjuk elok-elok daripada hantar sepuluh mesej. Boleh kita buat 15-20 minit?\"" },
+                  { "type": "paragraph", "text": "Kemudian beri pilihan yang ringkas:" },
+                  { "type": "quote", "text": "\"Selasa petang atau Rabu tengah hari lagi senang untuk awak?\"" },
+                  { "type": "paragraph", "text": "Kalau mereka tanya kenapa:" },
+                  { "type": "quote", "text": "\"Utamanya supaya saya faham apa yang awak perlu dan tunjuk pilihan yang sesuai. Kalau tak sesuai untuk awak, tak ada masalah langsung.\"" },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "paragraph", "text": "Jangan minta temu janji tanpa memberi sebab bagaimana temu janji itu membantu mereka." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🔁 Follow Up",
+                "blocks": [
+                  { "type": "paragraph", "text": "Setiap follow-up perlu ada sebab." },
+                  { "type": "paragraph", "text": "Daripada:" },
+                  { "type": "quote", "text": "\"Ada update?\"" },
+                  { "type": "paragraph", "text": "Cuba:" },
+                  { "type": "quote", "text": "\"Hi [Nama], hari tu awak nak beberapa hari untuk fikir pasal bajet. Macam mana rasa sekarang?\"" },
+                  { "type": "paragraph", "text": "Atau bila ada sesuatu yang relevan berubah:" },
+                  { "type": "quote", "text": "\"Hey, saya teringat awak tengah tengok [X] hari tu. Ada benda relevan yang saya jumpa dan terfikir nak tanya sama ada awak masih pertimbangkan.\"" },
+                  { "type": "paragraph", "text": "Follow-up pada **perbualan**, bukan sekadar untuk ingatkan mereka yang anda wujud." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🤝 Minta Rujukan (Referral)",
+                "blocks": [
+                  { "type": "paragraph", "text": "Masa paling mudah untuk meminta ialah selepas anda betul-betul membantu seseorang: semakan yang berguna, servis yang baik, kes yang selesai, atau perbualan di mana mereka jelas nampak nilainya." },
+                  { "type": "paragraph", "text": "**RINGKAS**" },
+                  { "type": "quote", "text": "\"By the way, kalau awak kenal sesiapa yang juga tak pasti macam mana rupa coverage mereka, boleh je kenalkan pada saya. Saya gembira dapat bantu mereka semak dengan cara yang sama.\"" },
+                  { "type": "paragraph", "text": "**LEBIH TERUS TERANG**" },
+                  { "type": "quote", "text": "\"Siapa yang terlintas di fikiran awak yang mungkin dapat manfaat daripada semakan macam kita baru buat ni?\"" },
+                  { "type": "paragraph", "text": "Jangan buat permintaan rujukan terasa macam bayaran atas pertolongan anda." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "6. Makmal Latihan (Practice Lab)" },
+        {
+          "type": "callout",
+          "icon": "🎭",
+          "color": "gray",
+          "blocks": [
+            { "type": "paragraph", "text": "**Cuba sebelum anda intai.** Baca situasi, sebut apa yang anda akan lakukan dengan kuat, kemudian buka toggle. Matlamatnya bukan meniru jawapan. Matlamatnya ialah melatih cara berfikir." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "Situasi 1 - Ibu Bapa Baru",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Situasi:** Kawan anda baru mendapat cahaya mata. Anda memang berbual sekali-sekala." },
+                  { "type": "paragraph", "text": "Sebelum tengok di bawah, fikir: **Apa konteks anda? Apa satu soalan yang mudah?**" },
+                  { "type": "paragraph", "text": "**Arah cadangan:**" },
+                  { "type": "quote", "text": "\"By the way, sejak dapat baby ni, pernah semak tak sama ada perlindungan awak sekarang masih cukup untuk semua komitmen baru?\"" },
+                  { "type": "paragraph", "text": "Kemudian dengar. Jangan terus tukarkannya menjadi pembentangan Hibah." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "Situasi 2 - Rakan Sekelas Lama",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Situasi:** Anda tidak berbual selama tiga tahun." },
+                  { "type": "paragraph", "text": "**Arah cadangan:** Sambung semula dengan jujur. Sama ada berbual normal dahulu atau berterus terang bahawa anda menghubungi semula sebahagiannya kerana kerja anda. Elakkan berpura-pura ini sekadar menyambung persahabatan secara rawak." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "Situasi 3 - Medical Syarikat",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Saya dah ada medical company.\"" },
+                  { "type": "paragraph", "text": "**Arah cadangan:**" },
+                  { "type": "quote", "text": "\"Bagus tu, manfaat yang sangat baik. Awak tahu tak secara kasar apa yang pelan tu cover?\"" },
+                  { "type": "paragraph", "text": "Gunakan jawapan mereka untuk tentukan sama ada ada perkara lain yang berbaloi dibincangkan." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "Situasi 4 - \"Hantar Je Apa-Apa Dulu\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Hantar je quotation dulu.\"" },
+                  { "type": "paragraph", "text": "**Arah cadangan:** Jangan menolak, tetapi jangan biarkan PDF buat semua kerja juga. Tanya secukupnya supaya sebut harga itu relevan, terangkan apa yang perlu dilihat, dan persetujui masa follow-up." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        {
+          "type": "callout",
+          "icon": "🧠",
+          "color": "blue",
+          "title": "Ingat",
+          "blocks": [
+            { "type": "paragraph", "text": "**Cari orang → mulakan perbualan → fahami situasi mereka → cari keperluan sebenar → bantu jika mampu.**" },
+            { "type": "paragraph", "text": "Kadangkala keputusan yang tepat ialah **\"Mereka belum perlukan apa-apa sekarang.\"** Itu masih perbualan yang baik." },
+            { "type": "paragraph", "text": "Anda tidak cuba kedengaran seperti jurujual paling licik dalam bilik. Anda sedang cuba menjadi orang yang mampu memulakan perbualan berguna secara konsisten dan mengendalikan apa sahaja yang datang selepas itu tanpa panik." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concept-selling",
+      "notionId": "0eb58ebd-2891-834f-a2f1-8165f07b5583",
+      "slug": "concept-selling",
+      "title": "Concept Selling",
+      "status": "✅ Live",
+      "icon": "🌱",
+      "order": 4,
+      "track": "Kemahiran Jualan",
+      "summary": "Jual masalah yang anda selesaikan, bukan produk. Kuasai 10 konsep visual perancangan kewangan dan tonton demonstrasi sebenar.",
+      "nextSlug": "objection-handling",
+      "blocks": [
+        { "type": "quote", "text": "**Sell the problem you solve, not the product.**", "author": "Anonymous" },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "Cara Menggunakan Concept Selling" },
+        {
+          "type": "callout",
+          "icon": "🌱",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**Concept Selling membantu klien memahami masalah terlebih dahulu sebelum anda memperkenalkan produk.**" },
+            { "type": "paragraph", "text": "Jika anda masih baru, jangan risau tentang menghafal pembentangan yang sempurna. Pelajari ideanya, fahami gambarannya, berlatih menerangkannya secara natural, kemudian gunakan jawapan klien untuk menentukan ke mana arah perbualan patut pergi." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🧠",
+                "color": "blue",
+                "title": "Aliran pembelajaran",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Belajar → Faham → Bentang → Tanya → Sambungkan**" },
+                  { "type": "paragraph", "text": "Mulakan dengan idea. Produk datang kemudian." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "💬",
+                "color": "yellow",
+                "title": "Peraturan mudah",
+                "blocks": [
+                  { "type": "paragraph", "text": "Konsep bukan satu ucapan yang anda persembahkan kepada seseorang. Tunjukkan ideanya, tanya satu soalan, kemudian biarkan klien bersama-sama membentuk perbualan." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "🌿 Mula Di Sini" },
+        { "type": "paragraph", "text": "Jika anda baru belajar concept selling buat kali pertama, mulakan dengan tiga konsep ini. Ia ringkas, menyeluruh dan mudah dilatih sebelum beralih kepada konsep yang lebih khusus." },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🌍",
+                "color": "gray",
+                "title": "1. Circle of Life",
+                "blocks": [
+                  { "type": "paragraph", "text": "Cara menyeluruh untuk membuka perbualan perancangan kewangan dan memahami apa yang ditanggung oleh pendapatan klien." },
+                  { "type": "paragraph", "text": "[Circle Of Life](#concept/circle-of-life)" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🏥",
+                "color": "gray",
+                "title": "2. Medical Protection",
+                "blocks": [
+                  { "type": "paragraph", "text": "Cara ringkas untuk menerangkan mengapa perlindungan perubatan bukan sekadar membayar bil hospital. Ia juga tentang melindungi simpanan." },
+                  { "type": "paragraph", "text": "[Medical Protection](#concept/medical-protection)" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "💰",
+                "color": "gray",
+                "title": "3. Emergency Fund vs Insurance",
+                "blocks": [
+                  { "type": "paragraph", "text": "Membantu klien melihat bahawa simpanan dan perlindungan mempunyai tugas yang berbeza." },
+                  { "type": "paragraph", "text": "[Emergency Fund Vs Insurance](#concept/emergency-fund-vs-insurance)" }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "Ke mana selepas itu",
+          "blocks": [
+            { "type": "paragraph", "text": "**Perbualan keluarga & pendapatan**" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "[Father's Concept](#concept/fathers-concept)",
+                "[Debt Cancellation](#concept/debt-cancellation)",
+                "[L.I.F.E. - Four Needs](#concept/life-four-needs)"
+              ]
+            },
+            { "type": "paragraph", "text": "**Perbualan persaraan**" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "[Roots & Trees](#concept/roots-and-trees)",
+                "[Technical Retirement Concept](#concept/technical-retirement)"
+              ]
+            },
+            { "type": "paragraph", "text": "**Pendidikan**" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "[Education Funding](#concept/education-funding)"
+              ]
+            },
+            { "type": "paragraph", "text": "**Perbualan lanjutan / pengurusan kekayaan**" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "[Flow of Water](#concept/flow-of-water)"
+              ]
+            },
+            { "type": "paragraph", "text": "Anda tidak perlu kuasai semua konsep sebelum menggunakan satu konsep. Mulakan dengan beberapa konsep yang terasa natural bagi anda dan jadi mahir dengan itu dahulu." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🎥 Demonstrasi & Latihan Konsep" },
+        { "type": "paragraph", "text": "Video-video ini ada di sini untuk membantu anda **melihat bagaimana concept selling kedengaran dan terasa dalam pembentangan sebenar**. Perhatikan bagaimana penyampai melukis idea, bertanya soalan dan menghubungkan konsep tersebut dengan situasi klien." },
+        {
+          "type": "columns",
+          "items": [
+            [{ "type": "video", "youtubeId": "y3o_ywnjthQ", "title": "Demo Concept Selling 1" }],
+            [{ "type": "video", "youtubeId": "VGMVA0W6EKQ", "title": "Demo Concept Selling 2" }],
+            [{ "type": "video", "youtubeId": "QvEzQPfmwkQ", "title": "Demo Concept Selling 3" }]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🎯",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "**Bila anda tonton demonstrasi, jangan cuba tiru setiap patah perkataan.** Tanya diri anda: Apa ideanya? Apa yang penyampai lukis? Soalan apa yang buat klien berfikir? Bagaimana saya mahu terangkan idea yang sama dengan suara saya sendiri?" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "objection-handling",
+      "notionId": "89558ebd-2891-82de-892f-015e9035fb1b",
+      "slug": "objection-handling",
+      "title": "Objection Handling",
+      "status": "✅ Live",
+      "icon": "🛡️",
+      "order": 5,
+      "track": "Kemahiran Jualan",
+      "summary": "Kaedah LAER (Listen, Acknowledge, Empathize, Recommend), 12 bantahan sebenar, latihan praktikal, dan Human Tested Scripts.",
+      "nextSlug": "",
+      "blocks": [
+        { "type": "quote", "text": "**\"Treat objections as requests for further information.\"**", "author": "Brian Tracy" },
+        {
+          "type": "callout",
+          "icon": "💡",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**Anda tidak perlukan jawapan balas yang sempurna.** Bila klien teragak-agak, perlahankan rentak dan fahami apa yang mengganggu fikiran mereka dahulu. Tugas anda ialah bantu mereka rasa didengari, jelaskan kerisauan itu, dan bimbing mereka ke langkah seterusnya yang masuk akal." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "1. Pelajari Kaedahnya - LAER" },
+        {
+          "type": "callout",
+          "icon": "🧠",
+          "color": "blue",
+          "blocks": [
+            { "type": "paragraph", "text": "Gunakan **LAER** setiap kali prospek teragak-agak. Kalau anda baru, jangan risau untuk cakap semuanya dengan sempurna. Fokus pada urutannya:" },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**L - Listen (Dengar):** Biarkan mereka habiskan ayat, kemudian tanya soalan ringkas jika perlu untuk faham apa yang mereka maksudkan sebenarnya.",
+                "**A - Acknowledge (Akui):** Tunjukkan yang anda dengar mereka. Ayat pendek seperti \"Saya faham\" atau \"Masuk akal\" selalunya sudah mencukupi.",
+                "**E - Empathize (Empati):** Tunjukkan yang anda nampak mengapa mereka rasa begitu. Anda bukan bersetuju dengan setiap fakta; anda menunjukkan bahawa kerisauan mereka wajar dibincangkan.",
+                "**R - Recommend (Cadangkan):** Sebaik sahaja anda faham kerisauan itu, cadangkan langkah seterusnya yang membantu. Itu mungkin mengubah struktur kes, menerangkan satu perkara, menyemak perlindungan sedia ada, mengatur follow-up, atau kadangkala tidak meneruskan langsung."
+              ]
+            }
+          ]
+        },
+        { "type": "heading", "level": 3, "text": "Bagaimana bunyi LAER dalam situasi sebenar" },
+        {
+          "type": "toggle",
+          "title": "Contoh - \"Mahal sangat ni.\"",
+          "color": "gray",
+          "blocks": [
+            { "type": "paragraph", "text": "**Klien:** \"Mahal sangat ni.\"" },
+            { "type": "paragraph", "text": "**L - Listen (Dengar)**" },
+            { "type": "paragraph", "text": "Jangan tergesa-gesa mempertahankan pelan. Cari tahu dahulu apa maksud \"mahal\" bagi mereka." },
+            { "type": "quote", "text": "\"Adakah sebab bayaran bulanan tu agak berat buat masa ni, atau awak rasa tak pasti sama ada perlindungan tu berbaloi dengan jumlah tu?\"" },
+            { "type": "paragraph", "text": "**A - Acknowledge (Akui)**" },
+            { "type": "quote", "text": "\"Saya faham.\"" },
+            { "type": "paragraph", "text": "**E - Empathize (Empati)**" },
+            { "type": "quote", "text": "\"Saya pun tak nak awak ambil sesuatu yang buat kewangan bulanan awak rasa tak selesa.\"" },
+            { "type": "paragraph", "text": "**R - Recommend (Cadangkan)**" },
+            { "type": "paragraph", "text": "Jika ia masalah bajet, cadangkan kes yang lebih realistik. Jika ia masalah nilai, kembali kepada keperluan dan terangkan hanya bahagian yang belum jelas." },
+            { "type": "quote", "text": "\"Jom kita mula daripada jumlah yang awak betul-betul mampu kekalkan dan lindungi keperluan paling penting dahulu.\"" }
+          ]
+        },
+        { "type": "heading", "level": 3, "text": "Sebelum anda mencadangkan apa-apa" },
+        {
+          "type": "callout",
+          "icon": "🎯",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "**Tabiat berguna untuk ejen baru:** jangan tergesa-gesa menjawab ayat pertama yang anda dengar. Satu bantahan boleh menyembunyikan beberapa kerisauan berbeza. Ambil sedikit masa untuk faham isu sebenar yang sedang dihadapi, kemudian guna LAER untuk pandu perbualan." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "2. Bantahan Biasa - Berlatih LAER" },
+        { "type": "paragraph", "text": "Ini ialah **contoh untuk dipelajari**, bukan ayat yang wajib dihafal. Baca pemikiran di sebalik setiap satu, berlatih beberapa kali, kemudian sebut dengan cara yang terasa natural bagi diri anda." },
+        { "type": "heading", "level": 2, "text": "💰 Bajet & Nilai" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "💸 \"Mahal Sangat Ni\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Selalunya salah satu daripada tiga perkara: **masalah bajet**, **masalah nilai**, atau klien sedang **membandingkan** cadangan anda dengan sesuatu yang lain." },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Cari tahu dahulu apa maksud \"mahal\" bagi mereka." },
+                  { "type": "quote", "text": "\"Adakah sebab bayaran bulanan tu agak berat buat masa ni, atau awak tak pasti sama ada perlindungan tu berbaloi dengan jumlah tu?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Saya faham.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Saya pun tak nak awak komited pada sesuatu yang buat kewangan bulanan awak tak selesa.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Jom kita bina daripada jumlah yang rasa mampu dan pastikan kita lindungi keperluan yang paling penting dahulu.\"" },
+                  { "type": "paragraph", "text": "**➡️ APA PERLU BUAT SETERUSNYA**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "**Bajet:** tanya jumlah bulanan yang realistik, kemudian laraskan kes sambil melindungi keperluan utama.",
+                      "**Nilai:** tanya bahagian mana yang tidak terasa berbaloi dengan caruman, kemudian sambung semula kepada masalah yang klien mahu selesaikan.",
+                      "**Membandingkan:** tanya apa yang mereka bandingkan dan bandingkan manfaat setara (like-for-like), bukan harga semata-mata."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "quote", "text": "\"RM200 je pun.\"" },
+                  { "type": "paragraph", "text": "RM200 tidak pernah menjadi \"sekadar\" RM200 apabila ia keluar dari dompet orang lain." },
+                  { "type": "paragraph", "text": "**🎭 BERLATIH**" },
+                  { "type": "paragraph", "text": "Klien: \"RM250 sebulan? Mahal sangat tu.\"" },
+                  { "type": "paragraph", "text": "Balas tanpa terus mempertahankan produk serta-merta." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "💸 \"Saya Belum Ada Bajet Sekarang\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Ini mungkin masalah aliran tunai yang sebenar, atau perlindungan memang berada di tangga bawah senarai keutamaan mereka buat masa ini." },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Cuba fahami sama ada ini isu aliran tunai sementara atau memang tiada ruang dalam bajet sekarang." },
+                  { "type": "quote", "text": "\"Ini lebih kepada situasi sementara, atau bajet bulanan awak memang agak ketat sekarang?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Faham.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Saya tak nak perlindungan tu sendiri jadi satu lagi masalah kewangan untuk awak.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Jom kita kenal pasti risiko paling besar dahulu. Kalau ada sesuatu yang munasabah dalam bajet awak, saya tunjukkan. Kalau tak ada, kita boleh semak semula kemudian.\"" },
+                  { "type": "paragraph", "text": "**➡️ APA PERLU BUAT SETERUSNYA**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Tanya: **\"Kalau ada sedikit ruang bajet, risiko kewangan mana yang paling merisaukan awak?\"**",
+                      "Utamakan risiko paling besar.",
+                      "Jika ada pelan mampu milik yang sesuai, tunjukkan.",
+                      "Jika memang tiada ruang langsung, persetujui masa untuk semak semula."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "quote", "text": "\"Awak tak mampu untuk tak ada Takaful.\"" },
+                  { "type": "paragraph", "text": "Masalah aliran tunai yang sebenar tetap merupakan masalah aliran tunai yang sebenar." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "💸 \"Boleh Bagi Murah Lagi Tak?\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Mereka berkemungkinan masih mahukan perlindungan. Reka bentuk pelan semasa cuma tidak terasa selesa." },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Cari tahu apa yang mereka mahu kurangkan dan apa yang mereka masih mahu kekalkan." },
+                  { "type": "quote", "text": "\"Bahagian mana yang paling penting untuk awak, dan bahagian mana yang awak lebih fleksibel?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Boleh.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Tak ada gunanya bagi pelan yang nampak cantik atas kertas tapi susah nak kekalkan setiap bulan.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Kita kekalkan perlindungan paling penting dahulu, lepas tu saya tunjuk apa yang kita boleh laraskan untuk turunkan caruman.\"" },
+                  { "type": "paragraph", "text": "**➡️ APA PERLU BUAT SETERUSNYA**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Tanya apa yang paling penting: bil hospital, perlindungan keluarga, pendapatan penyakit kritikal, simpanan atau keutamaan lain.",
+                      "Lindungi keperluan utama dahulu.",
+                      "Laraskan perlindungan, rider, deductible, tempoh atau caruman di mana sesuai.",
+                      "Terangkan dengan jelas apa yang berubah apabila caruman berubah."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "quote", "text": "\"Okay, saya bagi pelan paling murah jelah.\"" },
+                  { "type": "paragraph", "text": "Murah tidak sama dengan sesuai." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "⏳ Tangguh & Keputusan" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "🗓️ \"Saya Kena Fikir Dulu\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Ada sesuatu yang belum selesai, atau mereka betul-betul perlukan ruang. Tugas anda ialah cari tahu **apa yang mereka sebenarnya sedang fikirkan**." },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Jangan anggap \"fikir dulu\" sebagai penolakan. Cari tahu bahagian mana yang masih rasa kurang jelas." },
+                  { "type": "quote", "text": "\"Bahagian mana yang awak paling nak fikirkan: harga, manfaat, atau sama ada awak perlukan pelan ni sekarang?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Sudah tentu.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Ini komitmen kewangan. Saya lebih suka awak jelas daripada tergesa-gesa.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Jom kita jelaskan satu bahagian tu dulu. Lepas tu, kalau awak masih perlukan masa, ambil masa yang awak perlu dan kita follow-up dengan betul.\"" },
+                  { "type": "paragraph", "text": "**➡️ APA PERLU BUAT SETERUSNYA**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "**Harga:** kembali kepada bajet dan nilai.",
+                      "**Manfaat:** jelaskan apa yang penting dan apa yang kabur.",
+                      "**Keperluan:** kembali kepada masalah asal yang mereka mahu selesaikan.",
+                      "**Masih kabur:** tanya, **\"Apa yang awak perlu lebih jelas sebelum buat keputusan?\"**"
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "quote", "text": "\"Apa lagi yang nak difikirkan?\"" },
+                  { "type": "paragraph", "text": "Jangan tukar keraguan menjadi pertengkaran." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🗓️ \"Saya Perlukan Lebih Masa\" / \"Nantilah Saya Buat\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Mereka mungkin betul-betul perlukan masa untuk membaca, membanding, berbincang atau memproses. Mereka juga mungkin setuju perlindungan itu penting tetapi belum rasa mendesak hari ini." },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Cari tahu apa maksud \"nanti\" itu sebenarnya." },
+                  { "type": "quote", "text": "\"Ada sesuatu yang awak nak selesaikan dulu ke, atau awak cuma perlukan masa lagi untuk semak semuanya?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Tak ada masalah.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Saya tak nak awak buat komitmen kewangan jangka panjang semata-mata sebab kita bercakap hari ni.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Jom kita tetapkan satu masa yang sesuai untuk awak, dan saya akan follow-up waktu tu daripada kejar awak secara rawak.\"" },
+                  { "type": "paragraph", "text": "**➡️ APA PERLU BUAT SETERUSNYA**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Jika ada pencapaian tertentu (milestone), buat follow-up selepas itu.",
+                      "Jika mereka perlukan masa untuk menyemak, persetujui tarikh dan masa follow-up yang khusus.",
+                      "Jika isunya bajet, selesaikan aspek kemampuan terlebih dahulu.",
+                      "Jika tiada keperluan mendesak, tanya apa yang perlu berlaku sebelum mereka bertindak."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "paragraph", "text": "Keadaan mendesak palsu, taktik menakut-nakutkan, atau mesej **\"Hi, ada update?\"** yang berulang." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "👥 \"Saya Kena Tanya Pasangan Saya\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Pasangan mereka mungkin memang sebahagian daripada pembuat keputusan, atau klien rasa kurang yakin untuk menerangkan cadangan itu seorang diri." },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Cari tahu sama ada mereka mahukan persetujuan, pandangan kedua, atau sekadar bantuan untuk menerangkan pelan." },
+                  { "type": "quote", "text": "\"Agak-agak apa yang pasangan awak nak tahu dulu: kosnya, perlindungannya, atau kenapa awak pertimbangkan pelan ni?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Masuk akal.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Benda ni melibatkan kedua-dua pihak juga, jadi memang wajar pasangan awak faham sekali.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Jom kita libatkan dia dalam perbincangan ringkas supaya dua-dua boleh tanya soalan dan buat keputusan dengan maklumat yang sama.\"" },
+                  { "type": "paragraph", "text": "**➡️ APA PERLU BUAT SETERUSNYA**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Tawarkan perbincangan bersama yang ringkas.",
+                      "Jika klien mahu berbincang secara peribadi dahulu, beri ringkasan mudah yang boleh mereka terangkan.",
+                      "Bantu mereka kenal pasti soalan yang mungkin ditanya oleh pasangan."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "quote", "text": "\"Itu duit awak. Tak perlu minta izin.\"" },
+                  { "type": "paragraph", "text": "Jangan secara tidak sengaja menjadi watak jahat dalam rumah tangga orang." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🛡️ Perlindungan Sedia Ada & Alternatif" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "⚖️ \"Saya Sudah Ada Takaful\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Mereka percaya masalah sudah selesai. Mereka mungkin betul sepenuhnya. **Semak dahulu sebelum mencadangkan apa-apa lagi.**" },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Ketahui apa yang mereka sudah ada sebelum membuat andaian wujudnya jurang." },
+                  { "type": "quote", "text": "\"Awak tahu tak secara kasar apa yang pelan semasa awak cover?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Bagus sebenarnya.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Kalau apa yang awak dah ada tu memang buat kerja dengan baik, tak ada sebab untuk saya ganti semata-mata nak ganti.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Jom kita semak dulu. Kalau dah cukup untuk keperluan awak, saya akan cakap terus terang. Kalau ada jurang, kita tengok bahagian jurang tu sahaja.\"" },
+                  { "type": "paragraph", "text": "**➡️ APA PERLU BUAT SETERUSNYA**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Semak keperluan perubatan, kematian/TPD, penyakit kritikal (CI), perlindungan pendapatan dan simpanan yang relevan.",
+                      "Jika perlindungan sudah mencukupi, akui perkara itu.",
+                      "Jika wujud jurang, bincangkan hanya jurang tersebut."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "quote", "text": "\"Pelan lama awak tu mungkin dah ketinggalan zaman.\"" },
+                  { "type": "paragraph", "text": "Jangan sekali-kali serang perlindungan yang anda belum semak." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🏢 \"Syarikat Saya Sudah Cover Saya\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Mereka melihat manfaat majikan sebagai perlindungan peribadi yang mencukupi. Soalan sebenarnya ialah apa yang pelan syarikat cover dan sejauh mana ia bergantung pada pekerjaan." },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Ketahui apa yang mereka tahu tentang manfaat syarikat dan sama ada mereka pernah menyemak hadnya sebelum ini." },
+                  { "type": "quote", "text": "\"Awak tahu tak apa yang pelan syarikat awak cover dan apa jadi padanya kalau awak tukar kerja?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Itu manfaat yang bagus untuk ada.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Saya pun akan guna coverage syarikat. Tak ada sebab nak abaikan benda yang majikan memang dah sediakan.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Jom guna coverage syarikat sebagai lapisan pertama awak, lepas tu tengok sahaja apa yang awak mungkin masih perlukan secara peribadi.\"" },
+                  { "type": "paragraph", "text": "**➡️ APA PERLU BUAT SETERUSNYA**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Semak had perubatan dan manfaat utama.",
+                      "Semak risiko yang tidak dilindungi.",
+                      "Semak apa yang berlaku jika mereka meninggalkan syarikat.",
+                      "Gunakan perlindungan majikan sebagai lapisan pertama, kemudian tangani jurang peribadi yang sebenar."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "quote", "text": "\"Insurans syarikat tak guna.\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "🔍 \"Saya Sedang Bandingkan Dengan Pelan Lain\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Bagus. Mereka aktif membuat perbandingan. Tugas anda bukan untuk \"menang\"; tugas anda ialah bantu mereka membandingkan perkara yang betul-betul penting." },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Ketahui apa yang menarik minat mereka pada pilihan lain itu." },
+                  { "type": "quote", "text": "\"Apa yang paling tarik perhatian awak: harga, manfaat, syarikat, atau benda lain?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Bagus, memang patut bandingkan.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Ini komitmen jangka panjang. Saya pun akan bandingkan dulu sebelum buat keputusan.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Jom kita bandingkan bahagian yang penting untuk awak sebelah-menyebelah, supaya awak nampak pilihan mana yang betul-betul lebih sesuai.\"" },
+                  { "type": "paragraph", "text": "**➡️ APA PERLU BUAT SETERUSNYA**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Bandingkan manfaat relevan sebelah-menyebelah.",
+                      "Bandingkan apa yang sebenarnya dibeli oleh setiap caruman.",
+                      "Fokus pada manfaat yang klien ambil berat.",
+                      "Jika pilihan lain itu memang lebih sesuai untuk mereka, katakan terus terang."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "quote", "text": "\"Produk kami lagi bagus.\"" },
+                  { "type": "paragraph", "text": "Lebih bagus dari segi apa?" }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🤝 Kepercayaan & Keyakinan" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "🤨 \"Saya Tak Percaya Insurans / Takaful\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Selalunya ada kisah di sebalik rasa tidak percaya itu. Cari kisahnya dahulu sebelum mempertahankan industri." },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Biarkan mereka bercerita dahulu. Jangan melompat masuk untuk mempertahankan syarikat atau industri." },
+                  { "type": "quote", "text": "\"Adakah itu sesuatu yang awak alami sendiri, atau berlaku pada seseorang yang awak kenal?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Wajarlah.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Kalau saya sendiri ada pengalaman buruk atau nampak orang terdekat lalui perkara macam tu, saya pun akan berhati-hati.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Jom kita tengok apa yang sebenarnya berlaku dan saya terangkan apa yang saya tahu dengan jelas. Saya takkan janji benda yang saya tak boleh jamin.\"" },
+                  { "type": "paragraph", "text": "**➡️ APA PERLU BUAT SETERUSNYA**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "**Masalah tuntutan (claim):** fahami apa yang sebenarnya berlaku.",
+                      "**Masalah ejen:** akui kegagalan servis tersebut.",
+                      "**Terma atau pengecualian:** terangkan dengan jelas.",
+                      "Bina semula kepercayaan melalui ketelusan, bukan janji manis."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "quote", "text": "\"Great Eastern mesti bayar punya.\"" },
+                  { "type": "paragraph", "text": "Jangan sekali-kali menjanjikan kelulusan tuntutan." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🌱 \"Saya Masih Muda dan Sihat\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Mereka melihat perlindungan sebagai sesuatu untuk orang berusia atau sakit, jadi mereka kurang rasa mendesak." },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Ketahui sebab mereka rasa menunggu lebih masuk akal." },
+                  { "type": "quote", "text": "\"Apa yang buat awak rasa lebih baik tunggu buat masa ni?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Poin yang munasabah.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Dan harapnya awak kekal sihat untuk masa yang sangat lama.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Memandangkan awak sihat sekarang, jom tengok perlindungan apa yang masuk akal sementara awak masih ada lebih banyak pilihan. Kita boleh buat ringkas dan mula dengan apa yang sesuai dengan bajet awak.\"" },
+                  { "type": "paragraph", "text": "**➡️ APA PERLU BUAT SETERUSNYA**" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Jika tiada rasa mendesak, bincangkan kelayakan kesihatan (insurability) dan pilihan masa depan.",
+                      "Jika bajet menjadi masalah, pertimbangkan mula dengan saiz lebih kecil.",
+                      "Jika mereka tidak nampak risiko, tanya risiko kewangan mana yang paling memeritkan jika berlaku.",
+                      "Pastikan perbincangan bersifat praktikal, bukan menakut-nakutkan."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "quote", "text": "\"Orang muda pun kena kanser juga.\"" },
+                  { "type": "paragraph", "text": "Kenyataan yang benar. Perbualan jualan yang teruk." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "📄 \"Hantar Je Sebut Harga (Quotation)\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**🧠 APA YANG MUNGKIN BERLAKU**" },
+                  { "type": "paragraph", "text": "Ini boleh jadi minat sebenar, atau cara mudah untuk menamatkan perbualan. Jangan biarkan PDF menjadi jurujualnya." },
+                  { "type": "paragraph", "text": "**L - LISTEN (DENGAR)**" },
+                  { "type": "paragraph", "text": "Perhatikan sama ada mereka betul-betul mahu sesuatu untuk disemak atau cuba menamatkan perbualan secara sopan." },
+                  { "type": "quote", "text": "\"Boleh. Sebelum saya hantar, nanti awak nak tengok apa utamanya: harga atau manfaat?\"" },
+                  { "type": "paragraph", "text": "**A - ACKNOWLEDGE (AKUI)**" },
+                  { "type": "quote", "text": "\"Boleh.\"" },
+                  { "type": "paragraph", "text": "**E - EMPATHIZE (EMPATI)**" },
+                  { "type": "quote", "text": "\"Sebut harga boleh jadi agak banyak untuk dilihat bila tak tahu bahagian mana yang penting.\"" },
+                  { "type": "paragraph", "text": "**R - RECOMMEND (CADANGKAN)**" },
+                  { "type": "quote", "text": "\"Biar saya tunjuk tiga perkara untuk fokus dulu, lepas tu saya hantar kepada awak dan kita boleh semak sebarang soalan selepas tu.\"" },
+                  { "type": "paragraph", "text": "Serlahkan hanya:" },
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Masalah apa yang pelan itu selesaikan.",
+                      "Jumlah perlindungan utama.",
+                      "Caruman."
+                    ]
+                  },
+                  { "type": "paragraph", "text": "Kemudian tanya:" },
+                  { "type": "quote", "text": "\"Bila awak tengok nanti, awak lebih nak bandingkan harga atau manfaatnya?\"" },
+                  { "type": "paragraph", "text": "Persetujui masa follow-up yang khusus." },
+                  { "type": "paragraph", "text": "🚫 **BERHATI-HATI DENGAN**" },
+                  { "type": "paragraph", "text": "Menghantar PDF panjang tanpa penerangan dan berharap sebut harga itu entah bagaimana menutup jualan dengan sendiri." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "3. Makmal Latihan (Practice Lab)" },
+        {
+          "type": "callout",
+          "icon": "🎭",
+          "color": "gray",
+          "blocks": [
+            { "type": "paragraph", "text": "**Cara berlatih:** Anda belum perlu kedengaran sempurna lagi. Baca ayat klien, cuba jawapan LAER anda sendiri dengan suara kuat, kemudian buka arah cadangan. Matlamatnya ialah membiasakan diri dengan alirannya: dengar dahulu, akui kerisauan, tunjukkan empati, kemudian cadangkan langkah seterusnya yang membantu." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "Situasi 1 - Bajet",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Jujurnya, RM200 lebih setiap bulan terlalu berat untuk saya.\"" },
+                  { "type": "paragraph", "text": "Sebelum tengok di bawah, berlatih LAER dengan suara kuat." },
+                  { "type": "paragraph", "text": "**Arah cadangan:** Sahkan sama ada ini kemampuan sebenar, kenal pasti keperluan perlindungan paling besar, kemudian ubah saiz atau tangguhkan daripada memaksa kes asal." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "Situasi 2 - Tangguh",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Biar saya fikir dulu.\"" },
+                  { "type": "paragraph", "text": "Sebelum tengok di bawah, berlatih LAER dengan suara kuat." },
+                  { "type": "paragraph", "text": "**Arah cadangan:** Akui keperluan untuk masa, kemudian jelaskan apa yang mereka perlu fikirkan sebelum bersetuju tentang langkah seterusnya." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "Situasi 3 - Perlindungan Sedia Ada",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Saya dah ada insurans daripada syarikat lain.\"" },
+                  { "type": "paragraph", "text": "Sebelum tengok di bawah, berlatih LAER dengan suara kuat." },
+                  { "type": "paragraph", "text": "**Arah cadangan:** Anggap perlindungan sedia ada sebagai aset, bukan musuh. Semak dahulu. Cadangkan hanya jika ada jurang sebenar." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "Situasi 4 - Kepercayaan",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Syarikat insurans selalu cari jalan untuk tak bayar.\"" },
+                  { "type": "paragraph", "text": "Sebelum tengok di bawah, berlatih LAER dengan suara kuat." },
+                  { "type": "paragraph", "text": "**Arah cadangan:** Jangan terus mempertahankan industri. Cari pengalaman di sebalik kenyataan itu, kemudian jawab berdasarkan apa yang sebenarnya berlaku." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 1, "text": "4. Sumber & Rujukan Tambahan" },
+        {
+          "type": "callout",
+          "icon": "🧪",
+          "color": "yellow",
+          "title": "Human Tested Scripts",
+          "blocks": [
+            { "type": "paragraph", "text": "Ini disimpan di sini sebagai **rujukan tambahan** kerana ia pernah digunakan dalam situasi jualan sebenar. Sebahagiannya jauh lebih tegas berbanding contoh LAER di atas, dan sebahagiannya datang daripada bidang jualan di luar Takaful." },
+            { "type": "paragraph", "text": "Anda tidak perlu menirunya perkataan demi perkataan. Perhatikan **apa yang jurujual itu cuba lakukan**, ambil idea yang berguna, dan sesuaikan dengan gaya anda sendiri, klien di hadapan anda, serta etika Takaful yang betul. Untuk kegunaan harian, LAER masih kaedah utama yang kami mahu anda bina dahulu." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "💸 Human Tested - Mahal Sangat",
+                "blocks": [
+                  { "type": "heading", "level": 3, "text": "Laluan 1 (Route 1)" },
+                  { "type": "paragraph", "text": "**Klien:** \"Mahal sangat.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Saya setuju. Ini bukan kali pertama atau terakhir tuan beli sesuatu yang agak mahal. Betul tak?\"" },
+                  { "type": "paragraph", "text": "**Klien:** \"Masih terlalu mahal.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Tuan, adakah ketenangan fikiran, kemudahan, pendapatan, dan perlindungan **____** baharu tuan kurang penting berbanding **____**?\"" },
+                  { "type": "divider" },
+                  { "type": "heading", "level": 3, "text": "Laluan 2 (Route 2)" },
+                  { "type": "paragraph", "text": "**Klien:** \"Mahal sangat.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Angka berapa yang sesuai untuk tuan?\"" },
+                  { "type": "paragraph", "text": "**Klien:** \"0.05.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Tuan, berapa angka lama tolak angka baharu bahagi 365?\"" },
+                  { "type": "paragraph", "text": "Kemudian:" },
+                  { "type": "paragraph", "text": "\"Sebenarnya, pelaburan ini beri ketenangan fikiran, kemudahan, jaminan dan sebagainya, dan bezanya cuma __ sehari. Kalau tuan betul-betul perlukan duit sebanyak itu, baik kita letak papan tanda sama-sama dan mengemis di tepi jalan, betul tak?\"" },
+                  { "type": "divider" },
+                  { "type": "heading", "level": 3, "text": "Laluan 3 (Route 3)" },
+                  { "type": "paragraph", "text": "**Klien:** \"Mahal sangat.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Tuan, bila kali terakhir tuan beli sesuatu untuk diri sendiri, bisnes, atau keluarga dan boleh kata tuan melabur dalam sesuatu yang betul-betul memberi manfaat? Cuba tanya, bukankah ini memenuhi semua keperluan lain selain harga?\"" },
+                  { "type": "paragraph", "text": "**Klien:** \"Masih terlalu mahal.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Lebih baik hidup senang daripada mati kaya. Bila kali terakhir tuan buat pelaburan sebesar ini?\"" },
+                  { "type": "divider" },
+                  { "type": "heading", "level": 3, "text": "Laluan 4 (Route 4)" },
+                  { "type": "paragraph", "text": "**Klien:** \"MAHAL SANGAT NI.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Saya faham, tuan, dan itu silap saya. Produk yang saya tunjukkan ini ialah produk berkualiti yang memang tepat dengan keperluan tuan. Namun begitu, kedua-dua kami dan pesaing juga ada produk lebih murah yang lebih asas. Boleh saya tunjukkan kepada tuan?\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🔄 Human Tested - Saya Okay Dengan Provider Semasa",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Saya okay dengan provider saya sekarang.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Saya faham. Cuma maklumat itu percuma. Pukul berapa kita boleh jumpa supaya saya dapat lima minit untuk bagi sedikit info tambahan? Ia hanya membantu tuan, tak kira siapa pun tuan pilih nanti.\"" },
+                  { "type": "paragraph", "text": "**Klien:** \"Tak, saya memang dah okay.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Saya faham. Tuan guna provider mana sekarang?\"" },
+                  { "type": "paragraph", "text": "**Klien:** \"Saya betul-betul DAH okay!\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Saya faham. Cuma izinkan saya tanya, tuan guna provider mana?\"" },
+                  { "type": "paragraph", "text": "**Klien:** \"Enron.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Bagus. Servis kami sangat melengkapi pelan mereka. Malah, produk mereka begitu berpatutan sampai ramai orang pilih untuk kekalkan pelan itu dan tambah pelan kami sekali, dan nampak pulangan tambahan purata x%. Hari mana tuan paling lapang, Isnin, Khamis, atau Jumaat?\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🕐 Human Tested - Saya Nak Tunggu Dulu",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Saya nak tunggu dulu.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Boleh, itu mungkin keputusan yang betul. Berapa lama, 3 hingga 5 hari atau 3 hingga 5 minggu?\"" },
+                  { "type": "paragraph", "text": "**Klien:** \"Oh, 3 hari okay.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Sebenarnya, tak kira berapa lama tuan tunggu, tuan tetap akan menjawab tiga soalan yang sama. Kalau tuan macam pelanggan lain yang pernah tangguh keputusan sebelum ini, boleh saya kongsikan tiga soalan itu?\"" },
+                  {
+                    "type": "list",
+                    "ordered": true,
+                    "items": [
+                      "\"Adakah ini produk yang betul?\"",
+                      "\"Adakah tuan mampu membayarnya?\"",
+                      "\"Adakah saya jenis orang yang tuan mahu berurusan?\""
+                    ]
+                  },
+                  { "type": "paragraph", "text": "**Klien:** \"Saya masih nak tunggu.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Tuan, hakikatnya, senarai semua manfaat produk ini tetap tidak berubah walau berapa lama tuan tunggu. Tuan cuma akan ambil masa lebih lama untuk mula menikmati manfaat tersebut.\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🚫 Human Tested - Saya Tak Berminat",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Saya tak berminat.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Sudah tentu tuan tak berminat. Malah, saya pun tak tahu kenapa tuan patut berminat sebab saya belum beri apa-apa maklumat lagi. Maklumat itu percuma. Hari mana minggu depan tuan paling lapang untuk saya ambil masa 5 hingga 10 minit bawakan sedikit maklumat? Kalau saya masih tak berjaya tarik perhatian tuan masa itu, saya akan undur diri.\"" },
+                  { "type": "paragraph", "text": "**Klien:** \"Tak, saya memang betul-betul tak berminat!\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Saya faham. Kalau tuan masih tak berminat di hujung pembentangan saya, selepas saya tunjukkan bagaimana tuan boleh tingkatkan X sebanyak X%, itu salah saya dan bukan salah tuan, betul kan?\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "👥 Human Tested - Saya Kena Bincang Dengan Bos / Isteri / Orang Lain",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Saya kena bincang dengan bos/isteri/anak kucing saya.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Saya faham. Agak-agak apa yang mereka akan katakan tidak?\"" },
+                  { "type": "paragraph", "text": "**Klien:** \"Entahlah. Cuma sebagai tanda hormat.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Tuan, kalau bos tuan macam bos saya, kami sentiasa saling memaklumkan. Dia mungkin sudah tahu tuan ada di sini dan sedang meneliti perkara ini. Tuan ada hubungan kerja macam tu ke?\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🗣️ Human Tested - Itu Cakap Orang Jualan Sahaja",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Itu ayat orang jualan je tu.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Ya. Saya memang jurujual. Itu tak mengubah hakikat bahawa X, Y dan Z itu benar, kan?\"" },
+                  { "type": "paragraph", "text": "**Apa yang perlu dipelajari:** Jangan bersikap defensif dan berpura-pura anda bukan menjual. Asingkan peranan anda daripada merit fakta cadangan anda, kemudian kembali kepada fakta yang klien boleh sahkan." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🧩 Human Tested - Saya Guna Sahaja Apa Yang Saya Ada",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Saya guna jelah apa yang saya ada.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Tuan, saya faham. Saya pun akan buat benda sama kalau saya tak tahu tentang jurang dalam apa yang mereka ada. Adakah bahagian perlindungan itu penting untuk tuan?\"" },
+                  { "type": "paragraph", "text": "**Klien:** \"Tak, pelan tu dah bagus sangat. Saya ada X yang sangat bagus.\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Ia memang bagus. Ia hebat untuk pelanggan sasaran mereka, iaitu X. Tuan boleh jumpa maklumat tu di laman web mereka. Tapi untuk tuan, keperluan X, Y dan Z tak dilindungi. Apa yang boleh berlaku kalau tuan biarkan bahagian itu tak dilindungi?\"" },
+                  { "type": "paragraph", "text": "Kemudian:" },
+                  { "type": "paragraph", "text": "\"Jadi kalau saya tunjukkan satu produk yang melindungi semua masalah yang tuan baru sebutkan tadi, dan yang perlu tuan bayar cuma yuran pembatalan, betul kan?\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "✋ Human Tested - Awak Tengah Paksa Saya Ke?",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Klien:** \"Awak tengah paksa saya ke ni?\"" },
+                  { "type": "paragraph", "text": "**Ejen:** \"Tuan, kalau saya paksa tuan, tuan tak perlu tanya pun. Tolong jangan kelirukan kejelasan dan keyakinan saya terhadap produk ini dengan paksaan.\"" },
+                  { "type": "paragraph", "text": "**Apa yang perlu dipelajari:** Klien kini bertindak balas sebahagiannya terhadap pembawaan anda, bukan sekadar produk. Kurangkan ketegangan, bezakan keyakinan dengan paksaan, dan perhatikan nada mereka sebelum meneruskan." }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "⚠️",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "**Satu perkara terakhir:** anda tidak cuba memaksa setiap perbualan menjadi ya. Kadangkala hasil terbaik ialah ya yang lebih jelas, tidak yang lebih jelas, cadangan yang lebih kecil, follow-up yang lebih baik, atau sekadar mendapati klien sudah pun terlindung dengan baik. Pengendalian bantahan yang baik membantu anda dan klien memahami apa yang patut berlaku seterusnya." }
+          ]
+        }
+      ]
+    }
+  ]
+}
