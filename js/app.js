@@ -8,6 +8,8 @@ const THEME_KEY = "il_hub_theme";
 const SIDEBAR_KEY = "il_hub_sidebar_collapsed";
 const LANG_KEY = "il_hub_lang";
 const HIDE_WELCOME_VIDEO_KEY = "il_hub_hide_welcome_video";
+const LAST_LESSON_KEY = "il_hub_last_lesson";
+let activeTocObserver = null;
 
 const THEMES = [
   { id: "midnight", labelKey: "midnight" },
@@ -278,12 +280,55 @@ function getRoute() {
   return window.location.hash || "#home";
 }
 
+function saveLastLessonRoute(route) {
+  if (!route) return;
+  if (
+    route.startsWith("#module/") ||
+    route.startsWith("#product/") ||
+    route.startsWith("#concept/")
+  ) {
+    try {
+      localStorage.setItem(LAST_LESSON_KEY, route);
+    } catch {}
+  }
+}
+
+function getSavedLastLessonRoute() {
+  try {
+    return localStorage.getItem(LAST_LESSON_KEY) || "";
+  } catch {
+    return "";
+  }
+}
+
+function refreshAdminFeedbackInBackground() {
+  if (!state.user || state.user.role !== "admin") return;
+  portalService
+    .listFeedback()
+    .then((items) => {
+      state.feedbackItems = items;
+      if (state.route === "#admin") {
+        render();
+      } else {
+        const badgeEl = document.getElementById("sidebar-admin-badge");
+        if (badgeEl) {
+          const s = S();
+          const newCount = items.filter((f) => (f.status || "new") === "new").length;
+          badgeEl.textContent = newCount > 0 ? `${s.sidebar.adminBadge} · ${newCount}` : s.sidebar.adminBadge;
+        }
+      }
+    })
+    .catch(() => {});
+}
+
 function navigate(route) {
   state.mobileDrawerOpen = false;
   state.searchQuery = "";
+  saveLastLessonRoute(route);
   if (window.location.hash === route) {
     state.route = route;
     render();
+    if (route === "#admin") refreshAdminFeedbackInBackground();
   } else {
     window.location.hash = route;
   }
@@ -316,61 +361,173 @@ async function toggleLessonComplete(key, label) {
   if (!state.user) return;
   const s = S();
   const next = { ...(state.user.completedLessons || {}) };
-  if (next[key]) {
+  const willComplete = !next[key];
+  if (!willComplete) {
     delete next[key];
     showToast(formatStr(s.toasts.unmarked, { label }));
   } else {
     next[key] = new Date().toISOString();
     showToast(formatStr(s.toasts.marked, { label }));
   }
-  state.user = await portalService.updateOwnProgress(state.user.uid, {
-    completedLessons: next
-  });
-  render();
+  try {
+    state.user = await portalService.updateOwnProgress(state.user.uid, {
+      completedLessons: next
+    });
+    const btn = document.getElementById("complete-btn");
+    if (btn) {
+      btn.textContent = willComplete ? (btn.dataset.doneText || s.module.completedBadge) : (btn.dataset.todoText || s.module.markComplete);
+      btn.classList.toggle("btn-secondary", willComplete);
+      btn.classList.toggle("btn-primary", !willComplete);
+    }
+    if (key.startsWith("module:")) {
+      const slug = key.replace("module:", "");
+      const navBtn = document.querySelector(`.sidebar [data-route="#module/${slug}"]`);
+      if (navBtn) {
+        const existingCheck = navBtn.querySelector(".nav-check");
+        if (willComplete && !existingCheck) {
+          const check = document.createElement("span");
+          check.className = "nav-check";
+          check.title = s.sidebar.completedTitle;
+          check.textContent = "✓";
+          navBtn.appendChild(check);
+        } else if (!willComplete && existingCheck) {
+          existingCheck.remove();
+        }
+      }
+    }
+  } catch (err) {
+    showToast(err.message || "Could not update progress.");
+  }
 }
 
 async function toggleBookmark(key, label) {
   if (!state.user) return;
   const s = S();
   const current = new Set(state.user.bookmarks || []);
-  if (current.has(key)) {
+  const willBookmark = !current.has(key);
+  if (!willBookmark) {
     current.delete(key);
     showToast(formatStr(s.toasts.bookmarkRemoved, { label }));
   } else {
     current.add(key);
     showToast(formatStr(s.toasts.bookmarkSaved, { label }));
   }
-  state.user = await portalService.updateOwnProgress(state.user.uid, {
-    bookmarks: Array.from(current)
-  });
-  render();
+  try {
+    state.user = await portalService.updateOwnProgress(state.user.uid, {
+      bookmarks: Array.from(current)
+    });
+    const btn = document.getElementById("bookmark-btn");
+    if (btn) {
+      btn.textContent = willBookmark ? (btn.dataset.doneText || s.module.bookmarked) : (btn.dataset.todoText || s.module.bookmark);
+    }
+  } catch (err) {
+    showToast(err.message || "Could not update bookmark.");
+  }
 }
 
-async function toggleDayCheck(dayKey, checked) {
+async function toggleDayCheck(dayKey, checked, checkboxEl) {
   if (!state.user) return;
   const s = S();
+  const itemRow = checkboxEl ? checkboxEl.closest(".roadmap-item") : null;
+  if (itemRow) {
+    itemRow.classList.toggle("done", checked);
+  }
   const next = { ...(state.user.first7Days || {}), [dayKey]: checked };
-  state.user = await portalService.updateOwnProgress(state.user.uid, {
-    first7Days: next
-  });
-  showToast(checked ? s.toasts.dayChecked : s.toasts.dayUnchecked);
-  render();
+  try {
+    state.user = await portalService.updateOwnProgress(state.user.uid, {
+      first7Days: next
+    });
+    const f7 = getFirst7Progress(state.user, state.hub);
+    const f7Pct = Math.round((f7.checked / f7.total) * 100);
+    const kpiVal = document.getElementById("kpi-first7-value");
+    if (kpiVal) {
+      kpiVal.innerHTML = `${f7.checked} / ${f7.total} <span class="serif-accent" style="font-size:1.55rem;">${escapeHtml(s.home.kpiDaysUnit)}</span>`;
+    }
+    const kpiFill = document.getElementById("kpi-first7-fill");
+    if (kpiFill) {
+      kpiFill.style.width = `${f7Pct}%`;
+    }
+    showToast(checked ? s.toasts.dayChecked : s.toasts.dayUnchecked);
+  } catch (err) {
+    if (checkboxEl) checkboxEl.checked = !checked;
+    if (itemRow) itemRow.classList.toggle("done", !checked);
+    showToast(err.message || "Could not save checklist.");
+  }
+}
+
+function extractBlocksText(blocks = []) {
+  if (!Array.isArray(blocks) || blocks.length === 0) return "";
+  const parts = [];
+  const walk = (list) => {
+    for (const b of list) {
+      if (!b || typeof b !== "object") continue;
+      if (b.text) parts.push(String(b.text));
+      if (b.title) parts.push(String(b.title));
+      if (Array.isArray(b.items)) parts.push(b.items.join(" "));
+      if (Array.isArray(b.headers)) parts.push(b.headers.join(" "));
+      if (Array.isArray(b.rows)) {
+        for (const row of b.rows) {
+          if (Array.isArray(row)) parts.push(row.join(" "));
+        }
+      }
+      if (Array.isArray(b.blocks)) walk(b.blocks);
+      if (Array.isArray(b.columns)) {
+        for (const col of b.columns) {
+          if (Array.isArray(col)) walk(col);
+        }
+      }
+    }
+  };
+  walk(blocks);
+  return parts
+    .join(" ")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\*\*|\*|`/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function estimateReadMinutes(blocks = []) {
+  const txt = extractBlocksText(blocks);
+  const words = txt ? txt.split(/\s+/).length : 0;
+  return Math.max(1, Math.ceil(words / 180));
+}
+
+function makeSnippet(text, q) {
+  if (!text) return "";
+  const idx = text.toLowerCase().indexOf(q);
+  if (idx === -1) return "";
+  const start = Math.max(0, idx - 24);
+  const end = Math.min(text.length, idx + q.length + 48);
+  const slice = text.slice(start, end).trim();
+  return `${start > 0 ? "..." : ""}${slice}${end < text.length ? "..." : ""}`;
 }
 
 function buildSearchResults(query) {
   const q = query.trim().toLowerCase();
   if (!q || !state.hub) return [];
   const s = S();
-  const results = [];
+  const titleMatches = [];
+  const bodyMatches = [];
 
   for (const mod of state.hub.modules || []) {
     if (mod.title.toLowerCase().includes(q) || mod.summary.toLowerCase().includes(q)) {
-      results.push({
+      titleMatches.push({
         icon: mod.icon || "📘",
         title: mod.title,
         subtitle: `${s.topbar.searchModule} • ${mod.track}`,
         route: `#module/${mod.slug}`
       });
+    } else {
+      const bodyText = extractBlocksText(mod.blocks);
+      if (bodyText.toLowerCase().includes(q)) {
+        bodyMatches.push({
+          icon: mod.icon || "📘",
+          title: mod.title,
+          subtitle: `${s.topbar.searchModule} • ${makeSnippet(bodyText, q)}`,
+          route: `#module/${mod.slug}`
+        });
+      }
     }
   }
 
@@ -383,12 +540,22 @@ function buildSearchResults(query) {
       segDisplay.toLowerCase().includes(q) ||
       prod.summary.toLowerCase().includes(q)
     ) {
-      results.push({
+      titleMatches.push({
         icon: "📦",
         title: prod.name,
         subtitle: `${s.topbar.searchProduct} • ${segDisplay}`,
         route: `#product/${prod.slug}`
       });
+    } else {
+      const bodyText = extractBlocksText(prod.blocks);
+      if (bodyText.toLowerCase().includes(q)) {
+        bodyMatches.push({
+          icon: "📦",
+          title: prod.name,
+          subtitle: `${s.topbar.searchProduct} • ${makeSnippet(bodyText, q)}`,
+          route: `#product/${prod.slug}`
+        });
+      }
     }
   }
 
@@ -400,18 +567,28 @@ function buildSearchResults(query) {
       con.keyQuestion.toLowerCase().includes(q) ||
       catDisplay.toLowerCase().includes(q)
     ) {
-      results.push({
+      titleMatches.push({
         icon: "🌱",
         title: con.name,
         subtitle: `${s.topbar.searchConcept} • ${con.bestFor}`,
         route: `#concept/${con.slug}`
       });
+    } else {
+      const bodyText = extractBlocksText(con.blocks);
+      if (bodyText.toLowerCase().includes(q)) {
+        bodyMatches.push({
+          icon: "🌱",
+          title: con.name,
+          subtitle: `${s.topbar.searchConcept} • ${makeSnippet(bodyText, q)}`,
+          route: `#concept/${con.slug}`
+        });
+      }
     }
   }
 
   for (const quiz of getQuizzes(state.lang)) {
     if (quiz.title.toLowerCase().includes(q) || quiz.description.toLowerCase().includes(q)) {
-      results.push({
+      titleMatches.push({
         icon: "📝",
         title: quiz.title,
         subtitle: s.topbar.searchQuiz,
@@ -420,7 +597,7 @@ function buildSearchResults(query) {
     }
   }
 
-  return results.slice(0, 8);
+  return [...titleMatches, ...bodyMatches].slice(0, 10);
 }
 
 /* ---------------- LOGIN VIEW ---------------- */
@@ -558,6 +735,9 @@ function renderSidebar() {
   const modules = state.hub?.modules || [];
   const isAdmin = state.user?.role === "admin";
   const r = state.route;
+  const newFbCount = isAdmin
+    ? (state.feedbackItems || []).filter((f) => (f.status || "new") === "new").length
+    : 0;
 
   return `
     <div class="sidebar-backdrop ${state.mobileDrawerOpen ? "open" : ""}" id="sidebar-backdrop"></div>
@@ -586,7 +766,7 @@ function renderSidebar() {
           isAdmin
             ? `<button class="nav-item ${r === "#admin" ? "active" : ""}" data-route="#admin">
                  <span class="nav-item-left"><span>🛡️</span><span class="nav-item-label">${escapeHtml(s.sidebar.adminNav)}</span></span>
-                 <span class="pill pill-amber">${escapeHtml(s.sidebar.adminBadge)}</span>
+                 <span class="pill pill-amber" id="sidebar-admin-badge">${newFbCount > 0 ? `${escapeHtml(s.sidebar.adminBadge)} · ${newFbCount}` : escapeHtml(s.sidebar.adminBadge)}</span>
                </button>`
             : ""
         }
@@ -748,6 +928,122 @@ function renderWelcomeVideoBlock(h, s) {
   `;
 }
 
+function getContinueLearningTarget() {
+  const s = S();
+  const hub = state.hub;
+  if (!hub) return null;
+
+  const resolveRoute = (route) => {
+    if (route.startsWith("#module/")) {
+      const slug = route.replace("#module/", "");
+      const m = (hub.modules || []).find((item) => item.slug === slug);
+      if (m) {
+        return {
+          route,
+          key: `module:${m.slug}`,
+          title: `${m.icon || "📘"} ${m.title}`,
+          summary: m.summary,
+          minutes: estimateReadMinutes(m.blocks)
+        };
+      }
+    }
+    if (route.startsWith("#product/")) {
+      const slug = route.replace("#product/", "");
+      const p = (hub.products || []).find((item) => item.slug === slug);
+      if (p) {
+        return {
+          route,
+          key: `product:${p.slug}`,
+          title: `📦 ${p.name}`,
+          summary: p.summary,
+          minutes: estimateReadMinutes(p.blocks)
+        };
+      }
+    }
+    if (route.startsWith("#concept/")) {
+      const slug = route.replace("#concept/", "");
+      const c = (hub.concepts || []).find((item) => item.slug === slug);
+      if (c) {
+        return {
+          route,
+          key: `concept:${c.slug}`,
+          title: `🌱 ${c.name}`,
+          summary: c.keyQuestion,
+          minutes: estimateReadMinutes(c.blocks)
+        };
+      }
+    }
+    return null;
+  };
+
+  const savedRoute = getSavedLastLessonRoute();
+  if (savedRoute) {
+    const resolved = resolveRoute(savedRoute);
+    if (resolved && !isCompleted(resolved.key)) {
+      return { ...resolved, isResume: true };
+    }
+  }
+
+  for (const m of hub.modules || []) {
+    if (!isCompleted(`module:${m.slug}`)) {
+      return {
+        route: `#module/${m.slug}`,
+        key: `module:${m.slug}`,
+        title: `${m.icon || "📘"} ${m.title}`,
+        summary: m.summary,
+        minutes: estimateReadMinutes(m.blocks),
+        isResume: false
+      };
+    }
+  }
+  for (const p of hub.products || []) {
+    if (!isCompleted(`product:${p.slug}`)) {
+      return {
+        route: `#product/${p.slug}`,
+        key: `product:${p.slug}`,
+        title: `📦 ${p.name}`,
+        summary: p.summary,
+        minutes: estimateReadMinutes(p.blocks),
+        isResume: false
+      };
+    }
+  }
+  for (const c of hub.concepts || []) {
+    if (!isCompleted(`concept:${c.slug}`)) {
+      return {
+        route: `#concept/${c.slug}`,
+        key: `concept:${c.slug}`,
+        title: `🌱 ${c.name}`,
+        summary: c.keyQuestion,
+        minutes: estimateReadMinutes(c.blocks),
+        isResume: false
+      };
+    }
+  }
+
+  const evolusiScore = state.user?.quizScores?.["evolusi-knowledge-check"];
+  if (!evolusiScore?.passed) {
+    const q = getQuizzes(state.lang)[0];
+    return {
+      route: "#quizzes",
+      key: "quiz:evolusi",
+      title: `📝 ${q?.title || s.sidebar.quizzesNav}`,
+      summary: q?.description || s.home.kpiTakeQuiz,
+      minutes: 4,
+      isResume: false
+    };
+  }
+
+  return {
+    route: "#module/product-academy",
+    key: "done",
+    title: s.home.continueLearning.allDoneTitle,
+    summary: s.home.continueLearning.allDoneSub,
+    minutes: null,
+    isResume: false
+  };
+}
+
 function renderHomeView() {
   const s = S();
   const h = state.hub.home;
@@ -757,6 +1053,7 @@ function renderHomeView() {
   const totalLessons = getTotalTrackableLessons(state.hub);
   const lessonPct = Math.round((completedCount / totalLessons) * 100);
   const evolusiScore = state.user?.quizScores?.["evolusi-knowledge-check"];
+  const nextTarget = getContinueLearningTarget();
 
   return `
     <section class="editorial-spread">
@@ -775,8 +1072,8 @@ function renderHomeView() {
       <div class="editorial-metrics-col">
         <div class="editorial-metric">
           <div class="stat-label">${escapeHtml(s.home.kpiFirst7)}</div>
-          <div class="stat-value">${f7.checked} / ${f7.total} <span class="serif-accent" style="font-size:1.55rem;">${escapeHtml(s.home.kpiDaysUnit)}</span></div>
-          <div class="progress-track"><div class="progress-fill" style="width:${f7Pct}%"></div></div>
+          <div class="stat-value" id="kpi-first7-value">${f7.checked} / ${f7.total} <span class="serif-accent" style="font-size:1.55rem;">${escapeHtml(s.home.kpiDaysUnit)}</span></div>
+          <div class="progress-track"><div class="progress-fill" id="kpi-first7-fill" style="width:${f7Pct}%"></div></div>
         </div>
         <div class="editorial-metric">
           <div class="stat-label">${escapeHtml(s.home.kpiLessonsRead)}</div>
@@ -806,6 +1103,28 @@ function renderHomeView() {
         </div>
       </div>
     </section>
+
+    ${
+      nextTarget
+        ? `<section class="continue-learning-card">
+             <div>
+               <div class="continue-learning-eyebrow">
+                 <span>${escapeHtml(s.home.continueLearning.eyebrow)}</span>
+                 <span style="color:var(--ink-subtle);">•</span>
+                 <span style="color:var(--ink-muted);">${escapeHtml(nextTarget.isResume ? s.home.continueLearning.resumeSub : s.home.continueLearning.nextSub)}</span>
+                 ${
+                   nextTarget.minutes
+                     ? `<span class="pill pill-emerald">${escapeHtml(formatStr(s.home.continueLearning.minRead, { min: nextTarget.minutes }))}</span>`
+                     : ""
+                 }
+               </div>
+               <h3>${escapeHtml(nextTarget.title)}</h3>
+               <p>${escapeHtml(nextTarget.summary)}</p>
+             </div>
+             <button type="button" class="btn btn-primary" data-route="${escapeHtml(nextTarget.route)}">${escapeHtml(s.home.continueLearning.resumeBtn)}</button>
+           </section>`
+        : ""
+    }
 
     <div class="section-block">
       <div class="section-header">
@@ -975,6 +1294,8 @@ function renderModuleView(slug) {
   const lessonKey = `module:${mod.slug}`;
   const done = isCompleted(lessonKey);
   const bookmarked = isBookmarked(lessonKey);
+  const readMins = estimateReadMinutes(mod.blocks);
+  saveLastLessonRoute(`#module/${mod.slug}`);
 
   let extraSection = "";
   if (mod.slug === "product-academy") {
@@ -1100,20 +1421,27 @@ function renderModuleView(slug) {
         <div>
           <h1 class="page-title">${escapeHtml(mod.icon)} ${escapeHtml(mod.title)}</h1>
           <p class="page-subtitle">${escapeHtml(mod.summary)}</p>
+          <div style="margin-top:10px;"><span class="pill pill-gray">${escapeHtml(formatStr(s.home.continueLearning.minRead, { min: readMins }))}</span></div>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-secondary btn-sm" id="bookmark-btn" data-key="${escapeHtml(lessonKey)}" data-label="${escapeHtml(mod.title)}">
+          <button type="button" class="btn btn-secondary btn-sm" id="bookmark-btn" data-key="${escapeHtml(lessonKey)}" data-label="${escapeHtml(mod.title)}" data-done-text="${escapeHtml(s.module.bookmarked)}" data-todo-text="${escapeHtml(s.module.bookmark)}">
             ${bookmarked ? escapeHtml(s.module.bookmarked) : escapeHtml(s.module.bookmark)}
           </button>
-          <button type="button" class="btn ${done ? "btn-secondary" : "btn-primary"} btn-sm" id="complete-btn" data-key="${escapeHtml(lessonKey)}" data-label="${escapeHtml(mod.title)}">
+          <button type="button" class="btn ${done ? "btn-secondary" : "btn-primary"} btn-sm" id="complete-btn" data-key="${escapeHtml(lessonKey)}" data-label="${escapeHtml(mod.title)}" data-done-text="${escapeHtml(s.module.completedBadge)}" data-todo-text="${escapeHtml(s.module.markComplete)}">
             ${done ? escapeHtml(s.module.completedBadge) : escapeHtml(s.module.markComplete)}
           </button>
         </div>
       </div>
     </section>
 
-    <div class="lesson-body">
-      ${renderBlocks(mod.blocks)}
+    <div class="lesson-layout">
+      <div class="lesson-main">
+        <details class="toc-mobile" id="toc-mobile" hidden></details>
+        <div class="lesson-body" id="lesson-body">
+          ${renderBlocks(mod.blocks)}
+        </div>
+      </div>
+      <aside class="toc-rail" id="toc-rail" aria-label="${escapeHtml(s.home.toc.heading)}" hidden></aside>
     </div>
 
     ${extraSection}
@@ -1140,6 +1468,8 @@ function renderProductView(slug) {
   const bookmarked = isBookmarked(key);
   const segKey = p.segmentKey || p.segment;
   const segDisplay = p.segmentLabel || s.productSegments[segKey] || p.segment;
+  const readMins = estimateReadMinutes(p.blocks);
+  saveLastLessonRoute(`#product/${p.slug}`);
 
   return `
     <section class="page-hero">
@@ -1150,15 +1480,18 @@ function renderProductView(slug) {
       </div>
       <div class="page-hero-top">
         <div>
-          <span class="pill pill-blue" style="margin-bottom:10px;">${escapeHtml(segDisplay)}</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <span class="pill pill-blue">${escapeHtml(segDisplay)}</span>
+            <span class="pill pill-gray">${escapeHtml(formatStr(s.home.continueLearning.minRead, { min: readMins }))}</span>
+          </div>
           <h1 class="page-title">${escapeHtml(p.name)}</h1>
           <p class="page-subtitle">${escapeHtml(p.summary)}</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-secondary btn-sm" id="bookmark-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(p.name)}">
+          <button type="button" class="btn btn-secondary btn-sm" id="bookmark-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(p.name)}" data-done-text="${escapeHtml(s.product.bookmarked)}" data-todo-text="${escapeHtml(s.product.bookmark)}">
             ${bookmarked ? escapeHtml(s.product.bookmarked) : escapeHtml(s.product.bookmark)}
           </button>
-          <button type="button" class="btn ${done ? "btn-secondary" : "btn-primary"} btn-sm" id="complete-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(p.name)}">
+          <button type="button" class="btn ${done ? "btn-secondary" : "btn-primary"} btn-sm" id="complete-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(p.name)}" data-done-text="${escapeHtml(s.product.completedBadge)}" data-todo-text="${escapeHtml(s.product.markStudied)}">
             ${done ? escapeHtml(s.product.completedBadge) : escapeHtml(s.product.markStudied)}
           </button>
         </div>
@@ -1182,44 +1515,50 @@ function renderProductView(slug) {
         : ""
     }
 
-    <div class="lesson-body">
-      ${
-        p.youtubeId
-          ? `<h2>${escapeHtml(s.product.videoHeading)}</h2>
-             <div class="video-frame">
-               <iframe src="https://www.youtube.com/embed/${escapeHtml(p.youtubeId)}" title="${escapeHtml(p.name)} Training" loading="lazy" allowfullscreen></iframe>
-             </div>`
-          : ""
-      }
-      ${
-        p.downloads && p.downloads.length
-          ? `<h2>${escapeHtml(s.product.downloadsHeading)}</h2>
-             <div class="downloads-grid">
-               ${p.downloads
-                 .map(
-                   (d) => `
-                   <a class="download-card" href="${escapeHtml(d.url)}" target="_blank" rel="noopener noreferrer">
-                     <span><strong>${escapeHtml(d.label)}</strong>${d.note ? `<br><small style="color:var(--ink-subtle);font-weight:400;">${escapeHtml(d.note)}</small>` : ""}</span>
-                     <span>📥</span>
-                   </a>`
-                 )
-                 .join("")}
-             </div>`
-          : ""
-      }
-      ${renderBlocks(p.blocks)}
-      ${
-        p.slug === "igreat-evo-evolusi"
-          ? `<div class="notion-callout blue">
-               <span class="callout-icon">📝</span>
-               <div class="callout-content">
-                 <strong>${escapeHtml(s.product.evolusiQuizTitle)}</strong>
-                 <p>${escapeHtml(s.product.evolusiQuizBody)}</p>
-                 <div><button type="button" class="btn btn-primary btn-sm" data-route="#quizzes">${escapeHtml(s.product.evolusiQuizBtn)}</button></div>
-               </div>
-             </div>`
-          : ""
-      }
+    <div class="lesson-layout">
+      <div class="lesson-main">
+        <details class="toc-mobile" id="toc-mobile" hidden></details>
+        <div class="lesson-body" id="lesson-body">
+          ${
+            p.youtubeId
+              ? `<h2>${escapeHtml(s.product.videoHeading)}</h2>
+                 <div class="video-frame">
+                   <iframe src="https://www.youtube.com/embed/${escapeHtml(p.youtubeId)}" title="${escapeHtml(p.name)} Training" loading="lazy" allowfullscreen></iframe>
+                 </div>`
+              : ""
+          }
+          ${
+            p.downloads && p.downloads.length
+              ? `<h2>${escapeHtml(s.product.downloadsHeading)}</h2>
+                 <div class="downloads-grid">
+                   ${p.downloads
+                     .map(
+                       (d) => `
+                       <a class="download-card" href="${escapeHtml(d.url)}" target="_blank" rel="noopener noreferrer">
+                         <span><strong>${escapeHtml(d.label)}</strong>${d.note ? `<br><small style="color:var(--ink-subtle);font-weight:400;">${escapeHtml(d.note)}</small>` : ""}</span>
+                         <span>📥</span>
+                       </a>`
+                     )
+                     .join("")}
+                 </div>`
+              : ""
+          }
+          ${renderBlocks(p.blocks)}
+          ${
+            p.slug === "igreat-evo-evolusi"
+              ? `<div class="notion-callout blue">
+                   <span class="callout-icon">📝</span>
+                   <div class="callout-content">
+                     <strong>${escapeHtml(s.product.evolusiQuizTitle)}</strong>
+                     <p>${escapeHtml(s.product.evolusiQuizBody)}</p>
+                     <div><button type="button" class="btn btn-primary btn-sm" data-route="#quizzes">${escapeHtml(s.product.evolusiQuizBtn)}</button></div>
+                   </div>
+                 </div>`
+              : ""
+          }
+        </div>
+      </div>
+      <aside class="toc-rail" id="toc-rail" aria-label="${escapeHtml(s.home.toc.heading)}" hidden></aside>
     </div>
 
     <div style="margin-top:32px;">
@@ -1238,6 +1577,8 @@ function renderConceptView(slug) {
   const done = isCompleted(key);
   const bookmarked = isBookmarked(key);
   const catDisplay = c.categoryLabel || s.conceptCategories[c.category] || c.category;
+  const readMins = estimateReadMinutes(c.blocks);
+  saveLastLessonRoute(`#concept/${c.slug}`);
 
   return `
     <section class="page-hero">
@@ -1248,15 +1589,18 @@ function renderConceptView(slug) {
       </div>
       <div class="page-hero-top">
         <div>
-          <span class="pill pill-purple" style="margin-bottom:10px;">${escapeHtml(catDisplay)} • ${escapeHtml(c.bestFor)}</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <span class="pill pill-purple">${escapeHtml(catDisplay)} • ${escapeHtml(c.bestFor)}</span>
+            <span class="pill pill-gray">${escapeHtml(formatStr(s.home.continueLearning.minRead, { min: readMins }))}</span>
+          </div>
           <h1 class="page-title">🌱 ${escapeHtml(c.name)}</h1>
           <p class="page-subtitle"><strong>${escapeHtml(s.concept.keyQuestionLabel)}</strong> ${escapeHtml(c.keyQuestion)}</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-secondary btn-sm" id="bookmark-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(c.name)}">
+          <button type="button" class="btn btn-secondary btn-sm" id="bookmark-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(c.name)}" data-done-text="${escapeHtml(s.concept.bookmarked)}" data-todo-text="${escapeHtml(s.concept.bookmark)}">
             ${bookmarked ? escapeHtml(s.concept.bookmarked) : escapeHtml(s.concept.bookmark)}
           </button>
-          <button type="button" class="btn ${done ? "btn-secondary" : "btn-primary"} btn-sm" id="complete-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(c.name)}">
+          <button type="button" class="btn ${done ? "btn-secondary" : "btn-primary"} btn-sm" id="complete-btn" data-key="${escapeHtml(key)}" data-label="${escapeHtml(c.name)}" data-done-text="${escapeHtml(s.concept.practisedBadge)}" data-todo-text="${escapeHtml(s.concept.markPractised)}">
             ${done ? escapeHtml(s.concept.practisedBadge) : escapeHtml(s.concept.markPractised)}
           </button>
         </div>
@@ -1280,8 +1624,14 @@ function renderConceptView(slug) {
         : ""
     }
 
-    <div class="lesson-body">
-      ${renderBlocks(c.blocks)}
+    <div class="lesson-layout">
+      <div class="lesson-main">
+        <details class="toc-mobile" id="toc-mobile" hidden></details>
+        <div class="lesson-body" id="lesson-body">
+          ${renderBlocks(c.blocks)}
+        </div>
+      </div>
+      <aside class="toc-rail" id="toc-rail" aria-label="${escapeHtml(s.home.toc.heading)}" hidden></aside>
     </div>
 
     <div style="margin-top:32px;">
@@ -1434,6 +1784,7 @@ function renderAdminView() {
 
   const activeCount = users.filter((u) => u.active !== false).length;
   const passedEvolusiCount = users.filter((u) => u.quizScores?.["evolusi-knowledge-check"]?.passed).length;
+  const newFbCount = (state.feedbackItems || []).filter((f) => (f.status || "new") === "new").length;
 
   return `
     <section class="page-hero">
@@ -1443,7 +1794,14 @@ function renderAdminView() {
           <h1 class="page-title">🛡️ ${escapeHtml(s.admin.titleMain)} <span class="serif-accent">${escapeHtml(s.admin.titleAccent)}</span></h1>
           <p class="page-subtitle">${escapeHtml(s.admin.subtitle)}</p>
         </div>
-        <span class="pill pill-amber">${escapeHtml(s.admin.managersBadge)}</span>
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+          ${
+            newFbCount > 0
+              ? `<button type="button" class="btn btn-primary btn-sm" id="jump-feedback-btn">${escapeHtml(formatStr(s.feedback.jumpToInbox, { count: newFbCount }))}</button>`
+              : ""
+          }
+          <span class="pill pill-amber">${escapeHtml(s.admin.managersBadge)}</span>
+        </div>
       </div>
     </section>
 
@@ -1527,7 +1885,9 @@ function renderAdminView() {
       </table>
     </div>
 
-    <div class="card">
+    ${renderFeedbackInbox(s)}
+
+    <div class="card" style="margin-top:24px;">
       <h2 class="card-title">${escapeHtml(s.admin.addTitle)}</h2>
       <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;">
         ${escapeHtml(isLiveFirebaseConfigured() ? s.admin.addDescLive : s.admin.addDescDemo)}
@@ -1567,8 +1927,6 @@ function renderAdminView() {
         <button type="submit" class="btn btn-primary">${escapeHtml(s.admin.createProfileBtn)}</button>
       </form>
     </div>
-
-    ${renderFeedbackInbox(s)}
   `;
 }
 
@@ -1595,17 +1953,18 @@ function renderFeedbackInbox(s) {
   });
 
   return `
-    <div class="card" style="margin-top:24px;">
+    <div class="card" id="admin-feedback-inbox" style="margin-bottom:24px;">
       <div class="feedback-inbox-head">
         <div>
           <h2 class="card-title" style="margin-bottom:4px;">${escapeHtml(s.feedback.inboxTitle)}</h2>
           <p style="font-size:0.86rem;color:var(--ink-muted);margin:0;">${escapeHtml(s.feedback.inboxDesc)}</p>
         </div>
-        <div class="filter-bar" style="margin:0;">
+        <div class="filter-bar" style="margin:0;align-items:center;">
           <button type="button" class="filter-chip ${state.feedbackFilter === "all" ? "active" : ""}" data-fb-filter="all">${escapeHtml(s.feedback.filterAll)} (${items.length})</button>
           <button type="button" class="filter-chip ${state.feedbackFilter === "new" ? "active" : ""}" data-fb-filter="new">${escapeHtml(s.feedback.filterNew)} (${newCount})</button>
           <button type="button" class="filter-chip ${state.feedbackFilter === "reviewed" ? "active" : ""}" data-fb-filter="reviewed">${escapeHtml(s.feedback.filterReviewed)} (${reviewedCount})</button>
           <button type="button" class="filter-chip ${state.feedbackFilter === "resolved" ? "active" : ""}" data-fb-filter="resolved">${escapeHtml(s.feedback.filterResolved)} (${resolvedCount})</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="refresh-feedback-btn">${escapeHtml(s.feedback.refreshBtn)}</button>
         </div>
       </div>
       ${
@@ -1925,9 +2284,31 @@ function render() {
 
   document.querySelectorAll(".roadmap-checkbox").forEach((cb) => {
     cb.addEventListener("change", (e) => {
-      toggleDayCheck(e.target.dataset.dayKey, e.target.checked);
+      toggleDayCheck(e.target.dataset.dayKey, e.target.checked, e.target);
     });
   });
+
+  const jumpFeedbackBtn = document.getElementById("jump-feedback-btn");
+  if (jumpFeedbackBtn) {
+    jumpFeedbackBtn.addEventListener("click", () => {
+      const box = document.getElementById("admin-feedback-inbox");
+      if (box) box.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
+  const refreshFeedbackBtn = document.getElementById("refresh-feedback-btn");
+  if (refreshFeedbackBtn) {
+    refreshFeedbackBtn.addEventListener("click", async () => {
+      try {
+        state.feedbackItems = await portalService.listFeedback();
+        render();
+      } catch (err) {
+        showToast(err.message || s.feedback.toastFailed);
+      }
+    });
+  }
+
+  setupInPageToc();
 
   const completeBtn = document.getElementById("complete-btn");
   if (completeBtn) {
@@ -2100,12 +2481,78 @@ async function boot() {
     state.route = getRoute();
     window.addEventListener("hashchange", () => {
       state.route = getRoute();
+      saveLastLessonRoute(state.route);
       render();
       window.scrollTo({ top: 0, behavior: "instant" });
+      if (state.route === "#admin") refreshAdminFeedbackInBackground();
     });
     render();
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
   } catch (err) {
     rootEl.innerHTML = `<div class="boot-screen"><div class="card"><h2>${escapeHtml(s.boot.errorTitle)}</h2><p>${escapeHtml(err.message)}</p></div></div>`;
+  }
+}
+
+function setupInPageToc() {
+  if (activeTocObserver) {
+    activeTocObserver.disconnect();
+    activeTocObserver = null;
+  }
+  const body = document.getElementById("lesson-body");
+  const rail = document.getElementById("toc-rail");
+  const mobile = document.getElementById("toc-mobile");
+  if (!body || !rail || !mobile) return;
+
+  const headings = Array.from(body.querySelectorAll("h2, h3"));
+  if (headings.length < 2) {
+    rail.hidden = true;
+    mobile.hidden = true;
+    return;
+  }
+
+  const s = S();
+  headings.forEach((h, idx) => {
+    if (!h.id) h.id = `sec-${idx}`;
+  });
+
+  const linksHtml = headings
+    .map((h) => {
+      const subClass = h.tagName === "H3" ? " sub" : "";
+      return `<a href="#${escapeHtml(h.id)}" class="toc-link${subClass}" data-toc-target="${escapeHtml(h.id)}">${escapeHtml(h.textContent.trim())}</a>`;
+    })
+    .join("");
+
+  rail.innerHTML = `<div class="toc-rail-title">${escapeHtml(s.home.toc.heading)}</div><nav class="toc-list">${linksHtml}</nav>`;
+  rail.hidden = false;
+
+  mobile.innerHTML = `<summary>${escapeHtml(formatStr(s.home.toc.mobileSummary, { count: headings.length }))}</summary><nav class="toc-list">${linksHtml}</nav>`;
+  mobile.hidden = false;
+
+  const allLinks = Array.from(document.querySelectorAll("[data-toc-target]"));
+  allLinks.forEach((link) => {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      const target = document.getElementById(link.dataset.tocTarget);
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (mobile.open) mobile.open = false;
+    });
+  });
+
+  if ("IntersectionObserver" in window) {
+    activeTocObserver = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            const id = entry.target.id;
+            allLinks.forEach((l) => l.classList.toggle("active", l.dataset.tocTarget === id));
+          }
+        }
+      },
+      { rootMargin: "-90px 0px -65% 0px", threshold: 0 }
+    );
+    headings.forEach((h) => activeTocObserver.observe(h));
   }
 }
 

@@ -1,0 +1,9 @@
+{
+  "name": "Icon Legacy Knowledge Hub",
+  "short_name": "Icon Legacy",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#090d16"
+}

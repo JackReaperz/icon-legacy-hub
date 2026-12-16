@@ -111,6 +111,19 @@ export const UI_STRINGS = {
       kpiNotTaken: "Not taken",
       kpiPassed: "✅ Passed (80%+ required)",
       kpiTakeQuiz: "Take the 8-question quiz →",
+      continueLearning: {
+        eyebrow: "Continue Learning",
+        resumeSub: "Pick up where you left off",
+        nextSub: "Recommended next step in your pathway",
+        resumeBtn: "Resume Lesson ->",
+        allDoneTitle: "Core pathway complete",
+        allDoneSub: "Revisit Product Academy or retake the Evolusi Knowledge Check anytime.",
+        minRead: "~{min} min read"
+      },
+      toc: {
+        heading: "On This Page",
+        mobileSummary: "Jump to section ({count})"
+      },
       modulesHeadingMain: "Live Knowledge Hub",
       modulesHeadingAccent: "Modules",
       modulesSubheading: "Approved ✅ Live Curriculum",
@@ -296,8 +309,10 @@ export const UI_STRINGS = {
       cancelBtn: "Cancel",
       closeAria: "Close feedback form",
       errShort: "Please write at least 3 characters.",
-      toastSent: "Feedback submitted. Thank you!",
+      toastSent: "Feedback saved to Manager Inbox. Thank you!",
       toastFailed: "Could not submit feedback.",
+      refreshBtn: "Refresh",
+      jumpToInbox: "View Feedback Inbox ({count} new)",
       inboxTitle: "Agent Feedback Inbox",
       inboxDesc: "Review agent questions, content gaps, and bug reports submitted across the hub.",
       filterAll: "All",
@@ -437,6 +452,19 @@ export const UI_STRINGS = {
       kpiNotTaken: "Belum diambil",
       kpiPassed: "✅ Lulus (Perlu 80%+)",
       kpiTakeQuiz: "Jawab kuiz 8 soalan →",
+      continueLearning: {
+        eyebrow: "Teruskan Pembelajaran",
+        resumeSub: "Sambung dari tempat terakhir anda",
+        nextSub: "Langkah seterusnya dalam laluan anda",
+        resumeBtn: "Sambung Pelajaran ->",
+        allDoneTitle: "Laluan teras selesai",
+        allDoneSub: "Ulang kaji Akademi Produk atau ambil semula Ujian Evolusi bila-bila masa.",
+        minRead: "~{min} min bacaan"
+      },
+      toc: {
+        heading: "Di Halaman Ini",
+        mobileSummary: "Lompat ke bahagian ({count})"
+      },
       modulesHeadingMain: "Modul",
       modulesHeadingAccent: "Knowledge Hub",
       modulesSubheading: "Diluluskan ✅ Kurikulum Aktif",
@@ -622,8 +650,10 @@ export const UI_STRINGS = {
       cancelBtn: "Batal",
       closeAria: "Tutup borang maklum balas",
       errShort: "Sila tulis sekurang-kurangnya 3 aksara.",
-      toastSent: "Maklum balas dihantar. Terima kasih!",
+      toastSent: "Maklum balas disimpan ke Peti Masuk Pengurus. Terima kasih!",
       toastFailed: "Gagal menghantar maklum balas.",
+      refreshBtn: "Muat Semula",
+      jumpToInbox: "Lihat Peti Masuk ({count} baharu)",
       inboxTitle: "Peti Masuk Maklum Balas Ejen",
       inboxDesc: "Semak soalan ejen, kekurangan kandungan, dan laporan ralat dari seluruh hab.",
       filterAll: "Semua",
