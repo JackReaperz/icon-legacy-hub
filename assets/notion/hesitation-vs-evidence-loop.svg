@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" width="1440" height="720">
+  <defs>
+    <linearGradient id="bgMain" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#091311"/>
+      <stop offset="100%" stop-color="#0D1916"/>
+    </linearGradient>
+    <linearGradient id="leftPanel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171416"/>
+      <stop offset="100%" stop-color="#110F11"/>
+    </linearGradient>
+    <linearGradient id="rightPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C352A"/>
+      <stop offset="100%" stop-color="#08241C"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D6B46C"/>
+      <stop offset="100%" stop-color="#EBD08E"/>
+    </linearGradient>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D96B6B"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E5C478"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="1440" height="720" rx="24" fill="url(#bgMain)"/>
+  <rect x="1.5" y="1.5" width="1437" height="717" rx="23" fill="none" stroke="#C9A45C" stroke-opacity="0.28" stroke-width="2"/>
+
+  <!-- Header -->
+  <text x="56" y="54" fill="#D6B46C" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" letter-spacing="2.8">ICON LEGACY · THE MINDSET SHIFT</text>
+  <text x="56" y="96" fill="#F8F6F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="33" font-weight="800">Why Waiting to Feel "Ready" Never Works</text>
+  <text x="56" y="126" fill="#A5B5AE" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400">Confidence does not show up before you act. It shows up right after you take one imperfect step.</text>
+
+  <!-- LEFT PANEL: THE HESITATION TRAP -->
+  <rect x="48" y="154" width="616" height="518" rx="18" fill="url(#leftPanel)" stroke="#C84B4B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="72" y="176" width="198" height="30" rx="15" fill="#3B181B" stroke="#C84B4B" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="171" y="196" text-anchor="middle" fill="#F6A5A5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="800" letter-spacing="1.4">THE HESITATION TRAP</text>
+  <text x="640" y="196" text-anchor="end" fill="#A87B7B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2">FEELS SAFE · STAYS STUCK</text>
+
+  <!-- Left Step 1 -->
+  <rect x="72" y="224" width="490" height="72" rx="12" fill="#1F191C" stroke="#C84B4B" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="102" cy="260" r="14" fill="#3B181B"/>
+  <text x="102" y="265" text-anchor="middle" fill="#F6A5A5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800">1</text>
+  <text x="128" y="253" fill="#F5ECEC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">Feel Nervous Before Sending</text>
+  <text x="128" y="276" fill="#B69E9E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">"What if they leave me on blue ticks or judge me?"</text>
+
+  <line x1="317" y1="298" x2="317" y2="316" stroke="#D96B6B" stroke-width="2" marker-end="url(#arrowRed)"/>
+
+  <!-- Left Step 2 -->
+  <rect x="72" y="320" width="490" height="72" rx="12" fill="#1F191C" stroke="#C84B4B" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="102" cy="356" r="14" fill="#3B181B"/>
+  <text x="102" y="361" text-anchor="middle" fill="#F6A5A5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800">2</text>
+  <text x="128" y="349" fill="#F5ECEC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">Close WhatsApp &amp; "Prepare More"</text>
+  <text x="128" y="372" fill="#B69E9E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">Watch another training video to feel busy without risking rejection.</text>
+
+  <line x1="317" y1="394" x2="317" y2="412" stroke="#D96B6B" stroke-width="2" marker-end="url(#arrowRed)"/>
+
+  <!-- Left Step 3 -->
+  <rect x="72" y="416" width="490" height="72" rx="12" fill="#1F191C" stroke="#C84B4B" stroke-opacity="0.28" stroke-width="1"/>
+  <circle cx="102" cy="452" r="14" fill="#3B181B"/>
+  <text x="102" y="457" text-anchor="middle" fill="#F6A5A5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800">3</text>
+  <text x="128" y="445" fill="#F5ECEC" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">Night Falls: 0 Messages Sent</text>
+  <text x="128" y="468" fill="#B69E9E" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">You know more theory, yet that quiet guilt sits in your chest.</text>
+
+  <line x1="317" y1="490" x2="317" y2="508" stroke="#D96B6B" stroke-width="2" marker-end="url(#arrowRed)"/>
+
+  <!-- Left Step 4 -->
+  <rect x="72" y="512" width="490" height="72" rx="12" fill="#261719" stroke="#C84B4B" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="102" cy="548" r="14" fill="#4D1E22"/>
+  <text x="102" y="553" text-anchor="middle" fill="#F6A5A5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800">4</text>
+  <text x="128" y="541" fill="#FAD4D4" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">Fear Gets Louder Tomorrow</text>
+  <text x="128" y="564" fill="#C99B9B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">Because you have zero proof you can survive an actual conversation.</text>
+
+  <!-- Left Return Loop Arrow -->
+  <path d="M 566 548 L 614 548 Q 628 548 628 534 L 628 274 Q 628 260 614 260 L 570 260" fill="none" stroke="#D96B6B" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrowRed)"/>
+  <rect x="598" y="384" width="54" height="24" rx="12" fill="#3B181B"/>
+  <text x="625" y="400" text-anchor="middle" fill="#F6A5A5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" font-weight="800" letter-spacing="0.8">STUCK</text>
+
+  <!-- Left Bottom Result -->
+  <rect x="72" y="608" width="568" height="42" rx="10" fill="#321417" stroke="#C84B4B" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="356" y="634" text-anchor="middle" fill="#F6A5A5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1.2">RESULT: MORE KNOWLEDGE. SAME FEAR.</text>
+
+  <!-- CENTER BRIDGE -->
+  <circle cx="720" cy="404" r="36" fill="#132922" stroke="url(#goldGrad)" stroke-width="2.5"/>
+  <text x="720" y="399" text-anchor="middle" fill="#F0D58C" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" font-weight="800" letter-spacing="1">SHIFT</text>
+  <text x="720" y="419" text-anchor="middle" fill="#F0D58C" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="800">→</text>
+
+  <!-- RIGHT PANEL: THE EVIDENCE LOOP -->
+  <rect x="776" y="154" width="616" height="518" rx="18" fill="url(#rightPanel)" stroke="#D6B46C" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="800" y="176" width="184" height="30" rx="15" fill="#14493A" stroke="#D6B46C" stroke-opacity="0.7" stroke-width="1"/>
+  <text x="892" y="196" text-anchor="middle" fill="#F3DC9B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="800" letter-spacing="1.4">THE EVIDENCE LOOP</text>
+  <text x="1368" y="196" text-anchor="end" fill="#B5D1C5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2">FEELS AWKWARD · BUILDS SKILL</text>
+
+  <!-- Right Step 1 -->
+  <rect x="800" y="224" width="490" height="72" rx="12" fill="#0E3E31" stroke="#D6B46C" stroke-opacity="0.32" stroke-width="1"/>
+  <circle cx="830" cy="260" r="14" fill="#D6B46C"/>
+  <text x="830" y="265" text-anchor="middle" fill="#082119" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800">1</text>
+  <text x="856" y="253" fill="#F8F6F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">Send 1 Imperfect Message Anyway</text>
+  <text x="856" y="276" fill="#BDD4CA" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">Stomach tight? Good. Hit send before overthinking takes over.</text>
+
+  <line x1="1045" y1="298" x2="1045" y2="316" stroke="#E5C478" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <!-- Right Step 2 -->
+  <rect x="800" y="320" width="490" height="72" rx="12" fill="#0E3E31" stroke="#D6B46C" stroke-opacity="0.32" stroke-width="1"/>
+  <circle cx="830" cy="356" r="14" fill="#D6B46C"/>
+  <text x="830" y="361" text-anchor="middle" fill="#082119" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800">2</text>
+  <text x="856" y="349" fill="#F8F6F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">Get Real Facts (Not Imaginary Movies)</text>
+  <text x="856" y="372" fill="#BDD4CA" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">A warm reply, a question, or silence. Now you have real feedback.</text>
+
+  <line x1="1045" y1="394" x2="1045" y2="412" stroke="#E5C478" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <!-- Right Step 3 -->
+  <rect x="800" y="416" width="490" height="72" rx="12" fill="#0E3E31" stroke="#D6B46C" stroke-opacity="0.32" stroke-width="1"/>
+  <circle cx="830" cy="452" r="14" fill="#D6B46C"/>
+  <text x="830" y="457" text-anchor="middle" fill="#082119" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800">3</text>
+  <text x="856" y="445" fill="#F8F6F0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">Tweak 1 Small Thing With Your Leader</text>
+  <text x="856" y="468" fill="#BDD4CA" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">Ask a sharp question, fix one line, and sharpen your skill.</text>
+
+  <line x1="1045" y1="490" x2="1045" y2="508" stroke="#E5C478" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+  <!-- Right Step 4 -->
+  <rect x="800" y="512" width="490" height="72" rx="12" fill="#134C3C" stroke="#E5C478" stroke-opacity="0.65" stroke-width="1.2"/>
+  <circle cx="830" cy="548" r="14" fill="#F0D58C"/>
+  <text x="830" y="553" text-anchor="middle" fill="#082119" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="800">4</text>
+  <text x="856" y="541" fill="#FFF7DF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">Quiet Pride: "I Can Actually Do This"</text>
+  <text x="856" y="564" fill="#CBE2D7" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5">Your brain now has living proof. The next message gets easier.</text>
+
+  <!-- Right Return Loop Arrow -->
+  <path d="M 1294 548 L 1342 548 Q 1356 548 1356 534 L 1356 274 Q 1356 260 1342 260 L 1298 260" fill="none" stroke="#E5C478" stroke-width="2" marker-end="url(#arrowGold)"/>
+  <rect x="1328" y="384" width="52" height="24" rx="12" fill="#D6B46C"/>
+  <text x="1354" y="400" text-anchor="middle" fill="#082119" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" font-weight="800" letter-spacing="0.8">GROW</text>
+
+  <!-- Right Bottom Result -->
+  <rect x="800" y="608" width="568" height="42" rx="10" fill="url(#goldGrad)"/>
+  <text x="1084" y="634" text-anchor="middle" fill="#082119" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1.2">RESULT: REAL EVIDENCE. REAL CONFIDENCE.</text>
+</svg>

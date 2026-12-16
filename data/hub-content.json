@@ -7,6 +7,7 @@
     "source": "notion-live-seed"
   },
   "home": {
+    "roadmapImage": "./assets/notion/first-7-days-emerald-home.svg",
     "managerWelcome": {
       "label": "FROM THE DESK OF UNIT MANAGER MUSHIR",
       "headline": "Welcome to the Icon Legacy Knowledge Hub.",
@@ -261,6 +262,11 @@
           ]
         },
         {
+          "type": "image",
+          "src": "./assets/notion/hesitation-vs-evidence-loop.svg",
+          "alt": "Hesitation Loop vs Evidence Loop"
+        },
+        {
           "type": "callout",
           "icon": "🌱",
           "color": "blue",
@@ -302,6 +308,11 @@
         },
         { "type": "heading", "level": 2, "text": "🏁 6. Look at who you will be by Sunday night" },
         { "type": "paragraph", "text": "By Sunday night, you can walk up to Mushir or your leader and say: *\"Here is my list, here is where people replied, and here is the exact part where I got stuck. Help me fix this.\"* That is how real producers are built — one honest, imperfect week at a time." },
+        {
+          "type": "image",
+          "src": "./assets/notion/first-7-days-emerald-mindset.svg",
+          "alt": "Your First 7 Days at Icon Legacy"
+        },
         {
           "type": "toggle",
           "title": "Sources and further reading",
@@ -877,6 +888,7 @@
       "slug": "igreat-evo-evolusi",
       "name": "i-Great Evo (Evolusi)",
       "segment": "Medical",
+      "image": "./assets/notion/product-evo.png",
       "summary": "High-limit medical protection (RM1.5M / RM2M OAL) built around The Great Journey guided clinic & hospital pathway, with yearly deductible.",
       "youtubeId": "R27Xb7LLb88",
       "downloads": [
@@ -1021,6 +1033,7 @@
       "slug": "igreat-evo-medishield",
       "name": "i-Great Evo (MediShield)",
       "segment": "Medical",
+      "image": "./assets/notion/product-evo.png",
       "summary": "Core flexible medical card (2026 Plan 150: RM150 R&B, RM100k OML + 20% co-takaful beyond OML) without a mandatory care pathway.",
       "youtubeId": "",
       "downloads": [
@@ -1101,6 +1114,7 @@
       "slug": "igreat-evo-signature",
       "name": "i-Great Evo (i-Medi Signature)",
       "segment": "Medical",
+      "image": "./assets/notion/product-evo.png",
       "summary": "High-limit medical protection (RM2M / RM3M OAL, RM250/RM400 R&B) with full hospital freedom and TGJ deductible discounts.",
       "youtubeId": "",
       "downloads": [],
@@ -1148,6 +1162,7 @@
       "slug": "igreat-nova",
       "name": "i-Great Nova",
       "segment": "Hibah",
+      "image": "./assets/notion/product-nova.png",
       "summary": "Core Hibah & family protection plan (from RM250,000 Basic Sum Covered) with optional growing protection booster and Hajj/Umrah benefit.",
       "youtubeId": "EKhFIm6vl7U",
       "downloads": [
@@ -1226,6 +1241,7 @@
       "slug": "igreat-chinta",
       "name": "i-Great Chinta",
       "segment": "Hibah",
+      "image": "./assets/notion/product-chinta.png",
       "summary": "High-protection Hibah plan for large family & debt coverage, featuring RM5,000 compassionate benefit and 5%/8% 5-year Loyalty Benefit.",
       "youtubeId": "gLYprduNuWA",
       "downloads": [
@@ -1288,6 +1304,7 @@
       "slug": "igreat-mega-plus",
       "name": "i-Great Mega Plus",
       "segment": "Hibah",
+      "image": "./assets/notion/product-mega-plus.png",
       "summary": "Investment-linked Takaful combining immediate Death/TPD protection (up to 300% accidental death) with Shariah-compliant PUA fund growth.",
       "youtubeId": "",
       "downloads": [
@@ -1332,6 +1349,7 @@
       "slug": "igreat-majestik",
       "name": "i-Great Majestik",
       "segment": "Savings",
+      "image": "./assets/notion/product-majestik.png",
       "summary": "Traditional Savings Hybrid Takaful (GIO) with yearly Investment Boosters, Early Enhancer Bonus, and up to 400% Maturity Booster.",
       "youtubeId": "AeOHtwp8PYs",
       "downloads": [
@@ -1377,6 +1395,7 @@
       "slug": "igreat-yaqeen",
       "name": "i-Great Yaqeen",
       "segment": "Critical Illness",
+      "image": "./assets/notion/product-yaqeen.png",
       "summary": "Dedicated Critical Illness lump-sum cash protection (50 Adult CIs + 11 Child CIs) plus RM10,000 ICU Essential Care Benefit up to age 80.",
       "youtubeId": "YmCwmB5exLg",
       "downloads": [
@@ -1438,6 +1457,7 @@
       "notionId": "9b858ebd-2891-8399-93a7-81849c0f9536",
       "slug": "circle-of-life",
       "name": "Circle Of Life",
+      "image": "./assets/notion/concept-circle-of-life.png",
       "bestFor": "Universal Concept",
       "keyQuestion": "How many years do we actually have to earn?",
       "category": "Start Here",
@@ -1469,6 +1489,7 @@
       "notionId": "3c058ebd-2891-8062-94e6-cf95e3455d80",
       "slug": "medical-protection",
       "name": "Medical Protection",
+      "image": "./assets/notion/concept-medical-protection.png",
       "bestFor": "Medical / Savings Protection",
       "keyQuestion": "If a large medical bill happened tomorrow, which pool of money would pay for it?",
       "category": "Start Here",
@@ -1499,6 +1520,7 @@
       "notionId": "3c058ebd-2891-8084-aa99-e1be4c2a347a",
       "slug": "emergency-fund-vs-insurance",
       "name": "Emergency Fund Vs Insurance",
+      "image": "./assets/notion/concept-emergency-fund.png",
       "bestFor": "Savings / Protection",
       "keyQuestion": "Which risks should your savings handle, and which risks could overwhelm your savings?",
       "category": "Start Here",
@@ -1530,6 +1552,7 @@
       "notionId": "3c058ebd-2891-80bc-b484-c30f0d5f57b5",
       "slug": "fathers-concept",
       "name": "Father's Concept",
+      "image": "./assets/notion/concept-fathers-concept.png",
       "bestFor": "Breadwinners / Families",
       "keyQuestion": "If your income stopped, who would take over its job?",
       "category": "Family & Income",
@@ -1544,6 +1567,7 @@
       "notionId": "3c058ebd-2891-8096-b131-f23f0a83b31b",
       "slug": "debt-cancellation",
       "name": "Debt Cancellation",
+      "image": "./assets/notion/concept-debt-cancellation.png",
       "bestFor": "Families / Debt",
       "keyQuestion": "If your income disappeared, what would happen to the debts that remain?",
       "category": "Family & Income",
@@ -1558,6 +1582,7 @@
       "notionId": "afd58ebd-2891-8258-8835-8119a1d643a1",
       "slug": "life-four-needs",
       "name": "L.I.F.E - Four Needs",
+      "image": "./assets/notion/concept-life-four-needs.png",
       "bestFor": "Universal / Needs Overview",
       "keyQuestion": "Which part of your financial L.I.F.E. feels least prepared right now?",
       "category": "Family & Income",
@@ -1572,6 +1597,7 @@
       "notionId": "56e58ebd-2891-834b-b05e-810ca9aa9166",
       "slug": "roots-and-trees",
       "name": "Roots & Trees",
+      "image": "./assets/notion/concept-roots-and-trees.png",
       "bestFor": "Retirement / Beginner",
       "keyQuestion": "When you retire, what will support the lifestyle you want every month?",
       "category": "Retirement",
@@ -1586,6 +1612,7 @@
       "notionId": "3c058ebd-2891-80ac-9492-f485cd87535a",
       "slug": "technical-retirement",
       "name": "Technical Retirement Concept",
+      "image": "./assets/notion/concept-technical-retirement.png",
       "bestFor": "Analytical / Retirement",
       "keyQuestion": "How much monthly income will your retirement lifestyle actually require?",
       "category": "Retirement",
@@ -1600,6 +1627,7 @@
       "notionId": "3c058ebd-2891-80f5-b4ef-d6eac5e555e2",
       "slug": "education-funding",
       "name": "Education Funding",
+      "image": "./assets/notion/concept-education-funding.png",
       "bestFor": "Parents / Education",
       "keyQuestion": "Would you rather prepare for education gradually, or depend on finding the money later?",
       "category": "Education",
@@ -1614,6 +1642,7 @@
       "notionId": "e0258ebd-2891-8343-a394-81ec52a126c6",
       "slug": "flow-of-water",
       "name": "Flow of Water",
+      "image": "./assets/notion/concept-flow-of-water.png",
       "bestFor": "Legacy / High Net Worth",
       "keyQuestion": "Can your wealth reach the right people at the right time?",
       "category": "Advanced / Wealth",

@@ -1,11 +1,33 @@
 import { APP_META } from "./config.js";
 import { portalService, isLiveFirebaseConfigured } from "./firebase-service.js";
 import { QUIZZES } from "./quiz-data.js";
-import { escapeHtml, formatInline, renderBlocks, extractYouTubeId } from "./notion-renderer.js";
+import { escapeHtml, formatInline, renderBlocks } from "./notion-renderer.js";
+
+const THEME_KEY = "il_hub_theme";
+const MODULE_TINTS = ["tint-sage", "tint-sand", "tint-sky", "tint-lavender", "tint-peach"];
+
+function getSavedTheme() {
+  try {
+    const saved = localStorage.getItem(THEME_KEY);
+    return saved === "dark" ? "dark" : "light";
+  } catch {
+    return "light";
+  }
+}
+
+function applyTheme(theme) {
+  const next = theme === "dark" ? "dark" : "light";
+  document.documentElement.setAttribute("data-theme", next);
+  try {
+    localStorage.setItem(THEME_KEY, next);
+  } catch {}
+  state.theme = next;
+}
 
 const state = {
   user: null,
   hub: null,
+  theme: getSavedTheme(),
   route: "#home",
   searchQuery: "",
   productSegment: "All",
@@ -13,11 +35,12 @@ const state = {
   sidebarOpen: false,
   allUsers: [],
   adminFilter: "all",
-  quizSession: null, // { quizId, answers: {}, submitted: false }
+  quizSession: null,
   loginError: ""
 };
 
 const rootEl = document.getElementById("app");
+const lightboxRoot = document.getElementById("lightbox-root");
 const toastRoot = document.getElementById("toast-root");
 
 function showToast(msg) {
@@ -28,9 +51,60 @@ function showToast(msg) {
   setTimeout(() => el.remove(), 2600);
 }
 
+function openLightbox(src, alt = "Visual") {
+  if (!lightboxRoot || !src) return;
+  lightboxRoot.innerHTML = `
+    <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true">
+      <img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" />
+      <div class="lightbox-bar">
+        <span>${escapeHtml(alt)}</span>
+        <button type="button" class="btn btn-secondary btn-sm" id="lightbox-close">Close (Esc)</button>
+      </div>
+    </div>
+  `;
+  const overlay = document.getElementById("lightbox-overlay");
+  const closeBtn = document.getElementById("lightbox-close");
+  const close = () => {
+    lightboxRoot.innerHTML = "";
+  };
+  overlay.addEventListener("click", (e) => {
+    if (e.target === overlay || e.target === closeBtn) close();
+  });
+}
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && lightboxRoot && lightboxRoot.innerHTML) {
+    lightboxRoot.innerHTML = "";
+  }
+});
+
+function renderThemeToggleButton() {
+  const isDark = state.theme === "dark";
+  return `
+    <button
+      type="button"
+      class="theme-toggle"
+      id="theme-toggle-btn"
+      aria-label="Switch to ${isDark ? "light" : "dark"} mode"
+      title="Switch appearance"
+    >
+      <span aria-hidden="true">${isDark ? "☀️" : "🌙"}</span>
+      <span>${isDark ? "Light" : "Dark"}</span>
+    </button>
+  `;
+}
+
+function wireThemeToggle() {
+  const btn = document.getElementById("theme-toggle-btn");
+  if (!btn) return;
+  btn.addEventListener("click", () => {
+    applyTheme(state.theme === "dark" ? "light" : "dark");
+    render();
+  });
+}
+
 function getRoute() {
-  const hash = window.location.hash || "#home";
-  return hash;
+  return window.location.hash || "#home";
 }
 
 function navigate(route) {
@@ -115,10 +189,7 @@ function buildSearchResults(query) {
   const results = [];
 
   for (const mod of state.hub.modules || []) {
-    if (
-      mod.title.toLowerCase().includes(q) ||
-      mod.summary.toLowerCase().includes(q)
-    ) {
+    if (mod.title.toLowerCase().includes(q) || mod.summary.toLowerCase().includes(q)) {
       results.push({
         icon: mod.icon || "📘",
         title: mod.title,
@@ -180,11 +251,15 @@ function renderLogin() {
 
   rootEl.innerHTML = `
     <div class="login-shell">
+      <div class="login-topbar">
+        ${renderThemeToggleButton()}
+      </div>
+
       <div class="login-card">
         <div class="login-header">
           <div class="brand-emblem">IL</div>
           <div>
-            <h1>Icon Legacy Knowledge Hub</h1>
+            <h1>Icon Legacy <span class="serif-accent">Knowledge Hub</span></h1>
             <p>Great Eastern Takaful • Agent Wiki &amp; LMS Portal</p>
           </div>
         </div>
@@ -197,7 +272,7 @@ function renderLogin() {
                </div>`
             : `<div class="mode-banner demo">
                  <span>✨</span>
-                 <div><strong>Local Demo Mode Active</strong><br>Firebase isn't connected yet. Test the full portal using a sample profile below — progress saves in your browser.</div>
+                 <div><strong>Local Demo Mode Active</strong><br>Firebase isn't connected yet. Test the full portal using a sample profile below.</div>
                </div>`
         }
 
@@ -210,7 +285,7 @@ function renderLogin() {
             <label for="login-password">Password</label>
             <input id="login-password" class="input" type="password" placeholder="Enter your password" ${isLive ? "required" : ""} />
           </div>
-          <button type="submit" class="btn btn-primary btn-block">Sign In to Knowledge Hub</button>
+          <button type="submit" class="btn btn-primary btn-block">Sign In to Knowledge Hub →</button>
         </form>
 
         ${state.loginError ? `<div class="login-error">${escapeHtml(state.loginError)}</div>` : ""}
@@ -246,6 +321,8 @@ function renderLogin() {
       </div>
     </div>
   `;
+
+  wireThemeToggle();
 
   document.getElementById("login-form").addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -320,7 +397,10 @@ function renderSidebar() {
         <div class="nav-section-label">Live Modules (5)</div>
         ${modules
           .map((m) => {
-            const active = r === `#module/${m.slug}` || (m.slug === "product-academy" && r.startsWith("#product/")) || (m.slug === "concept-selling" && r.startsWith("#concept/"));
+            const active =
+              r === `#module/${m.slug}` ||
+              (m.slug === "product-academy" && r.startsWith("#product/")) ||
+              (m.slug === "concept-selling" && r.startsWith("#concept/"));
             const done = isCompleted(`module:${m.slug}`);
             return `
               <button class="nav-item ${active ? "active" : ""}" data-route="#module/${escapeHtml(m.slug)}">
@@ -380,11 +460,9 @@ function renderTopbar() {
         </div>
       </div>
       <div class="topbar-right">
+        ${renderThemeToggleButton()}
         <span class="pill ${isLive ? "pill-emerald" : "pill-amber"} hide-mobile">
-          ${isLive ? "● Live Sync" : "● Demo Mode"}
-        </span>
-        <span class="pill pill-gray hide-mobile">
-          Synced: Notion Live
+          ${isLive ? "● Live" : "● Demo"}
         </span>
       </div>
     </header>
@@ -426,8 +504,8 @@ function renderHomeView() {
     <section class="page-hero">
       <div class="page-hero-top">
         <div>
-          <div class="breadcrumb"><span>⭐ Icon Legacy : Knowledge Hub</span></div>
-          <h1 class="page-title">Welcome back, ${escapeHtml(state.user.displayName.split(" ")[0])} 🚀</h1>
+          <div class="breadcrumb"><span>⭐ Icon Legacy • Knowledge Hub</span></div>
+          <h1 class="page-title">Welcome back, <span class="serif-accent">${escapeHtml(state.user.displayName.split(" ")[0])}</span></h1>
           <p class="page-subtitle">${formatInline(h.introText)}</p>
         </div>
         <button class="btn btn-primary" data-route="#module/sales-mindset">Start Here: Sales &amp; Mindset →</button>
@@ -437,7 +515,7 @@ function renderHomeView() {
     <div class="stats-grid">
       <div class="stat-card">
         <div class="stat-label">First 7 Days Roadmap</div>
-        <div class="stat-value">${f7.checked} / ${f7.total} days</div>
+        <div class="stat-value">${f7.checked} / ${f7.total} <span class="serif-accent" style="font-size:1.3rem;">days</span></div>
         <div class="progress-track"><div class="progress-fill" style="width:${f7Pct}%"></div></div>
       </div>
       <div class="stat-card">
@@ -448,13 +526,13 @@ function renderHomeView() {
       <div class="stat-card">
         <div class="stat-label">Evolusi Knowledge Check</div>
         <div class="stat-value">${evolusiScore ? `${evolusiScore.bestScore}%` : "Not taken"}</div>
-        <div style="font-size:0.8rem;color:var(--ink-subtle);">
+        <div style="font-size:0.82rem;color:var(--ink-subtle);">
           ${evolusiScore?.passed ? "✅ Passed (80%+ required)" : `<a href="#quizzes">Take the 8-question quiz →</a>`}
         </div>
       </div>
     </div>
 
-    <div class="notion-callout gray" style="margin-bottom:20px;">
+    <div class="notion-callout gray">
       <span class="callout-icon">⭐</span>
       <div class="callout-content">
         <strong>${escapeHtml(h.managerWelcome.label)}</strong>
@@ -464,35 +542,64 @@ function renderHomeView() {
       </div>
     </div>
 
-    <h2 style="margin-bottom:12px;">Live Knowledge Hub Modules</h2>
-    <div class="module-cards">
-      ${(state.hub.modules || [])
-        .map((m) => {
-          const done = isCompleted(`module:${m.slug}`);
-          return `
-            <button type="button" class="module-card" data-route="#module/${escapeHtml(m.slug)}">
-              <div>
-                <div class="module-card-head">
-                  <span class="module-icon">${escapeHtml(m.icon)}</span>
-                  <span class="pill ${done ? "pill-emerald" : "pill-gray"}">${done ? "✓ Completed" : m.status}</span>
+    <div class="section-block">
+      <div class="section-header">
+        <h2>Live Knowledge Hub <span class="serif-accent">Modules</span></h2>
+        <p>Only approved ✅ Live lessons appear here</p>
+      </div>
+      <div class="module-cards">
+        ${(state.hub.modules || [])
+          .map((m, idx) => {
+            const done = isCompleted(`module:${m.slug}`);
+            const tint = MODULE_TINTS[idx % MODULE_TINTS.length];
+            return `
+              <button type="button" class="module-card ${tint}" data-route="#module/${escapeHtml(m.slug)}">
+                <div>
+                  <div class="module-card-head">
+                    <span class="module-icon">${escapeHtml(m.icon)}</span>
+                    <span class="pill ${done ? "pill-emerald" : "pill-gray"}">${done ? "✓ Completed" : m.status}</span>
+                  </div>
+                  <h3>${escapeHtml(m.title)}</h3>
+                  <p>${escapeHtml(m.summary)}</p>
                 </div>
-                <h3>${escapeHtml(m.title)}</h3>
-                <p>${escapeHtml(m.summary)}</p>
-              </div>
-              <div class="module-card-foot">
-                <span>${escapeHtml(m.track)}</span>
-                <span style="color:var(--emerald);font-weight:600;">Open →</span>
-              </div>
-            </button>
-          `;
-        })
-        .join("")}
+                <div class="module-card-foot">
+                  <span>${escapeHtml(m.track)}</span>
+                  <span style="color:var(--emerald);font-weight:700;">Open →</span>
+                </div>
+              </button>
+            `;
+          })
+          .join("")}
+      </div>
     </div>
 
-    <div class="grid-2">
+    ${
+      h.roadmapImage
+        ? `<div class="section-block">
+             <div class="section-header">
+               <h2>Your First 7 Days <span class="serif-accent">at a Glance</span></h2>
+               <p>Click the roadmap graphic to zoom full-screen</p>
+             </div>
+             <div class="hero-visual-frame">
+               <img
+                 src="${escapeHtml(h.roadmapImage)}"
+                 alt="Your First 7 Days at Icon Legacy"
+                 data-zoom-src="${escapeHtml(h.roadmapImage)}"
+                 data-zoom-alt="Your First 7 Days at Icon Legacy"
+               />
+               <div class="visual-caption">
+                 <span>🗺️ Icon Legacy Week 1 Visual Map</span>
+                 <span>Click image to enlarge</span>
+               </div>
+             </div>
+           </div>`
+        : ""
+    }
+
+    <div class="grid-2 section-block">
       <div class="card">
-        <h2 class="card-title">🗺️ Your First 7 Days Checklist</h2>
-        <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;">
+        <h2 class="card-title">✅ Your First 7 Days Checklist</h2>
+        <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;margin-bottom:16px;">
           Tick each day as you complete it — your progress saves automatically to your profile.
         </p>
         <div class="roadmap-list">
@@ -516,10 +623,10 @@ function renderHomeView() {
         </div>
       </div>
 
-      <div style="display:grid;gap:16px;align-content:start;">
+      <div style="display:grid;gap:20px;align-content:start;">
         <div class="card">
           <h2 class="card-title">🎥 Featured Training</h2>
-          <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;">${escapeHtml(h.featuredVideo.title)}</p>
+          <p style="font-size:0.86rem;color:var(--ink-muted);margin-top:0;margin-bottom:14px;">${escapeHtml(h.featuredVideo.title)}</p>
           <div class="video-frame">
             <iframe
               src="https://www.youtube.com/embed/${escapeHtml(h.featuredVideo.youtubeId)}"
@@ -562,7 +669,7 @@ function renderHomeView() {
       </div>
     </div>
 
-    <div class="card">
+    <div class="card section-block">
       <h2 class="card-title">🧰 Everyday Agent Tools</h2>
       <div class="downloads-grid">
         ${h.everydayTools
@@ -600,8 +707,11 @@ function renderModuleView(slug) {
       (p) => state.productSegment === "All" || p.segment === state.productSegment
     );
     extraSection = `
-      <div style="margin-top:20px;">
-        <h2 style="margin-bottom:10px;">Product Library (${filtered.length} Plans)</h2>
+      <div class="section-block">
+        <div class="section-header">
+          <h2>Product Library <span class="serif-accent">(${filtered.length} Plans)</span></h2>
+          <p>Tap any plan for benefits, scripts, slides &amp; PDS</p>
+        </div>
         <div class="filter-bar">
           ${segments
             .map(
@@ -614,18 +724,27 @@ function renderModuleView(slug) {
             .map((p) => {
               const pDone = isCompleted(`product:${p.slug}`);
               return `
-                <button type="button" class="module-card" data-route="#product/${escapeHtml(p.slug)}">
-                  <div>
-                    <div class="module-card-head">
-                      <span class="pill pill-blue">${escapeHtml(p.segment)}</span>
-                      <span class="pill ${pDone ? "pill-emerald" : "pill-gray"}">${pDone ? "✓ Done" : "Open"}</span>
+                <button type="button" class="module-card media-card" data-route="#product/${escapeHtml(p.slug)}">
+                  ${
+                    p.image
+                      ? `<div class="media-card-thumb">
+                           <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)} banner" loading="lazy" />
+                         </div>`
+                      : ""
+                  }
+                  <div class="media-card-body">
+                    <div>
+                      <div class="module-card-head">
+                        <span class="pill pill-blue">${escapeHtml(p.segment)}</span>
+                        <span class="pill ${pDone ? "pill-emerald" : "pill-gray"}">${pDone ? "✓ Done" : "Open"}</span>
+                      </div>
+                      <h3>${escapeHtml(p.name)}</h3>
+                      <p>${escapeHtml(p.summary)}</p>
                     </div>
-                    <h3>${escapeHtml(p.name)}</h3>
-                    <p>${escapeHtml(p.summary)}</p>
-                  </div>
-                  <div class="module-card-foot">
-                    <span>${p.youtubeId ? "🎥 Video + Guide" : "📄 Slides + Guide"}</span>
-                    <span style="color:var(--emerald);font-weight:600;">Read Plan →</span>
+                    <div class="module-card-foot">
+                      <span>${p.youtubeId ? "🎥 Video + Guide" : "📄 Slides + Guide"}</span>
+                      <span style="color:var(--emerald);font-weight:700;">Read Plan →</span>
+                    </div>
                   </div>
                 </button>
               `;
@@ -640,8 +759,11 @@ function renderModuleView(slug) {
       (c) => state.conceptCategory === "All" || c.category === state.conceptCategory
     );
     extraSection = `
-      <div style="margin-top:20px;">
-        <h2 style="margin-bottom:10px;">Concept Library (${filtered.length} Visual Concepts)</h2>
+      <div class="section-block">
+        <div class="section-header">
+          <h2>Concept Library <span class="serif-accent">(${filtered.length} Visuals)</span></h2>
+          <p>Visual frameworks to explain the problem before pitching</p>
+        </div>
         <div class="filter-bar">
           ${categories
             .map(
@@ -654,18 +776,27 @@ function renderModuleView(slug) {
             .map((c) => {
               const cDone = isCompleted(`concept:${c.slug}`);
               return `
-                <button type="button" class="module-card" data-route="#concept/${escapeHtml(c.slug)}">
-                  <div>
-                    <div class="module-card-head">
-                      <span class="pill ${c.isStarter ? "pill-emerald" : "pill-purple"}">${escapeHtml(c.bestFor)}</span>
-                      <span class="pill ${cDone ? "pill-emerald" : "pill-gray"}">${cDone ? "✓ Done" : "Open"}</span>
+                <button type="button" class="module-card media-card" data-route="#concept/${escapeHtml(c.slug)}">
+                  ${
+                    c.image
+                      ? `<div class="media-card-thumb diagram">
+                           <img src="${escapeHtml(c.image)}" alt="${escapeHtml(c.name)} visual diagram" loading="lazy" />
+                         </div>`
+                      : ""
+                  }
+                  <div class="media-card-body">
+                    <div>
+                      <div class="module-card-head">
+                        <span class="pill ${c.isStarter ? "pill-emerald" : "pill-purple"}">${escapeHtml(c.bestFor)}</span>
+                        <span class="pill ${cDone ? "pill-emerald" : "pill-gray"}">${cDone ? "✓ Done" : "Open"}</span>
+                      </div>
+                      <h3>${escapeHtml(c.name)}</h3>
+                      <p><strong>Key Question:</strong> ${escapeHtml(c.keyQuestion)}</p>
                     </div>
-                    <h3>${escapeHtml(c.name)}</h3>
-                    <p><strong>Key Question:</strong> ${escapeHtml(c.keyQuestion)}</p>
-                  </div>
-                  <div class="module-card-foot">
-                    <span>${escapeHtml(c.category)}</span>
-                    <span style="color:var(--emerald);font-weight:600;">Learn Concept →</span>
+                    <div class="module-card-foot">
+                      <span>${escapeHtml(c.category)}</span>
+                      <span style="color:var(--emerald);font-weight:700;">Learn Concept →</span>
+                    </div>
                   </div>
                 </button>
               `;
@@ -707,7 +838,7 @@ function renderModuleView(slug) {
 
     ${extraSection}
 
-    <div class="grid-2" style="margin-top:24px;">
+    <div class="grid-2 section-block">
       <button type="button" class="btn btn-secondary" data-route="#home">⬅️ Back to Home</button>
       ${
         nextMod
@@ -736,7 +867,7 @@ function renderProductView(slug) {
       </div>
       <div class="page-hero-top">
         <div>
-          <span class="pill pill-blue" style="margin-bottom:8px;">${escapeHtml(p.segment)}</span>
+          <span class="pill pill-blue" style="margin-bottom:10px;">${escapeHtml(p.segment)}</span>
           <h1 class="page-title">${escapeHtml(p.name)}</h1>
           <p class="page-subtitle">${escapeHtml(p.summary)}</p>
         </div>
@@ -750,6 +881,23 @@ function renderProductView(slug) {
         </div>
       </div>
     </section>
+
+    ${
+      p.image
+        ? `<div class="hero-visual-frame">
+             <img
+               src="${escapeHtml(p.image)}"
+               alt="${escapeHtml(p.name)} overview banner"
+               data-zoom-src="${escapeHtml(p.image)}"
+               data-zoom-alt="${escapeHtml(p.name)}"
+             />
+             <div class="visual-caption">
+               <span>📘 ${escapeHtml(p.name)} Visual Card</span>
+               <span>Click image to enlarge</span>
+             </div>
+           </div>`
+        : ""
+    }
 
     <div class="lesson-body">
       ${
@@ -791,7 +939,7 @@ function renderProductView(slug) {
       }
     </div>
 
-    <div style="margin-top:24px;">
+    <div style="margin-top:28px;">
       <button type="button" class="btn btn-secondary" data-route="#module/product-academy">⬅️ Back to Product Academy</button>
     </div>
   `;
@@ -815,7 +963,7 @@ function renderConceptView(slug) {
       </div>
       <div class="page-hero-top">
         <div>
-          <span class="pill pill-purple" style="margin-bottom:8px;">${escapeHtml(c.category)} • ${escapeHtml(c.bestFor)}</span>
+          <span class="pill pill-purple" style="margin-bottom:10px;">${escapeHtml(c.category)} • ${escapeHtml(c.bestFor)}</span>
           <h1 class="page-title">🌱 ${escapeHtml(c.name)}</h1>
           <p class="page-subtitle"><strong>Key Question:</strong> ${escapeHtml(c.keyQuestion)}</p>
         </div>
@@ -830,11 +978,28 @@ function renderConceptView(slug) {
       </div>
     </section>
 
+    ${
+      c.image
+        ? `<div class="hero-visual-frame">
+             <img
+               src="${escapeHtml(c.image)}"
+               alt="${escapeHtml(c.name)} concept drawing"
+               data-zoom-src="${escapeHtml(c.image)}"
+               data-zoom-alt="${escapeHtml(c.name)}"
+             />
+             <div class="visual-caption">
+               <span>✏️ Client Presentation Drawing — ${escapeHtml(c.name)}</span>
+               <span>Click image to enlarge</span>
+             </div>
+           </div>`
+        : ""
+    }
+
     <div class="lesson-body">
       ${renderBlocks(c.blocks)}
     </div>
 
-    <div style="margin-top:24px;">
+    <div style="margin-top:28px;">
       <button type="button" class="btn btn-secondary" data-route="#module/concept-selling">⬅️ Back to Concept Selling</button>
     </div>
   `;
@@ -881,7 +1046,7 @@ function renderQuizzesView() {
 
     ${
       sess.submitted
-        ? `<div class="notion-callout ${passed ? "green" : "yellow"}" style="margin-bottom:20px;">
+        ? `<div class="notion-callout ${passed ? "green" : "yellow"}" style="margin-bottom:24px;">
              <span class="callout-icon">${passed ? "🎉" : "📚"}</span>
              <div class="callout-content">
                <strong>You scored ${correctCount} / ${totalQ} (${pct}%) — ${passed ? "Passed!" : "Keep Practising (Need 80%+)"}</strong>
@@ -895,14 +1060,14 @@ function renderQuizzesView() {
         : ""
     }
 
-    <div style="display:grid;gap:16px;">
+    <div style="display:grid;gap:18px;">
       ${quiz.questions
         .map((q, idx) => {
           const picked = sess.answers[q.id];
           return `
             <div class="quiz-card">
-              <div style="font-size:0.78rem;font-weight:700;color:var(--emerald);text-transform:uppercase;">Question ${idx + 1} of ${totalQ}</div>
-              <h3 style="margin-top:4px;">${escapeHtml(q.prompt)}</h3>
+              <div style="font-size:0.76rem;font-weight:700;color:var(--emerald);text-transform:uppercase;letter-spacing:0.06em;">Question ${idx + 1} of ${totalQ}</div>
+              <h3 style="margin-top:6px;">${escapeHtml(q.prompt)}</h3>
               <div class="quiz-options">
                 ${q.options
                   .map((opt, optIdx) => {
@@ -944,7 +1109,7 @@ function renderQuizzesView() {
 
     ${
       !sess.submitted
-        ? `<div style="margin-top:20px;display:flex;justify-content:flex-end;">
+        ? `<div style="margin-top:24px;display:flex;justify-content:flex-end;">
              <button type="button" class="btn btn-primary" id="submit-quiz-btn">Submit Answers &amp; Save Score →</button>
            </div>`
         : ""
@@ -975,7 +1140,7 @@ function renderAdminView() {
       <div class="breadcrumb"><a href="#home">Home</a> <span>›</span> <span>Manager &amp; Admin Dashboard</span></div>
       <div class="page-hero-top">
         <div>
-          <h1 class="page-title">🛡️ Manager &amp; Admin Control</h1>
+          <h1 class="page-title">🛡️ Manager &amp; <span class="serif-accent">Admin Control</span></h1>
           <p class="page-subtitle">Monitor First 7 Days completion, check Evolusi quiz scores, and revoke or reactivate agent portal access in 1 click.</p>
         </div>
         <span class="pill pill-amber">Managers: Jayhan &amp; Mushir</span>
@@ -1007,7 +1172,7 @@ function renderAdminView() {
       <button type="button" class="filter-chip ${state.adminFilter === "rookie" ? "active" : ""}" data-admin-filter="rookie">Rookies</button>
     </div>
 
-    <div class="table-scroll" style="margin-bottom:20px;">
+    <div class="table-scroll" style="margin-bottom:24px;">
       <table class="notion-table">
         <thead>
           <tr>
@@ -1036,9 +1201,7 @@ function renderAdminView() {
                   <td>
                     <span class="pill ${u.role === "admin" ? "pill-amber" : "pill-gray"}">${escapeHtml(u.track || "agent")} (${escapeHtml(u.role)})</span>
                   </td>
-                  <td>
-                    <strong>${f7.checked} / ${f7.total}</strong> days
-                  </td>
+                  <td><strong>${f7.checked} / ${f7.total}</strong> days</td>
                   <td>${doneCount} completed</td>
                   <td>
                     ${
@@ -1177,12 +1340,16 @@ function render() {
     </div>
   `;
 
-  // Navigation buttons
+  wireThemeToggle();
+
   document.querySelectorAll("[data-route]").forEach((el) => {
     el.addEventListener("click", () => navigate(el.dataset.route));
   });
 
-  // Mobile sidebar drawer
+  document.querySelectorAll("[data-zoom-src]").forEach((img) => {
+    img.addEventListener("click", () => openLightbox(img.dataset.zoomSrc, img.dataset.zoomAlt));
+  });
+
   const menuBtn = document.getElementById("menu-toggle");
   const backdrop = document.getElementById("sidebar-backdrop");
   if (menuBtn) {
@@ -1198,7 +1365,6 @@ function render() {
     });
   }
 
-  // Logout
   const logoutBtn = document.getElementById("logout-btn");
   if (logoutBtn) {
     logoutBtn.addEventListener("click", async () => {
@@ -1210,7 +1376,6 @@ function render() {
     });
   }
 
-  // Global search
   const searchEl = document.getElementById("global-search");
   if (searchEl) {
     searchEl.addEventListener("input", (e) => {
@@ -1220,14 +1385,12 @@ function render() {
     updateSearchPopover();
   }
 
-  // First 7 days checkboxes
   document.querySelectorAll(".roadmap-checkbox").forEach((cb) => {
     cb.addEventListener("change", (e) => {
       toggleDayCheck(e.target.dataset.dayKey, e.target.checked);
     });
   });
 
-  // Lesson complete & bookmark
   const completeBtn = document.getElementById("complete-btn");
   if (completeBtn) {
     completeBtn.addEventListener("click", () =>
@@ -1241,7 +1404,6 @@ function render() {
     );
   }
 
-  // Filters
   document.querySelectorAll("[data-seg]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.productSegment = btn.dataset.seg;
@@ -1261,7 +1423,6 @@ function render() {
     });
   });
 
-  // Quiz interactions
   document.querySelectorAll("[data-q]").forEach((btn) => {
     btn.addEventListener("click", () => {
       if (!state.quizSession || state.quizSession.submitted) return;
@@ -1318,7 +1479,6 @@ function render() {
     });
   }
 
-  // Admin revoke/restore toggle
   document.querySelectorAll("[data-toggle-uid]").forEach((btn) => {
     btn.addEventListener("click", async () => {
       const targetUid = btn.dataset.toggleUid;
@@ -1330,7 +1490,6 @@ function render() {
     });
   });
 
-  // Admin create profile
   const addForm = document.getElementById("admin-add-form");
   if (addForm) {
     addForm.addEventListener("submit", async (e) => {

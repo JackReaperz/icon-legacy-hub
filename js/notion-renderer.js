@@ -170,7 +170,7 @@ function renderBlock(block) {
     }
 
     case "image":
-      return `<img class="notion-image" src="${escapeHtml(block.src)}" alt="${escapeHtml(block.alt || "Visual diagram")}" loading="lazy" />`;
+      return `<img class="notion-image" data-zoom-src="${escapeHtml(block.src)}" data-zoom-alt="${escapeHtml(block.alt || "Visual diagram")}" src="${escapeHtml(block.src)}" alt="${escapeHtml(block.alt || "Visual diagram")}" loading="lazy" />`;
 
     case "divider":
       return `<hr class="notion-divider" />`;
