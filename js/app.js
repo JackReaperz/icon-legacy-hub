@@ -3,7 +3,8 @@ import { portalService, isLiveFirebaseConfigured } from "./firebase-service.js";
 import { getQuizzes, getQuizById, getQuizForProduct } from "./quiz-data.js";
 import { renderMatcherContent, DEFAULT_MATCHER_SELECTIONS } from "./plan-matcher.js";
 import { getStrings, formatStr } from "./i18n.js";
-import { escapeHtml, formatInline, renderBlocks, extractYouTubeId } from "./notion-renderer.js";
+import { escapeHtml, formatInline, renderBlocks, extractYouTubeId, safeUrl } from "./notion-renderer.js";
+import Fuse from "./vendor/fuse.mjs";
 
 const THEME_KEY = "il_hub_theme";
 const SIDEBAR_KEY = "il_hub_sidebar_collapsed";
@@ -11,6 +12,8 @@ const LANG_KEY = "il_hub_lang";
 const HIDE_WELCOME_VIDEO_KEY = "il_hub_hide_welcome_video";
 const LAST_LESSON_KEY = "il_hub_last_lesson";
 let activeTocObserver = null;
+let searchFuse = null;
+let searchDocs = [];
 
 const THEMES = [
   { id: "midnight", labelKey: "midnight" },
@@ -151,6 +154,7 @@ async function switchLanguage(nextLang) {
     const nextHub = await loadHubData(target);
     state.lang = target;
     state.hub = nextHub;
+    rebuildSearchIndex();
     try {
       localStorage.setItem(LANG_KEY, target);
     } catch {}
@@ -168,10 +172,11 @@ async function switchLanguage(nextLang) {
 function openLightbox(src, alt) {
   const s = S();
   const safeAlt = alt || s.lightbox.defaultAlt;
-  if (!lightboxRoot || !src) return;
+  const cleanSrc = safeUrl(src);
+  if (!lightboxRoot || !cleanSrc) return;
   lightboxRoot.innerHTML = `
     <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true">
-      <img src="${escapeHtml(src)}" alt="${escapeHtml(safeAlt)}" />
+      <img src="${escapeHtml(cleanSrc)}" alt="${escapeHtml(safeAlt)}" />
       <div class="lightbox-bar">
         <span>${escapeHtml(safeAlt)}</span>
         <button type="button" class="btn btn-secondary btn-sm" id="lightbox-close">${escapeHtml(s.lightbox.closeBtn)}</button>
@@ -507,101 +512,100 @@ function makeSnippet(text, q) {
   return `${start > 0 ? "..." : ""}${slice}${end < text.length ? "..." : ""}`;
 }
 
-function buildSearchResults(query) {
-  const q = query.trim().toLowerCase();
-  if (!q || !state.hub) return [];
+function rebuildSearchIndex() {
+  if (!state.hub) {
+    searchDocs = [];
+    searchFuse = null;
+    return;
+  }
   const s = S();
-  const titleMatches = [];
-  const bodyMatches = [];
+  const docs = [];
 
   for (const mod of state.hub.modules || []) {
-    if (mod.title.toLowerCase().includes(q) || mod.summary.toLowerCase().includes(q)) {
-      titleMatches.push({
-        icon: mod.icon || "📘",
-        title: mod.title,
-        subtitle: `${s.topbar.searchModule} • ${mod.track}`,
-        route: `#module/${mod.slug}`
-      });
-    } else {
-      const bodyText = extractBlocksText(mod.blocks);
-      if (bodyText.toLowerCase().includes(q)) {
-        bodyMatches.push({
-          icon: mod.icon || "📘",
-          title: mod.title,
-          subtitle: `${s.topbar.searchModule} • ${makeSnippet(bodyText, q)}`,
-          route: `#module/${mod.slug}`
-        });
-      }
-    }
+    docs.push({
+      type: "module",
+      icon: mod.icon || "📘",
+      title: mod.title || "",
+      subtitle: `${s.topbar.searchModule} • ${mod.track || ""}`,
+      summary: mod.summary || "",
+      bodyText: extractBlocksText(mod.blocks),
+      route: `#module/${mod.slug}`
+    });
   }
 
   for (const prod of state.hub.products || []) {
     const segKey = prod.segmentKey || prod.segment;
-    const segDisplay = prod.segmentLabel || s.productSegments[segKey] || prod.segment;
-    if (
-      prod.name.toLowerCase().includes(q) ||
-      prod.segment.toLowerCase().includes(q) ||
-      segDisplay.toLowerCase().includes(q) ||
-      prod.summary.toLowerCase().includes(q)
-    ) {
-      titleMatches.push({
-        icon: "📦",
-        title: prod.name,
-        subtitle: `${s.topbar.searchProduct} • ${segDisplay}`,
-        route: `#product/${prod.slug}`
-      });
-    } else {
-      const bodyText = extractBlocksText(prod.blocks);
-      if (bodyText.toLowerCase().includes(q)) {
-        bodyMatches.push({
-          icon: "📦",
-          title: prod.name,
-          subtitle: `${s.topbar.searchProduct} • ${makeSnippet(bodyText, q)}`,
-          route: `#product/${prod.slug}`
-        });
-      }
-    }
+    const segDisplay = prod.segmentLabel || s.productSegments[segKey] || prod.segment || "";
+    docs.push({
+      type: "product",
+      icon: "📦",
+      title: prod.name || "",
+      subtitle: `${s.topbar.searchProduct} • ${segDisplay}`,
+      summary: prod.summary || "",
+      bodyText: extractBlocksText(prod.blocks),
+      route: `#product/${prod.slug}`
+    });
   }
 
   for (const con of state.hub.concepts || []) {
-    const catDisplay = con.categoryLabel || s.conceptCategories[con.category] || con.category;
-    if (
-      con.name.toLowerCase().includes(q) ||
-      con.bestFor.toLowerCase().includes(q) ||
-      con.keyQuestion.toLowerCase().includes(q) ||
-      catDisplay.toLowerCase().includes(q)
-    ) {
-      titleMatches.push({
-        icon: "🌱",
-        title: con.name,
-        subtitle: `${s.topbar.searchConcept} • ${con.bestFor}`,
-        route: `#concept/${con.slug}`
-      });
-    } else {
-      const bodyText = extractBlocksText(con.blocks);
-      if (bodyText.toLowerCase().includes(q)) {
-        bodyMatches.push({
-          icon: "🌱",
-          title: con.name,
-          subtitle: `${s.topbar.searchConcept} • ${makeSnippet(bodyText, q)}`,
-          route: `#concept/${con.slug}`
-        });
-      }
-    }
+    const catDisplay = con.categoryLabel || s.conceptCategories[con.category] || con.category || "";
+    docs.push({
+      type: "concept",
+      icon: "🌱",
+      title: con.name || "",
+      subtitle: `${s.topbar.searchConcept} • ${con.bestFor || catDisplay}`,
+      summary: `${con.keyQuestion || ""} ${con.summary || ""}`.trim(),
+      bodyText: extractBlocksText(con.blocks),
+      route: `#concept/${con.slug}`
+    });
   }
 
   for (const quiz of getQuizzes(state.lang)) {
-    if (quiz.title.toLowerCase().includes(q) || quiz.description.toLowerCase().includes(q)) {
-      titleMatches.push({
-        icon: "📝",
-        title: quiz.title,
-        subtitle: s.topbar.searchQuiz,
-        route: "#quizzes"
-      });
-    }
+    docs.push({
+      type: "quiz",
+      icon: "📝",
+      title: quiz.title || "",
+      subtitle: s.topbar.searchQuiz,
+      summary: quiz.description || "",
+      bodyText: (quiz.questions || []).map((qn) => `${qn.prompt} ${qn.explanation || ""}`).join(" "),
+      route: "#quizzes",
+      quizId: quiz.id
+    });
   }
 
-  return [...titleMatches, ...bodyMatches].slice(0, 10);
+  searchDocs = docs;
+  searchFuse = new Fuse(docs, {
+    keys: [
+      { name: "title", weight: 3 },
+      { name: "subtitle", weight: 1.5 },
+      { name: "summary", weight: 1.2 },
+      { name: "bodyText", weight: 0.7 }
+    ],
+    threshold: 0.38,
+    ignoreLocation: true,
+    minMatchCharLength: 2
+  });
+}
+
+function buildSearchResults(query) {
+  const q = query.trim().toLowerCase();
+  if (!q || !state.hub) return [];
+  if (!searchFuse) rebuildSearchIndex();
+  if (!searchFuse) return [];
+
+  return searchFuse.search(q, { limit: 10 }).map(({ item }) => {
+    const inTitle = item.title.toLowerCase().includes(q);
+    const inBody = !inTitle && item.bodyText.toLowerCase().includes(q);
+    return {
+      icon: item.icon,
+      title: item.title,
+      subtitle: inBody
+        ? `${item.subtitle.split(" • ")[0]} • ${makeSnippet(item.bodyText, q)}`
+        : item.subtitle,
+      route: item.route,
+      quizId: item.quizId || ""
+    };
+  });
 }
 
 /* ---------------- LOGIN VIEW ---------------- */
@@ -695,6 +699,7 @@ function renderLogin() {
     const password = document.getElementById("login-password").value;
     try {
       state.user = await portalService.signInWithEmail(email, password);
+      startSessionWatch();
       if (state.user.role === "admin") {
         const [users, feedback] = await Promise.all([
           portalService.listAllUsers(),
@@ -800,14 +805,15 @@ function renderSidebar() {
 
         <div class="nav-section-label">${escapeHtml(s.sidebar.toolsSection)}</div>
         ${(state.hub?.home?.everydayTools || [])
-          .map((t) =>
-            t.external
-              ? `<a class="nav-item" href="${escapeHtml(t.url)}" target="_blank" rel="noopener noreferrer">
+          .map((t) => {
+            if (!t.external) return "";
+            const href = safeUrl(t.url);
+            if (!href) return "";
+            return `<a class="nav-item" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">
                    <span class="nav-item-left"><span>${escapeHtml(t.icon)}</span><span class="nav-item-label">${escapeHtml(t.name)}</span></span>
                    <span style="font-size:0.72rem;color:var(--ink-subtle);">↗</span>
-                 </a>`
-              : ""
-          )
+                 </a>`;
+          })
           .join("")}
       </div>
 
@@ -1389,17 +1395,20 @@ function renderHomeView() {
       </div>
       <div class="downloads-grid">
         ${h.everydayTools
-          .map((t) =>
-            t.external
-              ? `<a class="download-card" href="${escapeHtml(t.url)}" target="_blank" rel="noopener noreferrer">
-                   <span><strong>${escapeHtml(t.icon)} ${escapeHtml(t.name)}</strong><br><small style="color:var(--ink-subtle);font-weight:400;">${escapeHtml(t.desc)}</small></span>
-                   <span>↗</span>
-                 </a>`
-              : `<button type="button" class="download-card" style="cursor:pointer;text-align:left;" data-route="${escapeHtml(t.url)}">
+          .map((t) => {
+            if (!t.external) {
+              return `<button type="button" class="download-card" style="cursor:pointer;text-align:left;" data-route="${escapeHtml(t.url)}">
                    <span><strong>${escapeHtml(t.icon)} ${escapeHtml(t.name)}</strong><br><small style="color:var(--ink-subtle);font-weight:400;">${escapeHtml(t.desc)}</small></span>
                    <span>→</span>
-                 </button>`
-          )
+                 </button>`;
+            }
+            const href = safeUrl(t.url);
+            if (!href) return "";
+            return `<a class="download-card" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">
+                   <span><strong>${escapeHtml(t.icon)} ${escapeHtml(t.name)}</strong><br><small style="color:var(--ink-subtle);font-weight:400;">${escapeHtml(t.desc)}</small></span>
+                   <span>↗</span>
+                 </a>`;
+          })
           .join("")}
       </div>
     </div>
@@ -1778,13 +1787,15 @@ function renderProductView(slug) {
               ? `<h2>${escapeHtml(s.product.downloadsHeading)}</h2>
                  <div class="downloads-grid">
                    ${p.downloads
-                     .map(
-                       (d) => `
-                       <a class="download-card" href="${escapeHtml(d.url)}" target="_blank" rel="noopener noreferrer">
+                     .map((d) => {
+                       const href = safeUrl(d.url);
+                       if (!href) return "";
+                       return `
+                       <a class="download-card" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">
                          <span><strong>${escapeHtml(d.label)}</strong>${d.note ? `<br><small style="color:var(--ink-subtle);font-weight:400;">${escapeHtml(d.note)}</small>` : ""}</span>
                          <span>📥</span>
-                       </a>`
-                     )
+                       </a>`;
+                     })
                      .join("")}
                  </div>`
               : ""
@@ -2401,7 +2412,7 @@ function updateSearchPopover() {
       ${results
         .map(
           (res) => `
-          <button type="button" class="search-result-item" data-route="${escapeHtml(res.route)}">
+          <button type="button" class="search-result-item" data-route="${escapeHtml(res.route)}" ${res.quizId ? `data-quiz-id="${escapeHtml(res.quizId)}"` : ""}>
             <span>${escapeHtml(res.icon)}</span>
             <div>
               <strong>${escapeHtml(res.title)}</strong>
@@ -2414,7 +2425,10 @@ function updateSearchPopover() {
     </div>
   `;
   slot.querySelectorAll("[data-route]").forEach((btn) => {
-    btn.addEventListener("click", () => navigate(btn.dataset.route));
+    btn.addEventListener("click", () => {
+      if (btn.dataset.quizId) state.activeQuizId = btn.dataset.quizId;
+      navigate(btn.dataset.route);
+    });
   });
 }
 
@@ -2877,6 +2891,18 @@ function render() {
   }
 }
 
+function startSessionWatch() {
+  if (!state.user?.uid) return;
+  portalService.watchOwnSession(state.user.uid, () => {
+    state.user = null;
+    state.allUsers = [];
+    state.feedbackItems = [];
+    state.feedbackModalOpen = false;
+    state.loginError = S().login.revokedLiveMsg;
+    render();
+  });
+}
+
 async function boot() {
   const s = S();
   const bootTitleEl = document.querySelector(".boot-title");
@@ -2889,7 +2915,9 @@ async function boot() {
       portalService.init()
     ]);
     state.hub = hubData;
+    rebuildSearchIndex();
     state.user = await portalService.getCurrentSession();
+    startSessionWatch();
     if (state.user && state.user.role === "admin") {
       const [users, feedback] = await Promise.all([
         portalService.listAllUsers(),

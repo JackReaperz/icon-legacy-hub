@@ -1,4 +1,4 @@
-const CACHE_NAME = "il-hub-v2";
+const CACHE_NAME = "il-hub-v3";
 
 const PRECACHE_URLS = [
   "./",
@@ -12,6 +12,8 @@ const PRECACHE_URLS = [
   "./js/notion-renderer.js",
   "./js/plan-matcher.js",
   "./js/quiz-data.js",
+  "./js/vendor/purify.es.mjs",
+  "./js/vendor/fuse.mjs",
   "./data/en/core.json",
   "./data/en/products-part1.json",
   "./data/en/products-part2.json",

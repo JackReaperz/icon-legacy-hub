@@ -48,7 +48,8 @@ export const UI_STRINGS = {
       footerPrefix: "Need an account or password reset? Contact",
       footerOr: "or",
       errSignIn: "Unable to sign in.",
-      errDemo: "Unable to enter demo account."
+      errDemo: "Unable to enter demo account.",
+      revokedLiveMsg: "Your portal access was deactivated by an administrator."
     },
     sidebar: {
       ariaLabel: "Main Navigation",
@@ -457,7 +458,8 @@ export const UI_STRINGS = {
       footerPrefix: "Perlukan akaun atau reset kata laluan? Hubungi",
       footerOr: "atau",
       errSignIn: "Tidak dapat log masuk.",
-      errDemo: "Tidak dapat masuk akaun demo."
+      errDemo: "Tidak dapat masuk akaun demo.",
+      revokedLiveMsg: "Akses portal anda telah dinyahaktifkan oleh pentadbir."
     },
     sidebar: {
       ariaLabel: "Navigasi Utama",

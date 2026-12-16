@@ -166,6 +166,13 @@ export function isLiveFirebaseConfigured() {
   );
 }
 
+function normalizeTimestamp(val) {
+  if (val && typeof val.toDate === "function") {
+    return val.toDate().toISOString();
+  }
+  return String(val || "");
+}
+
 class PortalService {
   constructor() {
     this.isLive = isLiveFirebaseConfigured();
@@ -174,6 +181,35 @@ class PortalService {
     this.db = null;
     this.fs = null;
     this.authMod = null;
+    this.unsubSessionWatch = null;
+  }
+
+  stopWatchingSession() {
+    if (typeof this.unsubSessionWatch === "function") {
+      try {
+        this.unsubSessionWatch();
+      } catch {}
+    }
+    this.unsubSessionWatch = null;
+  }
+
+  watchOwnSession(uid, onRevoked) {
+    this.stopWatchingSession();
+    if (!this.isLive || !uid || !this.fs || !this.db) return;
+    const ref = this.fs.doc(this.db, "users", uid);
+    this.unsubSessionWatch = this.fs.onSnapshot(
+      ref,
+      async (snap) => {
+        if (!snap.exists() || snap.data().active === false) {
+          this.stopWatchingSession();
+          try {
+            await this.authMod.signOut(this.auth);
+          } catch {}
+          if (typeof onRevoked === "function") onRevoked();
+        }
+      },
+      () => {}
+    );
   }
 
   async init() {
@@ -292,6 +328,7 @@ class PortalService {
   }
 
   async signOut() {
+    this.stopWatchingSession();
     if (!this.isLive) {
       const state = loadDemoState();
       state.currentUid = null;
@@ -406,8 +443,12 @@ class PortalService {
 
     const docData = {
       uid: String(user.uid),
-      authorName: String(user.displayName || user.email || "Agent").trim().slice(0, 120),
-      authorEmail: String(user.email || "agent@iconlegacy.my").trim().toLowerCase().slice(0, 254),
+      authorName: this.isLive
+        ? String(user.displayName ?? "")
+        : String(user.displayName || user.email || "Agent").trim().slice(0, 120),
+      authorEmail: this.isLive
+        ? String(user.email ?? "")
+        : String(user.email || "agent@iconlegacy.my").trim().toLowerCase().slice(0, 254),
       category,
       pageRoute: String(payload?.pageRoute || "#home").slice(0, 200),
       message,
@@ -424,7 +465,11 @@ class PortalService {
       return item;
     }
 
-    const ref = await this.fs.addDoc(this.fs.collection(this.db, "feedback"), docData);
+    const livePayload = {
+      ...docData,
+      createdAt: this.fs.serverTimestamp()
+    };
+    const ref = await this.fs.addDoc(this.fs.collection(this.db, "feedback"), livePayload);
     return { id: ref.id, ...docData };
   }
 
@@ -436,7 +481,15 @@ class PortalService {
     }
 
     const qSnap = await this.fs.getDocs(this.fs.collection(this.db, "feedback"));
-    const items = qSnap.docs.map((d) => ({ id: d.id, ...d.data() }));
+    const items = qSnap.docs.map((d) => {
+      const data = d.data();
+      return {
+        id: d.id,
+        ...data,
+        createdAt: normalizeTimestamp(data.createdAt),
+        updatedAt: data.updatedAt ? normalizeTimestamp(data.updatedAt) : ""
+      };
+    });
     return items.sort((a, b) => String(b.createdAt || "").localeCompare(String(a.createdAt || "")));
   }
 
@@ -458,7 +511,7 @@ class PortalService {
 
     await this.fs.updateDoc(this.fs.doc(this.db, "feedback", feedbackId), {
       status,
-      updatedAt
+      updatedAt: this.fs.serverTimestamp()
     });
     return { id: feedbackId, status, updatedAt };
   }

@@ -1,6 +1,63 @@
 /**
  * Safe, clean renderer for structured Notion-synced blocks.
+ * Uses local vendored DOMPurify + strict URL scheme allowlisting.
  */
+
+import DOMPurify from "./vendor/purify.es.mjs";
+
+let sanitizerHookConfigured = false;
+function ensureSanitizerHook() {
+  if (sanitizerHookConfigured) return;
+  sanitizerHookConfigured = true;
+  DOMPurify.addHook("uponSanitizeAttribute", (node, data) => {
+    const attr = (data.attrName || "").toLowerCase();
+    const val = String(data.attrValue || "").trim();
+    if (node.tagName === "IFRAME" && attr === "src") {
+      if (!/^https:\/\/www\.youtube\.com\/embed\/[a-zA-Z0-9_-]{11}(\?[^#\s]*)?$/.test(val)) {
+        data.keepAttr = false;
+      }
+      return;
+    }
+    if (attr === "href" || attr === "src" || attr === "data-zoom-src") {
+      if (/^(javascript|data|vbscript):/i.test(val) || val.startsWith("//")) {
+        data.keepAttr = false;
+      }
+    }
+  });
+}
+
+export function safeUrl(url) {
+  const raw = String(url ?? "").trim();
+  if (!raw) return "";
+  if (/^#[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_.-]+)*$/.test(raw)) return raw;
+  if (raw.startsWith("//")) return "";
+  if (
+    raw.startsWith("./") ||
+    raw.startsWith("assets/") ||
+    (raw.startsWith("/") && !raw.startsWith("//"))
+  ) {
+    return raw;
+  }
+  if (/^https?:\/\/[^\s"'<>]+$/i.test(raw)) return raw;
+  return "";
+}
+
+export function sanitizeHtml(html) {
+  ensureSanitizerHook();
+  return DOMPurify.sanitize(String(html ?? ""), {
+    ADD_TAGS: ["iframe"],
+    ADD_ATTR: [
+      "allow",
+      "allowfullscreen",
+      "loading",
+      "target",
+      "rel",
+      "data-zoom-src",
+      "data-zoom-alt",
+      "aria-hidden"
+    ]
+  });
+}
 
 export function escapeHtml(str) {
   return String(str ?? "")
@@ -18,14 +75,12 @@ export function formatInline(raw) {
   let out = escapeHtml(raw);
   // Links: [label](url)
   out = out.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, url) => {
-    const cleanUrl = url.trim();
-    const isInternal = cleanUrl.startsWith("#");
-    const isSafeHttp = /^https?:\/\//i.test(cleanUrl);
-    if (!isInternal && !isSafeHttp) return label;
-    if (isInternal) {
-      return `<a href="${cleanUrl}" class="inline-link">${label}</a>`;
+    const cleanUrl = safeUrl(url);
+    if (!cleanUrl) return label;
+    if (cleanUrl.startsWith("#")) {
+      return `<a href="${escapeHtml(cleanUrl)}" class="inline-link">${label}</a>`;
     }
-    return `<a href="${cleanUrl}" target="_blank" rel="noopener noreferrer" class="inline-link">${label}</a>`;
+    return `<a href="${escapeHtml(cleanUrl)}" target="_blank" rel="noopener noreferrer" class="inline-link">${label}</a>`;
   });
   // Bold **...**
   out = out.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
@@ -54,7 +109,7 @@ export function extractYouTubeId(urlOrId) {
 
 export function renderBlocks(blocks = []) {
   if (!Array.isArray(blocks) || blocks.length === 0) return "";
-  return blocks.map(renderBlock).join("\n");
+  return sanitizeHtml(blocks.map(renderBlock).join("\n"));
 }
 
 function renderBlock(block) {
@@ -86,7 +141,7 @@ function renderBlock(block) {
       const color = escapeHtml(block.color || "gray");
       const icon = escapeHtml(block.icon || "💡");
       const titleHtml = block.title ? `<strong>${formatInline(block.title)}</strong>` : "";
-      const inner = renderBlocks(block.blocks || []);
+      const inner = (block.blocks || []).map(renderBlock).join("\n");
       return `
         <div class="notion-callout ${color}">
           <span class="callout-icon" aria-hidden="true">${icon}</span>
@@ -100,7 +155,7 @@ function renderBlock(block) {
 
     case "toggle": {
       const color = block.color ? ` ${escapeHtml(block.color)}` : "";
-      const inner = renderBlocks(block.blocks || []);
+      const inner = (block.blocks || []).map(renderBlock).join("\n");
       return `
         <details class="notion-toggle${color}">
           <summary>${formatInline(block.title || "Details")}</summary>
@@ -131,7 +186,7 @@ function renderBlock(block) {
 
     case "columns": {
       const cols = (block.items || [])
-        .map((colBlocks) => `<div class="notion-col">${renderBlocks(colBlocks)}</div>`)
+        .map((colBlocks) => `<div class="notion-col">${(colBlocks || []).map(renderBlock).join("\n")}</div>`)
         .join("");
       return `<div class="notion-columns">${cols}</div>`;
     }
@@ -154,23 +209,28 @@ function renderBlock(block) {
 
     case "downloads": {
       const items = (block.items || [])
-        .map(
-          (d) => `
-          <a class="download-card" href="${escapeHtml(d.url)}" target="_blank" rel="noopener noreferrer">
+        .map((d) => {
+          const href = safeUrl(d.url);
+          if (!href) return "";
+          return `
+          <a class="download-card" href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">
             <span>
               <strong>${escapeHtml(d.label)}</strong>
               ${d.note ? `<br><small style="color:var(--ink-subtle);font-weight:400;">${escapeHtml(d.note)}</small>` : ""}
             </span>
             <span aria-hidden="true">📥</span>
           </a>
-        `
-        )
+        `;
+        })
         .join("");
       return `<div class="downloads-grid">${items}</div>`;
     }
 
-    case "image":
-      return `<img class="notion-image" data-zoom-src="${escapeHtml(block.src)}" data-zoom-alt="${escapeHtml(block.alt || "Visual diagram")}" src="${escapeHtml(block.src)}" alt="${escapeHtml(block.alt || "Visual diagram")}" loading="lazy" />`;
+    case "image": {
+      const src = safeUrl(block.src);
+      if (!src) return "";
+      return `<img class="notion-image" data-zoom-src="${escapeHtml(src)}" data-zoom-alt="${escapeHtml(block.alt || "Visual diagram")}" src="${escapeHtml(src)}" alt="${escapeHtml(block.alt || "Visual diagram")}" loading="lazy" />`;
+    }
 
     case "divider":
       return `<hr class="notion-divider" />`;
