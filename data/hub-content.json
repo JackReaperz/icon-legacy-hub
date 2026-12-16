@@ -1,0 +1,1634 @@
+{
+  "meta": {
+    "title": "Icon Legacy : Knowledge Hub",
+    "subtitle": "Great Eastern Takaful Agency Knowledge Base & LMS",
+    "unitManager": "Mushir",
+    "syncedAt": "2026-12-16T13:50:00+08:00",
+    "source": "notion-live-seed"
+  },
+  "home": {
+    "managerWelcome": {
+      "label": "FROM THE DESK OF UNIT MANAGER MUSHIR",
+      "headline": "Welcome to the Icon Legacy Knowledge Hub.",
+      "paragraphs": [
+        "In this industry, your success is directly tied to your speed of execution and your depth of knowledge. We built this platform to give you an unfair advantage from day one. There is no guesswork here. Every script, system, and product strategy you need to protect families, close high-value cases, and build a thriving Takaful career is inside.",
+        "Master the fundamentals in this hub, trust the process, and take massive action.",
+        "I truly believe we are the best and that we can help to provide the best protection to our future clients out there."
+      ],
+      "signOff": "— Mushir, Unit Manager, Icon Legacy"
+    },
+    "introText": "You do not need to learn everything at once. Read **Sales & Mindset** first, then begin **Your First 7 Days**. Use Product Academy to understand the products, then return to Prospecting, Concept Selling and Objection Handling as you start speaking to real people. The goal is simple: **learn a little, practise it, use it, then come back for the next piece.**",
+    "quickPaths": [
+      {
+        "icon": "🐣",
+        "title": "New Agent",
+        "text": "Read Sales & Mindset first, then begin Day 1 in Your First 7 Days: learn the medical basics and build your first prospect list.",
+        "actionLabel": "Start Sales & Mindset",
+        "route": "#module/sales-mindset"
+      },
+      {
+        "icon": "🎯",
+        "title": "Preparing for a Client",
+        "text": "Review the relevant plan in Product Academy, then use Concept Selling to practise explaining the need before the product.",
+        "actionLabel": "Open Product Academy",
+        "route": "#module/product-academy"
+      },
+      {
+        "icon": "💬",
+        "title": "Stuck During a Sale",
+        "text": "Use Objection Handling to understand what the client may really mean and practise LAER (Listen, Acknowledge, Empathize, Recommend).",
+        "actionLabel": "Open Objection Handling",
+        "route": "#module/objection-handling"
+      }
+    ],
+    "whenYouGetStuck": [
+      {
+        "icon": "🤔",
+        "title": "\"I don't understand the product.\"",
+        "text": "Go back to Product Academy and focus on the product's main purpose first.",
+        "route": "#module/product-academy"
+      },
+      {
+        "icon": "💬",
+        "title": "\"I don't know what to say.\"",
+        "text": "Use Prospecting & Scripts. Pick the situation closest to yours and adapt the example naturally.",
+        "route": "#module/prospecting-scripts"
+      },
+      {
+        "icon": "🧠",
+        "title": "\"I know the product, but I can't explain why it matters.\"",
+        "text": "Use Concept Selling and practise one simple visual concept.",
+        "route": "#module/concept-selling"
+      },
+      {
+        "icon": "😶",
+        "title": "\"The client objected and I froze.\"",
+        "text": "Open Objection Handling and practise LAER with the closest objection.",
+        "route": "#module/objection-handling"
+      }
+    ],
+    "first7Days": [
+      {
+        "key": "day1",
+        "day": "Day 1",
+        "focus": "🏥 Medical + Start Your List",
+        "whatYouDo": "Learn i-Great Evo MediShield & Evolusi in Product Academy. Start building your Shooting List.",
+        "target": "20 prospects listed + understand what Evo is mainly used for",
+        "route": "#product/igreat-evo-evolusi"
+      },
+      {
+        "key": "day2",
+        "day": "Day 2",
+        "focus": "📚 Know Your Core Products",
+        "whatYouDo": "Learn the main purpose of Nova, Chinta, Majestik, Mega Plus and Yaqeen. Focus on the problem each solves. Add more names to your Shooting List.",
+        "target": "40 prospects total • explain each core product in plain language",
+        "route": "#module/product-academy"
+      },
+      {
+        "key": "day3",
+        "day": "Day 3",
+        "focus": "🎯 Start Prospecting",
+        "whatYouDo": "Use Prospecting & Scripts to choose who to approach and how. Contact 5–10 people from your list.",
+        "target": "5–10 approaches made + responses recorded",
+        "route": "#module/prospecting-scripts"
+      },
+      {
+        "key": "day4",
+        "day": "Day 4",
+        "focus": "💬 Learn the Conversation",
+        "whatYouDo": "Use Prospecting & Scripts to practise opening chats, asking questions and moving toward an appointment.",
+        "target": "1 conversation practice • aim for 3 appointments / follow-ups",
+        "route": "#module/prospecting-scripts"
+      },
+      {
+        "key": "day5",
+        "day": "Day 5",
+        "focus": "🛡️ Explain Need + Objections",
+        "whatYouDo": "Practise 1 Concept Selling lesson, then practise 3 common objections using LAER. Match client needs to suitable products.",
+        "target": "1 concept practised • 3 objections practised • 2 need → product matches",
+        "route": "#module/concept-selling"
+      },
+      {
+        "key": "day6",
+        "day": "Day 6",
+        "focus": "🎭 Put It Together",
+        "whatYouDo": "Practise a full client conversation: opening → questions → concept → recommendation → objection → next step. Follow up with earlier leads.",
+        "target": "1 full roleplay completed • prospect follow-ups done",
+        "route": "#module/objection-handling"
+      },
+      {
+        "key": "day7",
+        "day": "Day 7",
+        "focus": "✅ Review Your Week",
+        "whatYouDo": "Revisit tough areas, complete the i-Great Evolusi Knowledge Check quiz, and choose one skill to improve in Week 2.",
+        "target": "1 short self-review + Evolusi Knowledge Check passed",
+        "route": "#quizzes"
+      }
+    ],
+    "week1Targets": [
+      "Listed 40 Prospects in Shooting List",
+      "5–10 Approaches Made",
+      "Aim for 3 Appointments / Follow-Ups",
+      "2 Need → Product Matches",
+      "1 Concept + 3 Objections Practised",
+      "1 Full Roleplay",
+      "Week 2 Focus Written Down"
+    ],
+    "featuredVideo": {
+      "title": "Universal Concept Presentation for Insurance Sales",
+      "youtubeId": "hV_rDPEpLEc",
+      "url": "https://youtu.be/hV_rDPEpLEc?si=t8SUOWK_gWZgrUEy"
+    },
+    "rookieReminders": {
+      "quote": "You don't have to be great to start, but you have to start to be great.",
+      "author": "Zig Ziglar",
+      "points": [
+        "**You do not need to know everything before speaking to people.** Learn enough to begin, then keep improving.",
+        "**Ask before you recommend.** The right product starts with understanding the person.",
+        "**Learn the idea, not just the script.** Natural conversations are easier when you understand what you are trying to achieve.",
+        "**A \"not now\" is not a failure.** Sometimes the useful next step is simply a follow-up later.",
+        "**Your job is to understand the need and help if you can.** Not every conversation has to become a sale."
+      ]
+    },
+    "everydayTools": [
+      {
+        "icon": "📱",
+        "name": "i-Great Partner (IGP)",
+        "desc": "Run quotations & e-submissions",
+        "url": "http://igreatpartner.greateasterntakaful.com/",
+        "external": true
+      },
+      {
+        "icon": "📊",
+        "name": "Prospect Shooting List",
+        "desc": "Google Sheet template to track 40+ names",
+        "url": "https://docs.google.com/spreadsheets/d/1TYirLC7j8F3UYO8gO90-BQrH58Go5tYQ/edit?usp=sharing",
+        "external": true
+      },
+      {
+        "icon": "📝",
+        "name": "Evolusi Knowledge Check",
+        "desc": "Built-in LMS quiz — saves directly to your profile",
+        "url": "#quizzes",
+        "external": false
+      },
+      {
+        "icon": "🎮",
+        "name": "Life SIM! Practice Game",
+        "desc": "Interactive life-events & protection prototype",
+        "url": "https://adulting-life-happens.inboxmunch.chatgpt.site",
+        "external": true
+      }
+    ]
+  },
+  "modules": [
+    {
+      "id": "sales-mindset",
+      "notionId": "26358ebd-2891-8329-9047-01d4f7ee93e5",
+      "slug": "sales-mindset",
+      "title": "Sales & Mindset",
+      "status": "✅ Live",
+      "icon": "🧭",
+      "order": 1,
+      "track": "Start Here",
+      "summary": "Build the right foundation before pressing Send: overcoming hesitation, identity habits, WOOP, and your Week 1 mental game.",
+      "nextSlug": "product-academy",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**Start right here. Take 5 quiet minutes and read this from top to bottom.**" },
+            { "type": "paragraph", "text": "Do not skim this like a school textbook. Grab a notebook or open your phone notes. Everything you build at Icon Legacy starts with what happens inside your head *before* you ever press Send." }
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "You did not come here by accident." },
+        { "type": "paragraph", "text": "You did not join Icon Legacy because you were bored. You did not sign up for Takaful because you love reading brochures at midnight. You came here because something in your life needs to *change*." },
+        { "type": "paragraph", "text": "**Respect to you.** Most people spend their entire lives complaining about their salary and doing *nothing*. You raised your hand and walked into a career where your income depends on your courage, your consistency, and how well you serve real people." },
+        { "type": "paragraph", "text": "**The part nobody warns you about:** You open your prospect list, open WhatsApp, type *\"Hey, long time no talk!\"* ... and delete it. Two hours later you've watched more training videos to feel \"prepared\", and **Messages sent: ZERO.** That knot in your chest at 10pm is not laziness — **it is fear wearing a productivity mask.**" },
+        {
+          "type": "callout",
+          "icon": "🧠",
+          "color": "blue",
+          "title": "What Mindset Actually Is",
+          "blocks": [
+            { "type": "paragraph", "text": "Mindset is not fake positivity or shouting in front of a mirror. It is simply the invisible set of beliefs running in the background of your brain. It decides whether you press Send or close the app — whether one unanswered message ruins your week, or becomes fuel for the next call." }
+          ]
+        },
+        { "type": "divider" },
+        { "type": "heading", "level": 2, "text": "🌱 1. Look at what you ALREADY have" },
+        { "type": "paragraph", "text": "New agents love to tell themselves: *\"I'm starting from zero.\"* Stop. You already have a life story, people who trust you, ears that know how to listen, and a team ready to back you up. The only thing missing right now is *reps*." },
+        {
+          "type": "table",
+          "headers": ["What you already bring today", "What you are still building", "Who you are becoming"],
+          "rows": [
+            ["A real reason to earn, grow, and protect your future", "Connecting that reason to today's small actions", "Someone who keeps moving even when motivation drops"],
+            ["People you know and the ability to genuinely care", "Practice opening an honest work conversation", "An advisor who approaches people with calm respect"],
+            ["Training, scripts, and direct access to your leader", "Explaining protection simply in your own voice", "Real competence clients can feel and trust"],
+            ["Hours you can choose to protect each week", "A simple routine (and how to bounce back when it slips)", "A professional with a week you can repeat and scale"]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "🔥 2. Give your work a reason that actually moves you" },
+        { "type": "paragraph", "text": "Here is the hard truth about Takaful: **\"I want to make extra money\" is too weak.** The first time a friend ignores your message, \"extra money\" will not get you back on the phone. You need a reason you can *feel* in your stomach — paying off bills with breathing room, taking care of your parents without checking your bank balance first, locking in protection for a young family *before* a hospital bill wipes out their savings." },
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "blue",
+          "title": "Framework to Remember: Standards → Beliefs → Strategy",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Standards (What you refuse to accept):** Showing up prepared, explaining honestly, and keeping your word are choices, not talents.",
+                "**Beliefs (The story you tell yourself):** Test *\"I'm bothering people\"* against the truth: *\"I am offering protection people genuinely need, and they are free to say no.\"*",
+                "**Strategy (Your step-by-step path):** Follow the hub scripts, roleplay with your leader, and work the 7-day map."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "✍️",
+          "color": "yellow",
+          "title": "Pause right here. Write this in your own notes:",
+          "blocks": [
+            { "type": "paragraph", "text": "*\"I want this career to help me ______ because ______. This week, I am backing that reason up by finishing my First 7 Days.\"*" }
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "🚀 3. Stop waiting to feel ready! (The Shift)" },
+        {
+          "type": "callout",
+          "icon": "🚫",
+          "color": "red",
+          "title": "HARD STOP: Kill this rookie lie right now.",
+          "blocks": [
+            { "type": "paragraph", "text": "*\"I will start messaging people once I feel confident.\"* That day NEVER comes. Confidence does not show up *before* you hit Send. Confidence is the reward you earn *after* you hit Send with shaky hands and survive." }
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🌱",
+          "color": "blue",
+          "title": "Confidence vs. Competence (Know the difference)",
+          "blocks": [
+            { "type": "paragraph", "text": "**Confidence** is trusting that you can handle whatever happens next. **Competence** is the actual skill you use with a client. You build BOTH through preparation, messy action, and honest feedback, even while your knees are still shaking." }
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "💬 4. Two blue ticks is NOT a verdict on your worth" },
+        { "type": "paragraph", "text": "**Separate the FACT from the STORY.** Fact: *\"They have not replied yet.\"* Story your brain invented: *\"Everyone thinks I'm annoying. I'm not cut out for sales.\"* Your job is NOT to force everyone to say yes — it is to show up respectfully, understand if there is a real gap, and accept a clear \"no\" like a pro." },
+        {
+          "type": "table",
+          "headers": ["What just happened", "The smarter question to ask", "Where to go next"],
+          "rows": [
+            ["You are frozen before sending the first message", "Is my opener short, human, and respectful?", "[Prospecting & Scripts](#module/prospecting-scripts)"],
+            ["They cannot see why protection matters yet", "Did I show the financial risk before pitching a plan?", "[Concept Selling](#module/concept-selling)"],
+            ["They pushed back with an objection", "What are they *actually* worried about underneath?", "[Objection Handling](#module/objection-handling)"]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "🌧️ 5. Plan for Thursday afternoon (when the hype dies)" },
+        { "type": "paragraph", "text": "Day 1 feels exciting. Then **Thursday afternoon** shows up — you're tired, nobody replied since Tuesday, and a voice whispers: *\"Skip today. Start fresh on Monday.\"* Every agent meets Thursday afternoon. What keeps you moving is a backup plan." },
+        {
+          "type": "callout",
+          "icon": "🧩",
+          "color": "blue",
+          "title": "Your Anti-Freeze Tool: WOOP (Wish → Outcome → Obstacle → Plan)",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Wish:** Finish Day 3's 5 to 10 approaches.",
+                "**Outcome:** Picture closing your phone tonight knowing you actually did the work.",
+                "**Obstacle:** Name the trigger that stops you (e.g. rewriting the same WhatsApp line 5 times).",
+                "**Plan (If / Then):** *\"If I catch myself rewriting the same text more than twice, then I will pick one example from the hub, tweak one line so it sounds like me, and hit Send within 60 seconds.\"*"
+              ]
+            }
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "🏁 6. Look at who you will be by Sunday night" },
+        { "type": "paragraph", "text": "By Sunday night, you can walk up to Mushir or your leader and say: *\"Here is my list, here is where people replied, and here is the exact part where I got stuck. Help me fix this.\"* That is how real producers are built — one honest, imperfect week at a time." },
+        {
+          "type": "toggle",
+          "title": "Sources and further reading",
+          "color": "gray",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**Tony Robbins:** Re-Awaken the Giant Within (Standards, beliefs, and strategy framework)",
+                "**James Clear:** [Identity-Based Habits](https://jamesclear.com/identity-based-habits)",
+                "**Gabriele Oettingen:** [WOOP practice resources](https://woopmylife.org/en/practice)",
+                "**Stephen Covey:** [Private Victories](https://content.franklincovey.com/private-victories)",
+                "**Og Mandino:** The Greatest Salesman in the World"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product-academy",
+      "notionId": "de558ebd-2891-829e-9b7a-81decde9c70c",
+      "slug": "product-academy",
+      "title": "Product Academy",
+      "status": "✅ Live",
+      "icon": "📚",
+      "order": 2,
+      "track": "Takaful Products",
+      "summary": "All 8 Great Eastern Takaful plans sorted by category (Medical, Hibah, Savings, Critical Illness), with positioning scripts, PDS & training videos.",
+      "nextSlug": "prospecting-scripts",
+      "blocks": [
+        { "type": "quote", "text": "You don't understand anything until you learn it more than one way.", "author": "Marvin Minsky" },
+        {
+          "type": "callout",
+          "icon": "🌱",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**If you are new, don't try to memorise every feature on your first visit.** Start with four things: **what the product is for, who it may suit, the important trade-offs, and how to explain it simply.** Then come back to the detailed benefits when you need them." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🏥",
+                "color": "blue",
+                "title": "Starting with medical?",
+                "blocks": [
+                  { "type": "paragraph", "text": "Learn **i-Great Evo (MediShield)** and **i-Great Evo (Evolusi)** first. Focus on how the two medical approaches differ and what the client may need to pay themselves." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🧭",
+                "color": "yellow",
+                "title": "Learning the wider product range?",
+                "blocks": [
+                  { "type": "paragraph", "text": "For each product, ask yourself: **What problem does this solve? Who is it for? What would make me choose this instead of another option?**" }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🧩",
+          "color": "gray",
+          "title": "Individual Riders Segment",
+          "blocks": [
+            { "type": "paragraph", "text": "Rider-specific deep-dive pages are queued for future updates. For now, every core base plan below already covers its key attachable riders (i-Protection Booster, i-Saver, i-Provider CI, etc.)." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prospecting-scripts",
+      "notionId": "74258ebd-2891-8347b52c-01c68aa0deb0",
+      "slug": "prospecting-scripts",
+      "title": "Prospecting & Scripts",
+      "status": "✅ Live",
+      "icon": "🎯",
+      "order": 3,
+      "track": "Sales Skills",
+      "summary": "Build your 40-name Shooting List, pick warm/referral/reconnect/cold openers, handle replies naturally, and move toward appointments.",
+      "nextSlug": "concept-selling",
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "💡",
+          "color": "blue",
+          "blocks": [
+            { "type": "paragraph", "text": "**Prospecting gets easier when you stop trying to say the perfect thing.** Your job is to find people, start a normal conversation, understand what matters to them, and decide whether there is anything useful you can help with. You do **not** need to know who will buy before you contact them." }
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "1. Your Prospecting Journey" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              { "type": "callout", "icon": "1️⃣", "color": "gray", "title": "Build Your List", "blocks": [{ "type": "paragraph", "text": "Write down people you could reasonably speak to. Do not decide what they need yet." }] },
+              { "type": "callout", "icon": "2️⃣", "color": "gray", "title": "Choose Your Approach", "blocks": [{ "type": "paragraph", "text": "Warm contact, referral, reconnect or cold contact. Different relationships need different openings." }] },
+              { "type": "callout", "icon": "3️⃣", "color": "gray", "title": "Start the Conversation", "blocks": [{ "type": "paragraph", "text": "Give a little context, ask one easy question, then listen." }] }
+            ],
+            [
+              { "type": "callout", "icon": "4️⃣", "color": "gray", "title": "Understand Their Situation", "blocks": [{ "type": "paragraph", "text": "Use their answer to decide what to ask next. Do not jump straight to a product." }] },
+              { "type": "callout", "icon": "5️⃣", "color": "gray", "title": "Choose the Next Step", "blocks": [{ "type": "paragraph", "text": "More questions, a coverage review, quotation, appointment, or sometimes no action at all." }] },
+              { "type": "callout", "icon": "6️⃣", "color": "gray", "title": "Follow Up Properly", "blocks": [{ "type": "paragraph", "text": "Follow up with a reason. If there is no interest, respect it and move on." }] }
+            ]
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "🚫 Before You Send Anything (Hard Stops)",
+          "color": "red",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Do not start with a brochure.",
+                "Do not send a quotation before understanding what they are looking for.",
+                "Do not explain an entire product through one giant WhatsApp message.",
+                "Ask **one useful question at a time**.",
+                "Speak like yourself. Clear and normal beats sounding like an advertisement.",
+                "If there is no need or no interest, that is okay."
+              ]
+            }
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "2. Build Your Prospect List" },
+        { "type": "paragraph", "text": "**Do not start with \"Who wants Takaful?\"** Start with: **\"Who could I reasonably have a conversation with?\"**" },
+        {
+          "type": "table",
+          "headers": ["Where to look", "Think about…", "Possible starting angle"],
+          "rows": [
+            ["👨‍👩‍👧 Family & relatives", "Siblings, cousins, uncles, married relatives, new parents", "Coverage review, family responsibility, medical"],
+            ["🧑‍🤝‍🧑 Friends", "School, college, gaming, sports, social groups", "Current coverage, medical, starter protection"],
+            ["💼 Work & professional", "Colleagues, ex-colleagues, clients, suppliers", "Company benefits, personal coverage, income risk"],
+            ["🔄 People you lost contact with", "Old classmates, former coworkers, previous customers", "Reconnect first, then see what is relevant"],
+            ["🏪 Business owners & professionals", "Shop owners, SMEs, founders, lawyers, accountants", "Income dependency, family protection, existing coverage"],
+            ["🤝 Referrals", "People introduced by clients, friends or family", "Start from the reason they were introduced"],
+            ["🌐 Public / cold prospects", "Businesses and professionals you can contact appropriately", "Use a clear, relevant reason for reaching out"]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🎯",
+          "color": "green",
+          "title": "20-Minute Prospect List Challenge (Target: 30–40 names)",
+          "blocks": [
+            { "type": "paragraph", "text": "**5 mins:** Family + relatives • **5 mins:** Friends • **5 mins:** People you used to know • **5 mins:** Work, business & community contacts. Write first, sort later!" },
+            { "type": "paragraph", "text": "📊 [Open Prospect Shooting List Spreadsheet](https://docs.google.com/spreadsheets/d/1TYirLC7j8F3UYO8gO90-BQrH58Go5tYQ/edit?usp=sharing)" }
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "3. Choose How to Approach Them" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "🟢 Warm Contact",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Framework:** Context → easy question → listen" },
+                  { "type": "quote", "text": "\"By the way, can I ask you something random? Do you know roughly what your current Takaful or insurance covers?\"" },
+                  { "type": "quote", "text": "\"Eh, random question. You actually know what your current coverage covers or not?\"" },
+                  { "type": "paragraph", "text": "**Life-change version:** \"Since you changed job / got married / had the baby, did you ever check whether your coverage still fits your situation now?\"" },
+                  { "type": "paragraph", "text": "🚫 **Watch out:** Do not begin with \"Can support my business?\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🟡 Reconnect",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Goal:** Reconnect honestly without fake small talk." },
+                  { "type": "quote", "text": "\"Hey [Name], been a while. How have you been? ... By the way, I'm doing Takaful full-time now. I've been helping people review what they already have and what they may be missing. Do you know roughly what your current coverage looks like?\"" },
+                  { "type": "quote", "text": "\"Hey [Name], random message after so long 😂 I'm doing Takaful now and reaching back out to people I know. Have you reviewed your medical or protection coverage recently?\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "🩷 Referral",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Framework:** Who introduced you → why you are reaching out → one question" },
+                  { "type": "quote", "text": "\"Hi [Name], [Agent Name] here from Great Eastern Takaful. [Referrer] mentioned I could reach out to you. They mentioned you might be open to looking at your medical / protection coverage. Is that something you've been thinking about?\"" },
+                  { "type": "paragraph", "text": "🚫 **Watch out:** Keep the introduction accurate — don't claim the referrer said they need insurance unless true." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🔵 Cold Contact",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Framework:** Context → honest reason → permission → one question" },
+                  { "type": "quote", "text": "\"Hi [Name], [Agent Name] here from Great Eastern Takaful. Bit of a random message. I help people review whether their medical and personal coverage still makes sense. Can I ask, are you mainly relying on personal coverage or company benefits at the moment?\"" },
+                  { "type": "quote", "text": "**Business / Professional:** \"Hi [Name], [Agent Name] here from Great Eastern Takaful. I work with professionals and business owners around personal protection and income risk. Can I ask how you currently protect your income if you're unable to work for a long period?\"" }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "4. They Replied — Now Have a Conversation" },
+        {
+          "type": "toggle",
+          "title": "🧭 Questions you can fall back on",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "\"Do you currently have any personal Takaful or insurance?\"",
+                "\"Do you know roughly what it covers?\"",
+                "\"Is your medical coverage personal or mainly from your company?\"",
+                "\"When was the last time you reviewed it?\"",
+                "\"What part of your protection matters most to you right now?\"",
+                "\"Tell me more about that.\""
+              ]
+            }
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "5. Move the Conversation Forward" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "📭 No Reply",
+                "blocks": [
+                  { "type": "quote", "text": "**First follow-up:** \"Hey [Name], just bumping this in case my message got buried 😅 No rush. Did you manage to see it?\"" },
+                  { "type": "quote", "text": "**Second follow-up:** \"Hi [Name], just checking once more before I leave you alone 😂 Is this something you'd still be open to talking about, or better for me to close it for now?\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "💬 They're Interested / Ask for Quotation",
+                "blocks": [
+                  { "type": "quote", "text": "\"Sure. Before I suggest anything, can I understand what you already have first?\"" },
+                  { "type": "quote", "text": "**When sending quote:** \"I'll send it over. The three main things I want you to look at are what the plan is protecting, the main coverage amount, and the monthly contribution.\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "📅 Ask for an Appointment",
+                "blocks": [
+                  { "type": "quote", "text": "\"This will be easier if I show you properly instead of sending ten messages. Can we do 15–20 minutes? Would Tuesday evening or Wednesday afternoon be easier?\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🔁 Follow Up & 🤝 Referrals",
+                "blocks": [
+                  { "type": "quote", "text": "**Follow-up:** \"Hi [Name], last time you wanted a few days to think about the budget. How are you feeling about it now?\"" },
+                  { "type": "quote", "text": "**Referral:** \"Who comes to mind that might benefit from the same kind of review we just did?\"" }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "6. Practice Lab (Try Before You Peek)" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              { "type": "toggle", "title": "Scenario 1 — New Parent", "blocks": [{ "type": "paragraph", "text": "**Situation:** Friend recently had a baby. **Suggested:** \"By the way, since the baby came along, did you ever review whether your current protection still fits everything now?\" Then listen." }] },
+              { "type": "toggle", "title": "Scenario 2 — Old Classmate", "blocks": [{ "type": "paragraph", "text": "**Situation:** Haven't spoken for 3 years. **Suggested:** Reconnect honestly — don't pretend it's a random friendship revival for 12 messages." }] }
+            ],
+            [
+              { "type": "toggle", "title": "Scenario 3 — Company Medical", "blocks": [{ "type": "paragraph", "text": "**Client:** \"I already have company medical.\" **Suggested:** \"Nice, that's a good benefit to have. Do you know roughly what it covers?\"" }] },
+              { "type": "toggle", "title": "Scenario 4 — \"Just Send Me Something\"", "blocks": [{ "type": "paragraph", "text": "**Client:** \"Just send me the quotation.\" **Suggested:** Ask enough to make the quote relevant, highlight the 3 key points, and agree on a follow-up." }] }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concept-selling",
+      "notionId": "0eb58ebd-2891-834f-a2f1-8165f07b5583",
+      "slug": "concept-selling",
+      "title": "Concept Selling",
+      "status": "✅ Live",
+      "icon": "🌱",
+      "order": 4,
+      "track": "Sales Skills",
+      "summary": "Sell the problem you solve, not the product. Master the 10 visual financial-planning concepts and watch real demonstrations.",
+      "nextSlug": "objection-handling",
+      "blocks": [
+        { "type": "quote", "text": "Sell the problem you solve, not the product.", "author": "Anonymous" },
+        {
+          "type": "callout",
+          "icon": "🌱",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**Concept Selling helps the client understand the problem before you introduce a product.** Learn the idea, understand the picture, practise explaining it naturally, then use the client's answers to decide where the conversation should go." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              { "type": "callout", "icon": "🧠", "color": "blue", "title": "The learning flow", "blocks": [{ "type": "paragraph", "text": "**Learn → Understand → Present → Ask → Connect**. Start with the idea. The product comes later." }] }
+            ],
+            [
+              { "type": "callout", "icon": "💬", "color": "yellow", "title": "A simple rule", "blocks": [{ "type": "paragraph", "text": "A concept is not a speech you perform at someone. Show the idea, ask a question, then let the client help shape the conversation." }] }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "🎥 Concept Demonstrations & Training" },
+        { "type": "video", "youtubeId": "y3o_ywnjthQ", "title": "Concept Selling Demo 1" },
+        {
+          "type": "columns",
+          "items": [
+            [{ "type": "video", "youtubeId": "VGMVA0W6EKQ", "title": "Concept Selling Demo 2" }],
+            [{ "type": "video", "youtubeId": "QvEzQPfmwkQ", "title": "Concept Selling Demo 3" }]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🎯",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "**When you watch a demonstration, do not try to copy every word.** Ask yourself: What is the idea? What did the presenter draw? What question made the client think?" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "objection-handling",
+      "notionId": "89558ebd-2891-82de-892f-015e9035fb1b",
+      "slug": "objection-handling",
+      "title": "Objection Handling",
+      "status": "✅ Live",
+      "icon": "🛡️",
+      "order": 5,
+      "track": "Sales Skills",
+      "summary": "The LAER method (Listen, Acknowledge, Empathize, Recommend), 12 real objections, practice drills, and Human Tested Scripts.",
+      "nextSlug": "",
+      "blocks": [
+        { "type": "quote", "text": "Treat objections as requests for further information.", "author": "Brian Tracy" },
+        {
+          "type": "callout",
+          "icon": "💡",
+          "color": "green",
+          "blocks": [
+            { "type": "paragraph", "text": "**You do not need the perfect comeback.** When a client hesitates, slow down and understand what is bothering them first. Help them feel heard, make the concern clearer, and guide them toward the next sensible step." }
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "1. Learn the Method — LAER" },
+        {
+          "type": "callout",
+          "icon": "🧠",
+          "color": "blue",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "**L — Listen:** Let them finish, then ask a simple question to understand what they really mean.",
+                "**A — Acknowledge:** Let them know you heard them. A short \"I understand\" or \"That makes sense\" is enough.",
+                "**E — Empathize:** Show you see why they feel that way. Their concern is reasonable to talk about.",
+                "**R — Recommend:** Once you understand the concern, suggest the next helpful step (adjusting the case, clarifying one point, reviewing existing coverage, or arranging follow-up)."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "Example — What LAER sounds like for \"It's too expensive\"",
+          "color": "gray",
+          "blocks": [
+            { "type": "paragraph", "text": "**L — Listen:** \"Is it more that the monthly amount is difficult right now, or that you're not sure the coverage is worth that amount?\"" },
+            { "type": "paragraph", "text": "**A — Acknowledge:** \"I understand.\"" },
+            { "type": "paragraph", "text": "**E — Empathize:** \"I wouldn't want you taking something that makes your monthly finances uncomfortable either.\"" },
+            { "type": "paragraph", "text": "**R — Recommend:** \"Let's work from an amount you can actually maintain and protect the most important need first.\"" }
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "2. Common Objections — Practise LAER (12 Real Scenarios)" },
+        { "type": "heading", "level": 2, "text": "💰 Budget & Value" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "💸 \"It's Too Expensive\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**What may be going on:** Budget problem, value problem, or comparing proposals." },
+                  { "type": "paragraph", "text": "**L:** \"Is it more that the monthly amount is difficult right now, or that you're not sure the coverage is worth that amount?\"" },
+                  { "type": "paragraph", "text": "**A/E:** \"I understand. I wouldn't want you committing to something that makes your monthly finances uncomfortable either.\"" },
+                  { "type": "paragraph", "text": "**R:** \"Let's work from what feels manageable and protect the most important need first.\"" },
+                  { "type": "paragraph", "text": "🚫 **Avoid:** \"It's only RM200.\" RM200 is never 'only' RM200 when it comes from someone else's wallet." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "💸 \"I Don't Have the Budget Right Now\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**L:** \"Is this more of a temporary situation, or is your monthly budget already quite tight?\"" },
+                  { "type": "paragraph", "text": "**A/E:** \"Understood. I don't want the protection itself to create another financial problem for you.\"" },
+                  { "type": "paragraph", "text": "**R:** \"If you had a small amount available, which financial risk would worry you most? Let's prioritise that, or revisit when timing is better.\"" },
+                  { "type": "paragraph", "text": "🚫 **Avoid:** \"You can't afford not to have Takaful.\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "💸 \"Can You Make It Cheaper?\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**L:** \"Which part matters most to you, and which part are you more flexible about?\"" },
+                  { "type": "paragraph", "text": "**A/E:** \"Can. There's no point giving you a plan that looks good on paper but becomes difficult to maintain every month.\"" },
+                  { "type": "paragraph", "text": "**R:** \"Let's keep the most important protection first, then adjust riders, deductible, or coverage to bring the contribution down.\"" },
+                  { "type": "paragraph", "text": "🚫 **Avoid:** \"Okay, I'll just give you the cheapest plan.\" Cheap ≠ suitable." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "⏳ Delay & Decision" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "🗓️ \"I Need to Think\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**L:** \"What part do you mainly want to think about: the price, the benefits, or whether you need it at all?\"" },
+                  { "type": "paragraph", "text": "**A/E:** \"Of course. It's a financial commitment — I'd rather you be clear than rush it.\"" },
+                  { "type": "paragraph", "text": "**R:** \"Let's clear up that one part first. After that, take the time you need and we'll follow up properly.\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🗓️ \"I Need More Time\" / \"I'll Do It Later\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**L:** \"Is there something you want to settle first, or do you just need more time to look through everything?\"" },
+                  { "type": "paragraph", "text": "**R:** \"Let's agree on a specific time that makes sense for you, and I'll follow up then instead of chasing you randomly.\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "👥 \"I Need to Ask My Spouse\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**L:** \"What do you think your spouse will want to know first: the cost, the coverage, or why you're considering it?\"" },
+                  { "type": "paragraph", "text": "**A/E:** \"Makes sense. This affects both of you anyway, so it's reasonable that your spouse understands it too.\"" },
+                  { "type": "paragraph", "text": "**R:** \"Let's include them in a short joint discussion or give you a simple 3-point summary to share.\"" },
+                  { "type": "paragraph", "text": "🚫 **Avoid:** \"It's your money, you don't need permission.\"" }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "🛡️ Existing Coverage & Alternatives" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "⚖️ \"I Already Have Takaful\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**L:** \"Do you know roughly what your current plan covers?\"" },
+                  { "type": "paragraph", "text": "**A/E:** \"Good actually. If what you already have is doing the job properly, there's no reason to replace it just for the sake of replacing it.\"" },
+                  { "type": "paragraph", "text": "**R:** \"Let's review it first. If it already covers what you need, I'll tell you. If there's a gap, we only look at that gap.\"" }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🏢 \"My Company Already Covers Me\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**L:** \"Do you know what your company plan covers and what happens to it if you change jobs?\"" },
+                  { "type": "paragraph", "text": "**R:** \"Let's use the company coverage as your first layer, then only look at anything you may still want personally.\"" }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "🔍 \"I'm Comparing With Another Plan\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**L:** \"What caught your attention most: the price, the benefits, the company, or something else?\"" },
+                  { "type": "paragraph", "text": "**A/E:** \"Good, you should compare. It's a long-term commitment.\"" },
+                  { "type": "paragraph", "text": "**R:** \"Let's compare the parts that matter to you side by side so you can see which option actually fits you better.\"" }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "🤝 Trust & Confidence" },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "🤨 \"I Don't Trust Insurance / Takaful\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**L:** \"Was it something you experienced yourself, or something that happened to someone you know?\"" },
+                  { "type": "paragraph", "text": "**A/E:** \"Fair enough. If I had a bad experience or saw someone close go through one, I'd be cautious too.\"" },
+                  { "type": "paragraph", "text": "**R:** \"Let's go through what actually happened and I'll explain clearly. I won't promise something I can't guarantee.\"" },
+                  { "type": "paragraph", "text": "🚫 **Avoid:** \"Great Eastern always pays.\" Never promise claim approval." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🌱 \"I'm Young and Healthy\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**L:** \"What makes you feel it would be better to wait for now?\"" },
+                  { "type": "paragraph", "text": "**R:** \"Since you're healthy now, let's look at what protection makes sense while you still have full options, working from what fits your budget.\"" },
+                  { "type": "paragraph", "text": "🚫 **Avoid:** \"Young people get cancer too.\" True, but terrible sales conversation." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "📄 \"Just Send Me the Quotation\"",
+                "blocks": [
+                  { "type": "paragraph", "text": "**L:** \"Sure. Before I send it, what are you mainly going to look at later: the price or the benefits?\"" },
+                  { "type": "paragraph", "text": "**R:** Highlight only 3 things: (1) What problem it solves, (2) Main coverage amount, (3) Contribution — and agree on a follow-up time." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 1, "text": "3. Practice Lab & Human Tested Scripts" },
+        {
+          "type": "toggle",
+          "title": "🎭 4 Practice Drills (Read Client Line → Practise Out Loud → Check Direction)",
+          "color": "gray",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "**Budget:** \"Honestly, RM200 plus every month is too much for me.\" → Confirm affordability, identify largest protection need, resize rather than forcing.",
+                "**Delay:** \"Let me think about it first.\" → Acknowledge time needed, clarify what specifically they want to think about.",
+                "**Existing Coverage:** \"I already have insurance from another company.\" → Treat existing plan as an asset; review first, recommend only for genuine gaps.",
+                "**Trust:** \"Insurance companies always find a way not to pay.\" → Don't defend the industry; ask about the story behind it."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "🧪 Human Tested Scripts (Extra Assertive References)",
+          "color": "yellow",
+          "blocks": [
+            { "type": "paragraph", "text": "Kept as extra references from real sales situations. For day-to-day Takaful conversations, **LAER** remains your primary foundation." },
+            { "type": "paragraph", "text": "**\"I'm going to wait\":** \"No matter how long you wait, you'll still be answering the same three questions: (1) Is this the right product? (2) Can you afford it? (3) Am I the kind of person you want to do business with?\"" },
+            { "type": "paragraph", "text": "**\"That's just sales talk\":** \"Yes, I'm a salesperson. That doesn't change the facts of X, Y, and Z — let's check the facts you can verify yourself.\"" },
+            { "type": "paragraph", "text": "**\"Are you pressuring me?\":** \"If I was pressuring you, you wouldn't need to ask. Please don't confuse my clarity and belief in this plan with pressure.\" (Lower tension immediately and check their tone.)" }
+          ]
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "igreat-evo-evolusi",
+      "notionId": "3bf58ebd-2891-80fb-a0a8-ca78dcf98368",
+      "slug": "igreat-evo-evolusi",
+      "name": "i-Great Evo (Evolusi)",
+      "segment": "Medical",
+      "summary": "High-limit medical protection (RM1.5M / RM2M OAL) built around The Great Journey guided clinic & hospital pathway, with yearly deductible.",
+      "youtubeId": "R27Xb7LLb88",
+      "downloads": [
+        { "label": "i-Great Evolusi Training Slides", "url": "https://drive.google.com/file/d/1liDerX74MTuHu8HwpcSjU1EAXi2hWFlf/view?usp=sharing", "note": "Internal product learning & revision" },
+        { "label": "Product Disclosure Sheet (PDS)", "url": "https://drive.google.com/file/d/1peUlYKrJn8Kb49Rb6GyXwG0xHBff-vwH/view?usp=sharing", "note": "Official terms, exclusions & charges" },
+        { "label": "Product Brochure", "url": "https://drive.google.com/file/d/1t-MXfG5l49cfhBqEqHFWCyVmDCTTAx8i/view?usp=sharing", "note": "Simplified client overview" }
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "purple",
+          "title": "i-Great Evo (i-Medi Evolusi) at a glance",
+          "blocks": [
+            { "type": "paragraph", "text": "i-Great Evo + i-Medi Evolusi Rider is a high-limit medical protection plan built around a guided healthcare pathway called **The Great Journey**. It rewards clients for following the recommended care pathway while still providing strong hospital protection." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "❓",
+                "color": "green",
+                "title": "What i-Medi Evolusi is",
+                "blocks": [
+                  { "type": "paragraph", "text": "Designed around **The Great Journey** (selected clinics and hospitals). For non-emergency cases: **Feel unwell → visit Great Journey clinic → get assessed → treat early → hospital referral if medically needed.** Following this pathway lowers co-payment." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🎯",
+                "color": "green",
+                "title": "Best For",
+                "blocks": [
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Clients wanting a **higher annual medical limit** (RM1.5M / RM2M)",
+                      "Comfortable using participating clinics & hospitals for non-emergencies",
+                      "Want **per-certificate-year deductible** (not per disability)",
+                      "Want selected outpatient illnesses covered before hospitalisation"
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "Key Benefits & Features" },
+        {
+          "type": "table",
+          "headers": ["Plan", "Room & Board", "Overall Annual Limit", "Deductible Options (Per Certificate Year)"],
+          "rows": [
+            ["**Plan 150**", "RM150/day (can grow 20% every 5 claim-free yrs, up to 5x)", "**RM1,500,000**", "RM500 | RM3,000 | RM20,000 (with retirement option)"],
+            ["**Plan 200**", "RM200/day (up to RM400 after 5 increments)", "**RM2,000,000**", "RM500 | RM3,000 | RM20,000 (with retirement option)"]
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "toggle",
+                "title": "🔄 Lower Co-Takaful Under The Great Journey",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Outpatient at Great Journey clinic:** **5% co-takaful, up to RM500 per rider certificate year.** Outside TGJ: **20% co-takaful.**" },
+                  { "type": "paragraph", "text": "**Non-emergency hospital outside TGJ:** additional **20% co-takaful, capped at RM20,000 per year**, net of deductible." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🩺 Selected Outpatient Illnesses",
+                "blocks": [
+                  { "type": "paragraph", "text": "Covers selected conditions such as Dengue, Zika, Chikungunya, Influenza A & B, HFMD, Bronchitis, Pneumonia, Acute Gastroenteritis*, Acute Bronchiolitis*, Acute Sinusitis*, Acute Tonsillitis*." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "toggle",
+                "title": "🚨 Emergency & Deductible Waivers",
+                "blocks": [
+                  { "type": "paragraph", "text": "For genuine emergencies (heart attack, stroke, severe head trauma, uncontrolled bleeding, acute appendicitis, airway obstruction), go **directly to hospital** — deductible and co-takaful may be waived subject to doctor assessment. Also waived for eligible cancer follow-up, kidney dialysis, and Government Healthcare Facilities." }
+                ]
+              },
+              {
+                "type": "toggle",
+                "title": "🧓 RM20,000 Deductible With Retirement Option",
+                "blocks": [
+                  { "type": "paragraph", "text": "For entries age 50 next birthday or younger, the RM20,000 deductible automatically reduces to **RM500** before the anniversary at age 60 next birthday, with no change in contribution simply due to the transition." }
+                ]
+              }
+            ]
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "How to Position & Common Objections" },
+        {
+          "type": "callout",
+          "icon": "🎯",
+          "color": "yellow",
+          "title": "Core Positioning Idea",
+          "blocks": [
+            { "type": "paragraph", "text": "**Don't open with RM2 million.** Start with: *\"Medical cards are changing because medical costs keep rising. Evolusi gives you a much bigger annual medical limit, and in return there's a preferred way to use the healthcare system so costs stay sustainable.\"*" }
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "⚖️ Quick Guide: Evolusi vs MediShield",
+          "color": "purple",
+          "blocks": [
+            {
+              "type": "table",
+              "headers": ["Feature", "Evolusi", "MediShield"],
+              "rows": [
+                ["Medical Structure", "Overall Annual Limit (RM1.5M / RM2M)", "Overall Medical Limit (RM100k) + 20% co-takaful beyond OML"],
+                ["Room & Board", "RM150 / RM200", "RM150 (Plan 150)"],
+                ["Deductible Basis", "**Per rider certificate year** (RM500 / RM3k / RM20k)", "**Per disability** (RM500 / RM1k / RM2k / RM5k)"],
+                ["The Great Journey", "**Yes** (guided pathway, lower co-takaful)", "No"]
+              ]
+            }
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "💬 Common Objections (TGJ, Emergency, RM20k Deductible)",
+          "color": "orange",
+          "blocks": [
+            { "type": "paragraph", "text": "**\"Why must I follow TGJ?\"** → It's there to control unnecessary costs; you can still go outside TGJ for non-emergencies, just with additional co-takaful." },
+            { "type": "paragraph", "text": "**\"RM20,000 deductible is crazy.\"** → Then don't recommend RM20k! Never sell RM20k just for a cheaper monthly quote if the client can't produce RM20k at claim time." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igreat-evo-medishield",
+      "notionId": "3bf58ebd-2891-802c-97b8-f1724c8729c8",
+      "slug": "igreat-evo-medishield",
+      "name": "i-Great Evo (MediShield)",
+      "segment": "Medical",
+      "summary": "Core flexible medical card (2026 Plan 150: RM150 R&B, RM100k OML + 20% co-takaful beyond OML) without a mandatory care pathway.",
+      "youtubeId": "",
+      "downloads": [
+        { "label": "i-Great Evo Training Slides", "url": "https://drive.google.com/file/d/1yKKCSGOsb0hRdfok5mAQGW1Z9lhkvTol/view?usp=sharing", "note": "Main lesson slides (no video yet)" },
+        { "label": "Product Disclosure Sheet (PDS)", "url": "https://drive.google.com/file/d/1KWmwKI9Gk39DIvimw4J2HU78U0yulLng/view?usp=sharing", "note": "Check latest 2026 terms & exclusions" },
+        { "label": "Product Brochure", "url": "https://drive.google.com/file/d/1nCeDtAHTx55QfsHt5QO6oswcBuw2SNXZ/view?usp=sharing", "note": "Client-friendly summary" }
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "purple",
+          "title": "i-Great Evo (MediShield) at a glance",
+          "blocks": [
+            { "type": "paragraph", "text": "Under the current 2026 structure, MediShield is the more basic medical option offered as **Plan 150** (**RM150 Room & Board**, **RM100,000 Overall Medical Limit**) with deductible choices (**RM500 | RM1,000 | RM2,000 | RM5,000**). Note: Old Plan 200/300 & Booster riders are no longer part of current new business." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "📈",
+                "color": "blue",
+                "title": "Growing Limits (No-Claim Conditions)",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Room & Board:** Increases 20% every 5 certificate years (up to 5x, from RM150 up to RM300)." },
+                  { "type": "paragraph", "text": "**OML:** Increases 10% every 2 certificate years up to **RM300,000**." },
+                  { "type": "paragraph", "text": "**Beyond OML:** Client pays **20% co-takaful**, GETB pays remaining eligible portion. No overall lifetime limit." }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🎯",
+                "color": "green",
+                "title": "Best For",
+                "blocks": [
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "First personal medical card instead of relying only on company benefits",
+                      "Clients wanting higher deductible (e.g. RM2k–RM5k) alongside company medical",
+                      "Clients who prefer no Great Journey pathway rule"
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🎯",
+          "color": "yellow",
+          "title": "Core Positioning",
+          "blocks": [
+            { "type": "paragraph", "text": "*\"The main purpose of this plan is simple — if you need private hospital treatment, you don't want your savings to suddenly become your hospital fund.\"*" }
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "💬 Common Objections (Deductible, RM100k OML, Company Card)",
+          "color": "orange",
+          "blocks": [
+            { "type": "paragraph", "text": "**\"RM100,000 limit sounds low.\"** → Be honest: excess above OML moves into 20% co-takaful, so compare honestly with Evolusi or Signature if they want a larger annual buffer." },
+            { "type": "paragraph", "text": "**\"Can I just take the cheapest deductible?\"** → Gently clarify: the *higher* deductible gives the cheaper monthly contribution because you take more initial cost." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igreat-evo-signature",
+      "notionId": "3d658ebd-2891-81f3-9d5e-d1a6dedf3900",
+      "slug": "igreat-evo-signature",
+      "name": "i-Great Evo (i-Medi Signature)",
+      "segment": "Medical",
+      "summary": "High-limit medical protection (RM2M / RM3M OAL, RM250/RM400 R&B) with full hospital freedom and TGJ deductible discounts.",
+      "youtubeId": "",
+      "downloads": [],
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "purple",
+          "title": "i-Great Evo (i-Medi Signature) at a glance",
+          "blocks": [
+            { "type": "paragraph", "text": "High-limit medical protection designed for clients who want higher Room & Board (**Plan 250 = RM2M OAL**, **Plan 400 = RM3M OAL**) and **freedom in hospital choice**. Following The Great Journey is **not mandatory** — TGJ simply gives a discounted deductible." }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Standard Deductible (Per Cert Year)", "Discounted Deductible at TGJ Hospital"],
+          "rows": [
+            ["RM1,000", "**RM500**"],
+            ["RM3,000", "**RM1,500**"],
+            ["RM20,000 (reduces to RM1,000 at age 60)", "**RM15,000** (reduces to RM500 at TGJ at age 60)"]
+          ]
+        },
+        {
+          "type": "toggle",
+          "title": "⚠️ Important Product Rules (Full Underwriting & Waiting Periods)",
+          "color": "red",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "Full-underwriting rider (30-day general illness waiting period; 120-day specified illness waiting period).",
+                "Cannot co-exist with MediShield or Evolusi on the same certificate.",
+                "Covers **19 Advanced Medical Treatments** (check latest product appendix).",
+                "Upgrades from MediShield use current attained age and reset 30/120-day waiting periods on upgraded benefits."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igreat-nova",
+      "notionId": "3b458ebd-2891-8035-b192-c7089dfe100e",
+      "slug": "igreat-nova",
+      "name": "i-Great Nova",
+      "segment": "Hibah",
+      "summary": "Core Hibah & family protection plan (from RM250,000 Basic Sum Covered) with optional growing protection booster and Hajj/Umrah benefit.",
+      "youtubeId": "EKhFIm6vl7U",
+      "downloads": [
+        { "label": "i-Great Nova Training Slides", "url": "https://drive.google.com/file/d/1gmwbuL1jrb2QQJwRMTPCE08MaWrFUSEV/view?usp=sharing", "note": "Slides & rider explanations" },
+        { "label": "Product Disclosure Sheet (PDS)", "url": "https://drive.google.com/file/d/1vn9XmtltOyGqIM4pEwx8ZsiO38swMHUr/view?usp=sharing", "note": "Terms, exclusions & charges" },
+        { "label": "Product Brochure", "url": "https://drive.google.com/file/d/1572RLv2mPlQ8lrTR5p6LHIDN8hUEZjDW/view?usp=sharing", "note": "Client overview" }
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "purple",
+          "title": "i-Great Nova at a glance",
+          "blocks": [
+            { "type": "paragraph", "text": "Family protection, Hibah & legacy planning built around Death and TPD coverage starting from **RM250,000 Basic Sum Covered**. Coverage up to age 60, 70, or 80 with 10-year, 20-year, or full-pay contribution options." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🛡️",
+                "color": "blue",
+                "title": "Built-In Highlights",
+                "blocks": [
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "Minimum **RM250,000** Basic Sum Covered",
+                      "**RM2,000** Additional Compassionate Benefit upon death",
+                      "**+100% BSC** additional payout for qualifying non-accidental death during **Hajj / Umrah**",
+                      "Auto-extension available beyond original expiry age"
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🧩",
+                "color": "green",
+                "title": "Key Optional Riders",
+                "blocks": [
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "**i-Protection Booster Rider:** Increases rider sum covered by 100% every 5 years (up to 9x)",
+                      "**i-Additional Lifetime CI Term Rider** + **i-Provider CI** (waives future contributions)",
+                      "**i-Accidental Death Benefit** & **i-Saver Rider** (95% allocated)"
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "🎯",
+          "color": "yellow",
+          "title": "Positioning Tip",
+          "blocks": [
+            { "type": "paragraph", "text": "Don't sell RM500,000 as a giant abstract number. Sell **years of financial breathing room** for household expenses, mortgage, and children's education if the breadwinner's income stops." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igreat-chinta",
+      "notionId": "3bf58ebd-2891-80c6-87c3-c028a0e24604",
+      "slug": "igreat-chinta",
+      "name": "i-Great Chinta",
+      "segment": "Hibah",
+      "summary": "High-protection Hibah plan for large family & debt coverage, featuring RM5,000 compassionate benefit and 5%/8% 5-year Loyalty Benefit.",
+      "youtubeId": "gLYprduNuWA",
+      "downloads": [
+        { "label": "i-Great Chinta Training Slides", "url": "https://drive.google.com/file/d/1S_1esphw6ZyYP2-gZ374jZ-YUSIw5ZWf/view?usp=drive_link", "note": "Slides & revision" },
+        { "label": "Product Disclosure Sheet (PDS)", "url": "https://drive.google.com/file/d/1q-1x0jbBdnAKrZI7uqpNjrYB16j0vwlO/view?usp=sharing", "note": "Terms & charges" },
+        { "label": "Product Brochure", "url": "https://drive.google.com/file/d/1bncWWEvNqf9-ilK37q_w5O0NnDQ1St3B/view?usp=sharing", "note": "Client overview" }
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "purple",
+          "title": "i-Great Chinta at a glance",
+          "blocks": [
+            { "type": "paragraph", "text": "A protection-first Takaful plan built for clients who want a **large Basic Sum Covered** for Death & TPD (up to RM8M overall TPD limit), flexible 5/10/20-year or full-pay terms, and optional CI or i-Saver riders." }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🎁",
+                "color": "blue",
+                "title": "Unique Chinta Highlights",
+                "blocks": [
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "**RM5,000 Compassionate Benefit** payable upon satisfactory proof of death",
+                      "**Loyalty Benefit** every 5th certificate year (5% annualised basic contribution below RM1M BSC; **8% for RM1M and above**)",
+                      "**+100% BSC** additional non-accidental Hajj/Umrah death benefit",
+                      "Builds cash value in PIA (+ PUA if i-Saver attached)"
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🎯",
+                "color": "yellow",
+                "title": "How to Position Chinta",
+                "blocks": [
+                  { "type": "paragraph", "text": "**Start with the family, not the RM800,000 figure.** Example: RM6,000/month family expenses → RM800,000 covers roughly 11 years of today's expenses before debts and education." },
+                  { "type": "paragraph", "text": "Always explain Hibah/nomination properly without making blanket promises like 'bypasses everything automatically'." }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igreat-mega-plus",
+      "notionId": "3bf58ebd-2891-80d9-af3f-e6fad6b2bca3",
+      "slug": "igreat-mega-plus",
+      "name": "i-Great Mega Plus",
+      "segment": "Hibah",
+      "summary": "Investment-linked Takaful combining immediate Death/TPD protection (up to 300% accidental death) with Shariah-compliant PUA fund growth.",
+      "youtubeId": "",
+      "downloads": [
+        { "label": "i-Great Mega Plus Training Slides", "url": "https://drive.google.com/file/d/16MtwBuTu9lzg17tLdU6Aei2YW8VI5IHG/view?usp=sharing", "note": "Slides & fund mechanics" },
+        { "label": "Official GETB PDS (PDF)", "url": "https://www.greateasterntakaful.com/content/dam/corp-site/takaful/geltk/i-great-mega-plus/getb-mktg-pd-i-great-mega-plus-pds.pdf", "note": "Official GETB PDS" },
+        { "label": "Product Brochure", "url": "https://drive.google.com/file/d/1Wjs7iW-u0E-QWVcd-mMr2u5VE4Z3Oa5B/view?usp=drive_link", "note": "Client overview" }
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "purple",
+          "title": "i-Great Mega Plus at a glance",
+          "blocks": [
+            { "type": "paragraph", "text": "An **investment-linked Takaful (ILP)** plan combining Death/TPD protection (higher of Basic Sum Covered or Total Account Value in PUA) with Shariah-compliant funds. **Never sell it as a pure investment fund** — its primary job is protection + long-term investment account." }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Feature", "Details"],
+          "rows": [
+            ["Accidental Death (before age 70)", "100% BSC (Malaysia) • 200% BSC (specified public conveyance) • 300% BSC (outside Malaysia)"],
+            ["Compassionate Benefit", "RM5,000 per certificate"],
+            ["Loyalty & Maturity Booster", "5% annual Basic Contribution every 5th yr (no partial surrender); 1% BSC Maturity Booster"],
+            ["No-Lapse Facility", "First 6 certificate years (if contributions paid up to date & no partial surrender)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "⚠️",
+          "color": "yellow",
+          "title": "Agent Compliance Reminder",
+          "blocks": [
+            { "type": "paragraph", "text": "Investment returns are **not guaranteed** and PUA values can rise or fall. Partial withdrawals can reduce Basic Sum Covered and long-term sustainability." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igreat-majestik",
+      "notionId": "3bf58ebd-2891-80dd-a0ac-f82549b43956",
+      "slug": "igreat-majestik",
+      "name": "i-Great Majestik",
+      "segment": "Savings",
+      "summary": "Traditional Savings Hybrid Takaful (GIO) with yearly Investment Boosters, Early Enhancer Bonus, and up to 400% Maturity Booster.",
+      "youtubeId": "AeOHtwp8PYs",
+      "downloads": [
+        { "label": "i-Great Majestik Slides", "url": "https://drive.google.com/file/d/1wK89kX504Ow1fQekYBOAWtr9Ns_VDCJ6/view?usp=sharing", "note": "Training slides" },
+        { "label": "Product Disclosure Sheet (PDS)", "url": "https://drive.google.com/file/d/1nnMkTP6R1dpTGveJtXG4U4dLv91o58Wb/view?usp=sharing", "note": "Official terms" },
+        { "label": "Product Brochure", "url": "https://drive.google.com/file/d/1paine8DCSRTV3i5ewm7x6iny_fgk_5Nr/view?usp=sharing", "note": "Client overview" }
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "purple",
+          "title": "i-Great Majestik at a glance",
+          "blocks": [
+            { "type": "paragraph", "text": "A Traditional Savings Hybrid **Guaranteed Issuance Offer (GIO)** Takaful plan built for disciplined long-term goals (education, extra retirement bucket, future lump sum) with built-in protection." }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": ["Contribution / Coverage Term", "Maturity Booster (% of annual Basic Contribution)"],
+          "rows": [
+            ["3 Pay 10", "80%"],
+            ["5 Pay 15", "95%"],
+            ["10 Pay 20", "300%"],
+            ["10 Pay 25", "330%"],
+            ["20 Pay 30", "400%"]
+          ]
+        },
+        {
+          "type": "callout",
+          "icon": "📈",
+          "color": "blue",
+          "title": "Yearly Bonuses & Reminders",
+          "blocks": [
+            { "type": "paragraph", "text": "**Early Enhancer Bonus:** 5% at end of Years 1 & 2. **Investment Booster:** 5% (Yrs 1–5), 10% (Yrs 6–10), 20% (later yrs), 30% (Yrs 26–30 for 20Pay30). **Warning:** Missed boosters due to late contributions are **not back-paid**." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "igreat-yaqeen",
+      "notionId": "3bf58ebd-2891-80b1-b6a5-deee0eee2a13",
+      "slug": "igreat-yaqeen",
+      "name": "i-Great Yaqeen",
+      "segment": "Critical Illness",
+      "summary": "Dedicated Critical Illness lump-sum cash protection (50 Adult CIs + 11 Child CIs) plus RM10,000 ICU Essential Care Benefit up to age 80.",
+      "youtubeId": "YmCwmB5exLg",
+      "downloads": [
+        { "label": "i-Great Yaqeen Training Slides", "url": "https://drive.google.com/file/d/1vK4zgrDPdUCkl44rYfKc3wBe5b-vE1Cl/view?usp=sharing", "note": "Training slides" },
+        { "label": "Product Disclosure Sheet (PDS)", "url": "https://drive.google.com/file/d/1ZK2KG4efgxM4q5-ywXZtdZuRM2GoZ2lD/view?usp=sharing", "note": "Official terms & CI definitions" },
+        { "label": "Product Brochure", "url": "https://drive.google.com/file/d/1WBTH80kp0ACCSDyZrK9ObAPizZunxrrY/view?usp=sharing", "note": "Client overview" }
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🧭",
+          "color": "purple",
+          "title": "i-Great Yaqeen at a glance",
+          "blocks": [
+            { "type": "paragraph", "text": "A dedicated Critical Illness plan giving the client a **lump sum of cash** (min RM100,000 BSC, coverage to age 80) to replace lost income and pay living commitments during serious illness — because a medical card pays the hospital, **Yaqeen pays the client.**" }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [
+              {
+                "type": "callout",
+                "icon": "🩺",
+                "color": "blue",
+                "title": "Core Coverage & Waiting Periods",
+                "blocks": [
+                  {
+                    "type": "list",
+                    "ordered": false,
+                    "items": [
+                      "**50 Adult Critical Illnesses** (ages 1–18 capped at 50% BSC for 11 Child CIs)",
+                      "**Angioplasty:** 10% BSC up to RM25,000 (reduces remaining BSC)",
+                      "**Waiting periods:** 30 days (general) / **60 days** (Cancer, Heart Attack, CABG, Coronary Artery Disease, Angioplasty)"
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "icon": "🚑",
+                "color": "green",
+                "title": "Essential Care Benefit (ICU)",
+                "blocks": [
+                  { "type": "paragraph", "text": "**RM10,000 lump sum** if admitted to ICU for **5+ consecutive days** (up to **2x per lifetime**, 12+ months apart, different event). Does **not** reduce Basic Sum Covered." }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "circle-of-life",
+      "notionId": "9b858ebd-2891-8399-93a7-81849c0f9536",
+      "slug": "circle-of-life",
+      "name": "Circle Of Life",
+      "bestFor": "Universal Concept",
+      "keyQuestion": "How many years do we actually have to earn?",
+      "category": "Start Here",
+      "isStarter": true,
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🌍",
+          "color": "blue",
+          "blocks": [
+            { "type": "paragraph", "text": "**Best For:** Universal / Full Financial Planning • **Key Question:** How many of your years are actually income-earning years? • **Source:** Adapted from Dr. Sanjay Tolani's 28,000 Days concept." }
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "1. The Big Idea & Visual (4 Stages)" },
+        { "type": "paragraph", "text": "A person may live roughly **28,000 days** (80 years), split into four 20-year stages: **0–20 Learn**, **20–40 Earn & Build**, **40–60 Earn & Grow**, **60–80 Retire & Enjoy**. Only the middle portion earns income, yet that income supports today's life, family, medical needs, children, and retirement." },
+        {
+          "type": "toggle",
+          "title": "▶ Example Presentation (Under 5 Minutes)",
+          "blocks": [
+            { "type": "quote", "text": "\"Can I show you something simple about how our earning years actually work? Let's use 80 years as an easy example — roughly 28,000 days.\"" },
+            { "type": "list", "ordered": true, "items": ["Draw one large circle and divide into 4 life stages.", "Highlight the working years in the middle.", "Ask what the client's income currently supports and write their answers around the circle."] },
+            { "type": "quote", "text": "\"Now that we can see what your income is supporting, let's look at which areas are already taken care of and which ones may still need attention.\"" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medical-protection",
+      "notionId": "3c058ebd-2891-8062-94e6-cf95e3455d80",
+      "slug": "medical-protection",
+      "name": "Medical Protection",
+      "bestFor": "Medical / Savings Protection",
+      "keyQuestion": "If a large medical bill happened tomorrow, which pool of money would pay for it?",
+      "category": "Start Here",
+      "isStarter": true,
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🏥",
+          "color": "blue",
+          "blocks": [
+            { "type": "paragraph", "text": "**Best For:** Medical / Savings Protection • **Key Question:** If a large medical bill happened tomorrow, which pool of money would pay for it?" }
+          ]
+        },
+        { "type": "heading", "level": 2, "text": "The Big Idea: Draw 3 Money Pots" },
+        { "type": "paragraph", "text": "Draw **Emergency Fund**, **Medical Costs**, and **Future Goals**. Without medical protection, a RM40,000 hospital bill drains RM50,000 of hard-earned savings down to RM10,000. Medical protection keeps your savings doing their original job." },
+        {
+          "type": "toggle",
+          "title": "▶ Example Presentation",
+          "blocks": [
+            { "type": "quote", "text": "\"The question isn't only whether you *can* pay a hospital bill. It's whether you want your savings to become your hospital account.\"" },
+            { "type": "quote", "text": "\"Let's first see what your current coverage already handles, then we can decide whether there is actually a gap worth solving.\"" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emergency-fund-vs-insurance",
+      "notionId": "3c058ebd-2891-8084-aa99-e1be4c2a347a",
+      "slug": "emergency-fund-vs-insurance",
+      "name": "Emergency Fund Vs Insurance",
+      "bestFor": "Savings / Protection",
+      "keyQuestion": "Which risks should your savings handle, and which risks could overwhelm your savings?",
+      "category": "Start Here",
+      "isStarter": true,
+      "blocks": [
+        {
+          "type": "callout",
+          "icon": "🛟",
+          "color": "blue",
+          "blocks": [
+            { "type": "paragraph", "text": "**Best For:** Clients who say \"I already have savings\" • **Key Question:** Which risks should your savings handle, and which risks could overwhelm your savings?" }
+          ]
+        },
+        {
+          "type": "columns",
+          "items": [
+            [{ "type": "callout", "icon": "💰", "color": "green", "title": "Emergency Fund", "blocks": [{ "type": "paragraph", "text": "**Smaller / Short-term / Manageable:** Repairs, temporary cash gaps, RM1k–RM5k shocks." }] }],
+            [{ "type": "callout", "icon": "🛡️", "color": "blue", "title": "Protection", "blocks": [{ "type": "paragraph", "text": "**Large / Severe / Disruptive:** Major medical bills, serious illness, loss of income (RM50k–RM200k+)." }] }]
+          ]
+        },
+        {
+          "type": "quote",
+          "text": "\"Having emergency savings is a really good thing. The question is simply what size of problem you want those savings responsible for.\""
+        }
+      ]
+    },
+    {
+      "id": "fathers-concept",
+      "notionId": "3c058ebd-2891-80bc-b484-c30f0d5f57b5",
+      "slug": "fathers-concept",
+      "name": "Father's Concept",
+      "bestFor": "Breadwinners / Families",
+      "keyQuestion": "If your income stopped, who would take over its job?",
+      "category": "Family & Income",
+      "isStarter": false,
+      "blocks": [
+        { "type": "callout", "icon": "👨‍👩‍👧", "color": "blue", "blocks": [{ "type": "paragraph", "text": "**Key Question:** If your income stopped, who would take over its job? • **Pairs with:** i-Great Nova, i-Great Chinta, i-Great Yaqeen." }] },
+        { "type": "paragraph", "text": "Use this concept with breadwinners to separate the *person* from the *income stream* their family relies on every month for housing, food, school fees, and parents' allowance." }
+      ]
+    },
+    {
+      "id": "debt-cancellation",
+      "notionId": "3c058ebd-2891-8096-b131-f23f0a83b31b",
+      "slug": "debt-cancellation",
+      "name": "Debt Cancellation",
+      "bestFor": "Families / Debt",
+      "keyQuestion": "If your income disappeared, what would happen to the debts that remain?",
+      "category": "Family & Income",
+      "isStarter": false,
+      "blocks": [
+        { "type": "callout", "icon": "🏠", "color": "blue", "blocks": [{ "type": "paragraph", "text": "**Key Question:** If your income disappeared, what would happen to the debts that remain? • **Pairs with:** i-Great Nova, i-Great Chinta." }] },
+        { "type": "paragraph", "text": "Connects mortgages, car financing, personal loans, and business obligations to an immediate Hibah lump sum so the family isn't forced to liquidate assets at a loss." }
+      ]
+    },
+    {
+      "id": "life-four-needs",
+      "notionId": "afd58ebd-2891-8258-8835-8119a1d643a1",
+      "slug": "life-four-needs",
+      "name": "L.I.F.E - Four Needs",
+      "bestFor": "Universal / Needs Overview",
+      "keyQuestion": "Which part of your financial L.I.F.E. feels least prepared right now?",
+      "category": "Family & Income",
+      "isStarter": false,
+      "blocks": [
+        { "type": "callout", "icon": "🧭", "color": "blue", "blocks": [{ "type": "paragraph", "text": "**Key Question:** Which part of your financial L.I.F.E. feels least prepared right now?" }] },
+        { "type": "paragraph", "text": "A quick diagnostic overview helping clients identify which pillar — Liability, Income replacement, Final expenses/medical, or Education/Future goals — needs priority attention." }
+      ]
+    },
+    {
+      "id": "roots-and-trees",
+      "notionId": "56e58ebd-2891-834b-b05e-810ca9aa9166",
+      "slug": "roots-and-trees",
+      "name": "Roots & Trees",
+      "bestFor": "Retirement / Beginner",
+      "keyQuestion": "When you retire, what will support the lifestyle you want every month?",
+      "category": "Retirement",
+      "isStarter": false,
+      "blocks": [
+        { "type": "callout", "icon": "🌳", "color": "green", "blocks": [{ "type": "paragraph", "text": "**Key Question:** When you retire, what will support the lifestyle you want every month? • **Pairs with:** i-Great Majestik, i-Great Mega Plus." }] },
+        { "type": "paragraph", "text": "Visualises building strong financial roots during working years so the tree can provide steady fruit (monthly retirement income) later." }
+      ]
+    },
+    {
+      "id": "technical-retirement",
+      "notionId": "3c058ebd-2891-80ac-9492-f485cd87535a",
+      "slug": "technical-retirement",
+      "name": "Technical Retirement Concept",
+      "bestFor": "Analytical / Retirement",
+      "keyQuestion": "How much monthly income will your retirement lifestyle actually require?",
+      "category": "Retirement",
+      "isStarter": false,
+      "blocks": [
+        { "type": "callout", "icon": "🧮", "color": "blue", "blocks": [{ "type": "paragraph", "text": "**Key Question:** How much monthly income will your retirement lifestyle actually require?" }] },
+        { "type": "paragraph", "text": "Designed for analytical prospects who want to calculate inflation-adjusted retirement targets and separate EPF from additional retirement buckets." }
+      ]
+    },
+    {
+      "id": "education-funding",
+      "notionId": "3c058ebd-2891-80f5-b4ef-d6eac5e555e2",
+      "slug": "education-funding",
+      "name": "Education Funding",
+      "bestFor": "Parents / Education",
+      "keyQuestion": "Would you rather prepare for education gradually, or depend on finding the money later?",
+      "category": "Education",
+      "isStarter": false,
+      "blocks": [
+        { "type": "callout", "icon": "🎓", "color": "blue", "blocks": [{ "type": "paragraph", "text": "**Key Question:** Would you rather prepare for education gradually, or depend on finding the money later? • **Pairs with:** i-Great Majestik, i-Great Mega Plus." }] },
+        { "type": "paragraph", "text": "Helps parents work backwards from university age to build a dedicated education fund steadily rather than scrambling for RM50,000+ at age 18." }
+      ]
+    },
+    {
+      "id": "flow-of-water",
+      "notionId": "e0258ebd-2891-8343-a394-81ec52a126c6",
+      "slug": "flow-of-water",
+      "name": "Flow of Water",
+      "bestFor": "Legacy / High Net Worth",
+      "keyQuestion": "Can your wealth reach the right people at the right time?",
+      "category": "Advanced / Wealth",
+      "isStarter": false,
+      "blocks": [
+        { "type": "callout", "icon": "💧", "color": "purple", "blocks": [{ "type": "paragraph", "text": "**Key Question:** Can your wealth reach the right people at the right time? • **Pairs with:** i-Great Chinta, i-Great Nova." }] },
+        { "type": "paragraph", "text": "Used in legacy and high-net-worth conversations to discuss liquidity, estate distribution timing, and ensuring family assets aren't frozen when needed." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This security rules file assumes the following data structures:
+//
+// Collection: users
+// Document ID: {uid} (matches Firebase Auth UID)
+// Fields:
+//   - email: string (required, immutable after creation, valid email format, 3..254 chars)
+//   - displayName: string (required, 1..120 chars; admin-updatable)
+//   - role: string (required, 'agent' | 'admin'; admin-updatable, self-demotion blocked)
+//   - track: string (required, 'rookie' | 'veteran' | 'manager'; admin-updatable)
+//   - active: bool (required; admin-updatable, self-deactivation blocked)
+//   - first7Days: map (optional, max 14 entries, day key -> bool; owner-updatable when active)
+//   - completedLessons: map (optional, max 500 entries, lessonId -> string | timestamp | bool; owner-updatable when active)
+//   - quizScores: map (optional, max 200 entries, quizId -> map { bestScore, lastScore, attempts, passed, updatedAt }; owner-updatable when active)
+//   - bookmarks: list of strings (optional, max 200 items, max 10000 total chars; owner-updatable when active)
+//   - lastActiveAt: timestamp | ISO-8601 string (optional, string 19..40 chars; owner-updatable when active or admin-updatable)
+//
+// Note on Firestore Rules CEL:
+//   Firestore Security Rules do not support iteration/lambdas over dynamic map keys
+//   with heterogeneous value types, so completedLessons and quizScores enforce
+//   map type, entry count limits, and key byte-length bounds.
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ===============================================================
+    // Helper Functions
+    // ===============================================================
+
+    // Check if the user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    // Check if user owns the resource (document ID matches auth UID)
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Check if the caller is an active admin backed by their /users/{uid} record
+    function isActiveAdmin() {
+      return isAuthenticated() &&
+             exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin' &&
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.active == true;
+    }
+
+    // Validate email format and length
+    function isValidEmail(email) {
+      return email is string &&
+             email.size() >= 3 &&
+             email.size() <= 254 &&
+             email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
+    }
+
+    // Validate ISO 8601 date string format and bounded length
+    function isValidDateString(dateStr) {
+      return dateStr is string &&
+             dateStr.size() >= 19 &&
+             dateStr.size() <= 40 &&
+             dateStr.matches("^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}.*Z?$");
+    }
+
+    // ===============================================================
+    // Domain Validators (Users)
+    // ===============================================================
+
+    function isValidFirst7Days(data) {
+      return !('first7Days' in data) ||
+             (data.first7Days is map &&
+              data.first7Days.size() <= 14 &&
+              data.first7Days.keys().join('').size() <= 500 &&
+              data.first7Days.values().hasOnly([true, false]));
+    }
+
+    function isValidCompletedLessons(data) {
+      return !('completedLessons' in data) ||
+             (data.completedLessons is map &&
+              data.completedLessons.size() <= 500 &&
+              data.completedLessons.keys().join('').size() <= 20000);
+    }
+
+    function isValidQuizScores(data) {
+      return !('quizScores' in data) ||
+             (data.quizScores is map &&
+              data.quizScores.size() <= 200 &&
+              data.quizScores.keys().join('').size() <= 10000);
+    }
+
+    function isValidBookmarks(data) {
+      return !('bookmarks' in data) ||
+             (data.bookmarks is list &&
+              (data.bookmarks.size() == 0 ||
+               (data.bookmarks.size() <= 200 &&
+                data.bookmarks.join('').size() <= 10000)));
+    }
+
+    function isValidLastActiveAt(data) {
+      return !('lastActiveAt' in data) ||
+             data.lastActiveAt is timestamp ||
+             isValidDateString(data.lastActiveAt);
+    }
+
+    // Strict schema and value validator used on BOTH create and update
+    function isValidUser(data) {
+      return data.keys().hasAll(['email', 'displayName', 'role', 'track', 'active']) &&
+             data.keys().hasOnly([
+               'email',
+               'displayName',
+               'role',
+               'track',
+               'active',
+               'first7Days',
+               'completedLessons',
+               'quizScores',
+               'bookmarks',
+               'lastActiveAt'
+             ]) &&
+             isValidEmail(data.email) &&
+             data.displayName is string &&
+             data.displayName.size() >= 1 &&
+             data.displayName.size() <= 120 &&
+             data.role in ['agent', 'admin'] &&
+             data.track in ['rookie', 'veteran', 'manager'] &&
+             data.active is bool &&
+             isValidFirst7Days(data) &&
+             isValidCompletedLessons(data) &&
+             isValidQuizScores(data) &&
+             isValidBookmarks(data) &&
+             isValidLastActiveAt(data);
+    }
+
+    // Active user self-update: restricted strictly to learning progress fields
+    function isValidSelfProgressUpdate(uid) {
+      return isOwner(uid) &&
+             resource.data.active == true &&
+             request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+               'first7Days',
+               'completedLessons',
+               'quizScores',
+               'bookmarks',
+               'lastActiveAt'
+             ]);
+    }
+
+    // Active admin update: restricted to profile/status fields, preventing self-demotion/deactivation
+    function isValidAdminUserUpdate(uid) {
+      return isActiveAdmin() &&
+             request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+               'displayName',
+               'role',
+               'track',
+               'active',
+               'lastActiveAt'
+             ]) &&
+             (uid != request.auth.uid ||
+              (request.resource.data.role == resource.data.role &&
+               request.resource.data.active == true));
+    }
+
+    // ===============================================================
+    // Collection Rules
+    // ===============================================================
+
+    match /users/{uid} {
+      // Allow owners to read their own doc (even if active == false, so UI can show deactivated state),
+      // and allow active admins to read any user profile.
+      allow get: if isOwner(uid) || isActiveAdmin();
+
+      // Only active admins can list the users collection.
+      allow list: if isActiveAdmin();
+
+      // Only active admins can provision new user profiles with a valid schema.
+      allow create: if isActiveAdmin() && isValidUser(request.resource.data);
+
+      // Both self-updates and admin updates must pass full post-write schema validation.
+      allow update: if isValidUser(request.resource.data) &&
+                       (isValidSelfProgressUpdate(uid) || isValidAdminUserUpdate(uid));
+
+      // Only active admins can delete user documents, and never their own account.
+      allow delete: if isActiveAdmin() && uid != request.auth.uid;
+    }
+
+    // Default deny on all other paths.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

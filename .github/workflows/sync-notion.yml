@@ -1,0 +1,45 @@
+name: Sync Notion Knowledge Hub
+
+on:
+  # 1-click manual "Sync Now" button in GitHub Actions tab
+  workflow_dispatch:
+  # Automatic nightly sync at 2:00 AM Malaysia Time (18:00 UTC)
+  schedule:
+    - cron: "0 18 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Sync live Notion pages and images
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          if [ -z "$NOTION_TOKEN" ]; then
+            echo "NOTION_TOKEN secret is not set yet. See SETUP.md to connect Notion."
+            exit 0
+          fi
+          node scripts/sync-notion.mjs
+
+      - name: Commit and push updated hub content
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/hub-content.json assets/notion/ || true
+          if git diff --cached --quiet; then
+            echo "No changes from Notion."
+          else
+            git commit -m "chore: sync live Knowledge Hub content from Notion"
+            git push
+          fi
