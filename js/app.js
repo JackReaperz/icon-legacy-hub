@@ -4,14 +4,13 @@ import { QUIZZES } from "./quiz-data.js";
 import { escapeHtml, formatInline, renderBlocks } from "./notion-renderer.js";
 
 const THEME_KEY = "il_hub_theme";
-const MODULE_TINTS = ["tint-sage", "tint-sand", "tint-sky", "tint-lavender", "tint-peach"];
 
 function getSavedTheme() {
   try {
     const saved = localStorage.getItem(THEME_KEY);
-    return saved === "dark" ? "dark" : "light";
+    return saved === "light" ? "light" : "dark";
   } catch {
-    return "light";
+    return "dark";
   }
 }
 
@@ -549,11 +548,10 @@ function renderHomeView() {
       </div>
       <div class="module-cards">
         ${(state.hub.modules || [])
-          .map((m, idx) => {
+          .map((m) => {
             const done = isCompleted(`module:${m.slug}`);
-            const tint = MODULE_TINTS[idx % MODULE_TINTS.length];
             return `
-              <button type="button" class="module-card ${tint}" data-route="#module/${escapeHtml(m.slug)}">
+              <button type="button" class="module-card" data-route="#module/${escapeHtml(m.slug)}">
                 <div>
                   <div class="module-card-head">
                     <span class="module-icon">${escapeHtml(m.icon)}</span>
