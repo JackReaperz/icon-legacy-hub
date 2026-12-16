@@ -75,6 +75,9 @@ const state = {
   conceptCategory: "All",
   allUsers: [],
   adminFilter: "all",
+  feedbackItems: [],
+  feedbackFilter: "all",
+  feedbackModalOpen: false,
   quizSession: null,
   loginError: ""
 };
@@ -180,8 +183,15 @@ function openLightbox(src, alt) {
 }
 
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && lightboxRoot && lightboxRoot.innerHTML) {
-    lightboxRoot.innerHTML = "";
+  if (e.key === "Escape") {
+    if (lightboxRoot && lightboxRoot.innerHTML) {
+      lightboxRoot.innerHTML = "";
+      return;
+    }
+    if (state.feedbackModalOpen) {
+      state.feedbackModalOpen = false;
+      render();
+    }
   }
 });
 
@@ -505,7 +515,12 @@ function renderLogin() {
     try {
       state.user = await portalService.signInWithEmail(email, password);
       if (state.user.role === "admin") {
-        state.allUsers = await portalService.listAllUsers();
+        const [users, feedback] = await Promise.all([
+          portalService.listAllUsers(),
+          portalService.listFeedback().catch(() => [])
+        ]);
+        state.allUsers = users;
+        state.feedbackItems = feedback;
       }
       render();
     } catch (err) {
@@ -520,7 +535,12 @@ function renderLogin() {
       try {
         state.user = await portalService.signInDemoAccount(btn.dataset.demoUid);
         if (state.user.role === "admin") {
-          state.allUsers = await portalService.listAllUsers();
+          const [users, feedback] = await Promise.all([
+            portalService.listAllUsers(),
+            portalService.listFeedback().catch(() => [])
+          ]);
+          state.allUsers = users;
+          state.feedbackItems = feedback;
         }
         render();
       } catch (err) {
@@ -640,6 +660,10 @@ function renderTopbar() {
       <div class="topbar-right">
         ${renderLangSwitcher()}
         ${renderThemeSwitcher()}
+        <button type="button" class="btn btn-secondary btn-sm feedback-topbar-btn" id="open-feedback-btn" title="${escapeHtml(s.feedback.btnTitle)}">
+          <span aria-hidden="true">💬</span>
+          <span class="hide-mobile">${escapeHtml(s.feedback.btnLabel)}</span>
+        </button>
         <span class="pill ${isLive ? "pill-emerald" : "pill-amber"} hide-mobile">
           ${isLive ? escapeHtml(s.topbar.statusLive) : escapeHtml(s.topbar.statusDemo)}
         </span>
@@ -745,13 +769,7 @@ function renderHomeView() {
           <button class="btn btn-secondary" data-route="#module/product-academy">${escapeHtml(s.home.exploreProductsBtn)}</button>
         </div>
 
-        <div class="editorial-letter">
-          <div class="editorial-letter-label">${escapeHtml(h.managerWelcome.label)}</div>
-          <h3>${escapeHtml(h.managerWelcome.headline)}</h3>
-          ${h.managerWelcome.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
-          <div class="editorial-letter-sign">${escapeHtml(h.managerWelcome.signOff)}</div>
-          ${renderWelcomeVideoBlock(h, s)}
-        </div>
+        ${renderWelcomeVideoBlock(h, s)}
       </div>
 
       <div class="editorial-metrics-col">
@@ -775,6 +793,20 @@ function renderHomeView() {
       </div>
     </section>
 
+    <section class="editorial-letter-full">
+      <div class="editorial-letter-full-inner">
+        <div class="editorial-letter-label">${escapeHtml(h.managerWelcome.label)}</div>
+        <h3>${escapeHtml(h.managerWelcome.headline)}</h3>
+        <div class="editorial-letter-paragraphs">
+          ${h.managerWelcome.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+        </div>
+        <div class="editorial-letter-foot">
+          <div class="editorial-letter-sign" style="margin-top:0;">${escapeHtml(h.managerWelcome.signOff)}</div>
+          <button type="button" class="btn btn-secondary btn-sm" data-open-feedback="1">💬 ${escapeHtml(s.feedback.homeBtnLabel)}</button>
+        </div>
+      </div>
+    </section>
+
     <div class="section-block">
       <div class="section-header">
         <h2>${escapeHtml(s.home.modulesHeadingMain)} <span class="serif-accent">${escapeHtml(s.home.modulesHeadingAccent)}</span></h2>
@@ -787,6 +819,11 @@ function renderHomeView() {
             return `
               <button type="button" class="module-card" data-route="#module/${escapeHtml(m.slug)}">
                 <div>
+                  ${
+                    m.image
+                      ? `<div class="module-card-cover"><img src="${escapeHtml(m.image)}" alt="${escapeHtml(m.title)}" loading="lazy" /></div>`
+                      : ""
+                  }
                   <div class="module-card-head">
                     <span class="module-icon" aria-hidden="true">${escapeHtml(m.icon)}</span>
                     <div style="display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;">
@@ -1530,6 +1567,149 @@ function renderAdminView() {
         <button type="submit" class="btn btn-primary">${escapeHtml(s.admin.createProfileBtn)}</button>
       </form>
     </div>
+
+    ${renderFeedbackInbox(s)}
+  `;
+}
+
+function getFeedbackCategoryLabel(category, s) {
+  const map = {
+    confusing: s.feedback.catConfusing,
+    outdated: s.feedback.catOutdated,
+    missing: s.feedback.catMissing,
+    bug: s.feedback.catBug,
+    suggestion: s.feedback.catSuggestion
+  };
+  return map[category] || s.feedback.catSuggestion;
+}
+
+function renderFeedbackInbox(s) {
+  const items = Array.isArray(state.feedbackItems) ? state.feedbackItems : [];
+  const newCount = items.filter((f) => (f.status || "new") === "new").length;
+  const reviewedCount = items.filter((f) => f.status === "reviewed").length;
+  const resolvedCount = items.filter((f) => f.status === "resolved").length;
+  const visible = items.filter((f) => {
+    const st = f.status || "new";
+    if (state.feedbackFilter === "all") return true;
+    return st === state.feedbackFilter;
+  });
+
+  return `
+    <div class="card" style="margin-top:24px;">
+      <div class="feedback-inbox-head">
+        <div>
+          <h2 class="card-title" style="margin-bottom:4px;">${escapeHtml(s.feedback.inboxTitle)}</h2>
+          <p style="font-size:0.86rem;color:var(--ink-muted);margin:0;">${escapeHtml(s.feedback.inboxDesc)}</p>
+        </div>
+        <div class="filter-bar" style="margin:0;">
+          <button type="button" class="filter-chip ${state.feedbackFilter === "all" ? "active" : ""}" data-fb-filter="all">${escapeHtml(s.feedback.filterAll)} (${items.length})</button>
+          <button type="button" class="filter-chip ${state.feedbackFilter === "new" ? "active" : ""}" data-fb-filter="new">${escapeHtml(s.feedback.filterNew)} (${newCount})</button>
+          <button type="button" class="filter-chip ${state.feedbackFilter === "reviewed" ? "active" : ""}" data-fb-filter="reviewed">${escapeHtml(s.feedback.filterReviewed)} (${reviewedCount})</button>
+          <button type="button" class="filter-chip ${state.feedbackFilter === "resolved" ? "active" : ""}" data-fb-filter="resolved">${escapeHtml(s.feedback.filterResolved)} (${resolvedCount})</button>
+        </div>
+      </div>
+      ${
+        visible.length === 0
+          ? `<p style="font-size:0.88rem;color:var(--ink-subtle);margin:0;">${escapeHtml(s.feedback.emptyInbox)}</p>`
+          : `<div class="feedback-list">
+               ${visible
+                 .map((item) => {
+                   const st = item.status || "new";
+                   const statusLabel =
+                     st === "resolved"
+                       ? s.feedback.statusResolved
+                       : st === "reviewed"
+                       ? s.feedback.statusReviewed
+                       : s.feedback.statusNew;
+                   const statusPill =
+                     st === "resolved" ? "pill-emerald" : st === "reviewed" ? "pill-gray" : "pill-amber";
+                   const dateStr = item.createdAt
+                     ? new Date(item.createdAt).toLocaleString(state.lang === "bm" ? "ms-MY" : "en-MY", {
+                         day: "2-digit",
+                         month: "short",
+                         hour: "2-digit",
+                         minute: "2-digit"
+                       })
+                     : "";
+                   return `
+                     <div class="feedback-card">
+                       <div class="feedback-card-top">
+                         <div class="feedback-card-author">
+                           <strong>${escapeHtml(item.authorName || "Agent")}</strong>
+                           <span>${escapeHtml(item.authorEmail || "")}</span>
+                         </div>
+                         <div class="feedback-card-badges">
+                           <span class="pill pill-gray">${escapeHtml(getFeedbackCategoryLabel(item.category, s))}</span>
+                           <span class="pill ${statusPill}">${escapeHtml(statusLabel)}</span>
+                         </div>
+                       </div>
+                       <p class="feedback-card-message">${escapeHtml(item.message || "")}</p>
+                       <div class="feedback-card-foot">
+                         <div class="feedback-card-meta">${escapeHtml(item.pageRoute || "#home")} • ${escapeHtml(dateStr)}</div>
+                         <div class="feedback-card-actions">
+                           ${
+                             st !== "reviewed"
+                               ? `<button type="button" class="btn btn-secondary btn-sm" data-fb-id="${escapeHtml(item.id)}" data-fb-status="reviewed">${escapeHtml(s.feedback.markReviewedBtn)}</button>`
+                               : ""
+                           }
+                           ${
+                             st !== "resolved"
+                               ? `<button type="button" class="btn btn-primary btn-sm" data-fb-id="${escapeHtml(item.id)}" data-fb-status="resolved">${escapeHtml(s.feedback.markResolvedBtn)}</button>`
+                               : `<button type="button" class="btn btn-secondary btn-sm" data-fb-id="${escapeHtml(item.id)}" data-fb-status="new">${escapeHtml(s.feedback.markNewBtn)}</button>`
+                           }
+                         </div>
+                       </div>
+                     </div>
+                   `;
+                 })
+                 .join("")}
+             </div>`
+      }
+    </div>
+  `;
+}
+
+function renderFeedbackModal() {
+  if (!state.feedbackModalOpen) return "";
+  const s = S();
+  return `
+    <div class="feedback-modal-overlay" id="feedback-backdrop" role="dialog" aria-modal="true" aria-labelledby="feedback-modal-title">
+      <div class="feedback-modal">
+        <div class="feedback-modal-head">
+          <div>
+            <h2 id="feedback-modal-title">${escapeHtml(s.feedback.modalTitle)}</h2>
+            <p>${escapeHtml(s.feedback.modalSubtitle)}</p>
+          </div>
+          <button type="button" class="icon-btn" id="close-feedback-btn" aria-label="${escapeHtml(s.feedback.closeAria)}">✕</button>
+        </div>
+        <form id="feedback-form" style="display:grid;gap:14px;">
+          <div style="display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));align-items:end;">
+            <div class="field-group" style="margin:0;">
+              <label for="feedback-category">${escapeHtml(s.feedback.categoryLabel)}</label>
+              <select id="feedback-category" class="input">
+                <option value="confusing">${escapeHtml(s.feedback.catConfusing)}</option>
+                <option value="outdated">${escapeHtml(s.feedback.catOutdated)}</option>
+                <option value="missing">${escapeHtml(s.feedback.catMissing)}</option>
+                <option value="bug">${escapeHtml(s.feedback.catBug)}</option>
+                <option value="suggestion">${escapeHtml(s.feedback.catSuggestion)}</option>
+              </select>
+            </div>
+            <div class="field-group" style="margin:0;">
+              <label>${escapeHtml(s.feedback.pageLabel)}</label>
+              <div class="feedback-route-chip">${escapeHtml(state.route || "#home")}</div>
+            </div>
+          </div>
+          <div class="field-group" style="margin:0;">
+            <label for="feedback-message">${escapeHtml(s.feedback.messageLabel)}</label>
+            <textarea id="feedback-message" class="input" rows="4" maxlength="2000" placeholder="${escapeHtml(s.feedback.messagePlaceholder)}" required></textarea>
+          </div>
+          <div class="feedback-modal-actions">
+            <button type="button" class="btn btn-secondary" id="cancel-feedback-btn">${escapeHtml(s.feedback.cancelBtn)}</button>
+            <button type="submit" class="btn btn-primary" id="submit-feedback-btn">${escapeHtml(s.feedback.submitBtn)}</button>
+          </div>
+        </form>
+      </div>
+    </div>
   `;
 }
 
@@ -1600,10 +1780,90 @@ function render() {
       </div>
       ${renderMobileBottomNav()}
     </div>
+    ${renderFeedbackModal()}
   `;
 
   wireLangSwitcher();
   wireThemeSwitcher();
+
+  const openFeedbackBtn = document.getElementById("open-feedback-btn");
+  if (openFeedbackBtn) {
+    openFeedbackBtn.addEventListener("click", () => {
+      state.feedbackModalOpen = true;
+      render();
+      const ta = document.getElementById("feedback-message");
+      if (ta) ta.focus();
+    });
+  }
+  document.querySelectorAll("[data-open-feedback]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.feedbackModalOpen = true;
+      render();
+      const ta = document.getElementById("feedback-message");
+      if (ta) ta.focus();
+    });
+  });
+
+  const feedbackBackdrop = document.getElementById("feedback-backdrop");
+  const closeFeedbackBtn = document.getElementById("close-feedback-btn");
+  const cancelFeedbackBtn = document.getElementById("cancel-feedback-btn");
+  if (feedbackBackdrop) {
+    feedbackBackdrop.addEventListener("click", (e) => {
+      if (e.target === feedbackBackdrop) {
+        state.feedbackModalOpen = false;
+        render();
+      }
+    });
+  }
+  if (closeFeedbackBtn) {
+    closeFeedbackBtn.addEventListener("click", () => {
+      state.feedbackModalOpen = false;
+      render();
+    });
+  }
+  if (cancelFeedbackBtn) {
+    cancelFeedbackBtn.addEventListener("click", () => {
+      state.feedbackModalOpen = false;
+      render();
+    });
+  }
+
+  const feedbackForm = document.getElementById("feedback-form");
+  if (feedbackForm) {
+    feedbackForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const category = document.getElementById("feedback-category").value;
+      const message = document.getElementById("feedback-message").value.trim();
+      if (message.length < 3) {
+        showToast(s.feedback.errShort);
+        return;
+      }
+      const submitBtn = document.getElementById("submit-feedback-btn");
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = s.feedback.submittingBtn;
+      }
+      try {
+        await portalService.submitFeedback(state.user, {
+          category,
+          pageRoute: state.route || "#home",
+          message
+        });
+        if (state.user.role === "admin") {
+          state.feedbackItems = await portalService.listFeedback().catch(() => state.feedbackItems);
+        }
+        state.feedbackModalOpen = false;
+        showToast(s.feedback.toastSent);
+        render();
+      } catch (err) {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = s.feedback.submitBtn;
+        }
+        showToast(err.message || s.feedback.toastFailed);
+      }
+    });
+  }
 
   document.querySelectorAll("[data-route]").forEach((el) => {
     el.addEventListener("click", () => navigate(el.dataset.route));
@@ -1647,6 +1907,8 @@ function render() {
       await portalService.signOut();
       state.user = null;
       state.allUsers = [];
+      state.feedbackItems = [];
+      state.feedbackModalOpen = false;
       state.loginError = "";
       render();
     });
@@ -1696,6 +1958,26 @@ function render() {
     btn.addEventListener("click", () => {
       state.adminFilter = btn.dataset.adminFilter;
       render();
+    });
+  });
+  document.querySelectorAll("[data-fb-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.feedbackFilter = btn.dataset.fbFilter;
+      render();
+    });
+  });
+  document.querySelectorAll("[data-fb-id]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const id = btn.dataset.fbId;
+      const nextStatus = btn.dataset.fbStatus;
+      try {
+        await portalService.adminUpdateFeedbackStatus(id, nextStatus);
+        state.feedbackItems = await portalService.listFeedback().catch(() => state.feedbackItems);
+        showToast(s.feedback.toastUpdated);
+        render();
+      } catch (err) {
+        showToast(err.message || s.feedback.toastFailed);
+      }
     });
   });
 
@@ -1808,7 +2090,12 @@ async function boot() {
     state.hub = hubData;
     state.user = await portalService.getCurrentSession();
     if (state.user && state.user.role === "admin") {
-      state.allUsers = await portalService.listAllUsers();
+      const [users, feedback] = await Promise.all([
+        portalService.listAllUsers(),
+        portalService.listFeedback().catch(() => [])
+      ]);
+      state.allUsers = users;
+      state.feedbackItems = feedback;
     }
     state.route = getRoute();
     window.addEventListener("hashchange", () => {

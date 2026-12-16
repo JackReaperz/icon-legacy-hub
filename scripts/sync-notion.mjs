@@ -264,23 +264,33 @@ async function run() {
   for (const page of liveHubPages) {
     const cleanId = page.id.replace(/-/g, "");
     const title = getTitleProp(page.properties);
+    const slug = slugify(title);
     const prev = existingModulesByNotionId.get(cleanId);
     const rawBlocks = await getBlockChildren(page.id);
     const blocks = await convertBlocks(rawBlocks);
 
-    syncedModules.push({
-      id: prev?.id || slugify(title),
+    const coverUrl = page.cover?.external?.url || page.cover?.file?.url || "";
+    let image = prev?.image || "";
+    if (coverUrl) {
+      const downloaded = await downloadNotionImage(coverUrl, `hub-cover-${prev?.slug || slug}`);
+      if (downloaded) image = downloaded;
+    }
+
+    const modEntry = {
+      id: prev?.id || slug,
       notionId: page.id,
-      slug: prev?.slug || slugify(title),
+      slug: prev?.slug || slug,
       title,
       status: "✅ Live",
       icon: page.icon?.emoji || prev?.icon || "📘",
       order: prev?.order ?? syncedModules.length + 1,
       track: prev?.track || "Knowledge Hub",
-      summary: prev?.summary || `${title} — synced live from Icon Legacy Notion.`,
+      summary: prev?.summary || `${title} - synced live from Icon Legacy Notion.`,
       nextSlug: prev?.nextSlug || "",
       blocks
-    });
+    };
+    if (image) modEntry.image = image;
+    syncedModules.push(modEntry);
   }
   syncedModules.sort((a, b) => a.order - b.order);
 

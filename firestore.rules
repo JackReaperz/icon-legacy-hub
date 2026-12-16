@@ -25,6 +25,19 @@ rules_version = '2';
 //   with heterogeneous value types, so completedLessons and quizScores enforce
 //   map type, entry count limits, and key byte-length bounds.
 //
+// Collection: feedback
+// Document ID: {feedbackId} (auto-generated)
+// Fields:
+//   - uid: string (required, immutable, must equal request.auth.uid on create)
+//   - authorName: string (required, immutable, 1..120 chars)
+//   - authorEmail: string (required, immutable, valid email format, 3..254 chars)
+//   - category: string (required, immutable, 'confusing' | 'outdated' | 'missing' | 'bug' | 'suggestion')
+//   - pageRoute: string (required, immutable, 0..200 chars)
+//   - message: string (required, immutable, 3..2000 chars)
+//   - status: string (required, 'new' on create; 'new' | 'reviewed' | 'resolved' on admin update)
+//   - createdAt: timestamp | ISO-8601 string (required, immutable, string 19..40 chars)
+//   - updatedAt: timestamp | ISO-8601 string (optional on update only, string 19..40 chars)
+//
 // ===============================================================
 
 service cloud.firestore {
@@ -42,6 +55,13 @@ service cloud.firestore {
     // Check if user owns the resource (document ID matches auth UID)
     function isOwner(userId) {
       return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Check if the caller is an active user backed by their /users/{uid} record
+    function isActiveUser() {
+      return isAuthenticated() &&
+             exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.active == true;
     }
 
     // Check if the caller is an active admin backed by their /users/{uid} record
@@ -166,6 +186,53 @@ service cloud.firestore {
     }
 
     // ===============================================================
+    // Domain Validators (Feedback)
+    // ===============================================================
+
+    // Strict schema and value validator used on BOTH create and update
+    function isValidFeedback(data) {
+      return data.keys().hasAll([
+               'uid',
+               'authorName',
+               'authorEmail',
+               'category',
+               'pageRoute',
+               'message',
+               'status',
+               'createdAt'
+             ]) &&
+             data.keys().hasOnly([
+               'uid',
+               'authorName',
+               'authorEmail',
+               'category',
+               'pageRoute',
+               'message',
+               'status',
+               'createdAt',
+               'updatedAt'
+             ]) &&
+             data.uid is string &&
+             data.uid.size() >= 1 &&
+             data.uid.size() <= 128 &&
+             data.authorName is string &&
+             data.authorName.size() >= 1 &&
+             data.authorName.size() <= 120 &&
+             isValidEmail(data.authorEmail) &&
+             data.category in ['confusing', 'outdated', 'missing', 'bug', 'suggestion'] &&
+             data.pageRoute is string &&
+             data.pageRoute.size() <= 200 &&
+             data.message is string &&
+             data.message.size() >= 3 &&
+             data.message.size() <= 2000 &&
+             data.status in ['new', 'reviewed', 'resolved'] &&
+             (data.createdAt is timestamp || isValidDateString(data.createdAt)) &&
+             (!('updatedAt' in data) ||
+              data.updatedAt is timestamp ||
+              isValidDateString(data.updatedAt));
+    }
+
+    // ===============================================================
     // Collection Rules
     // ===============================================================
 
@@ -186,6 +253,38 @@ service cloud.firestore {
 
       // Only active admins can delete user documents, and never their own account.
       allow delete: if isActiveAdmin() && uid != request.auth.uid;
+    }
+
+    match /feedback/{feedbackId} {
+      // Only active admins can read or list feedback submissions.
+      allow get, list: if isActiveAdmin();
+
+      // Any active user can submit feedback for their own UID with strict schema validation.
+      allow create: if isActiveUser() &&
+                       isValidFeedback(request.resource.data) &&
+                       request.resource.data.uid == request.auth.uid &&
+                       request.resource.data.keys().hasOnly([
+                         'uid',
+                         'authorName',
+                         'authorEmail',
+                         'category',
+                         'pageRoute',
+                         'message',
+                         'status',
+                         'createdAt'
+                       ]) &&
+                       request.resource.data.status == 'new';
+
+      // Only active admins can update feedback triage status and optional updatedAt.
+      allow update: if isActiveAdmin() &&
+                       isValidFeedback(request.resource.data) &&
+                       request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+                         'status',
+                         'updatedAt'
+                       ]);
+
+      // Only active admins can delete feedback submissions.
+      allow delete: if isActiveAdmin();
     }
 
     // Default deny on all other paths.

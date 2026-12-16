@@ -1033,8 +1033,55 @@ select {
 
 /* Welcome Video from Unit Manager Mushir */
 .welcome-video-block {
-  margin-top: 28px;
-  padding-top: 24px;
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--hairline);
+}
+
+/* Full-width Welcome Message Chapter below Hero Spread */
+.editorial-letter-full {
+  margin: 0 0 56px;
+  padding: 40px 0 0;
+  border-top: 1px solid var(--hairline);
+  width: 100%;
+}
+
+.editorial-letter-full-inner {
+  width: 100%;
+  display: grid;
+  gap: 14px;
+}
+
+.editorial-letter-full h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(1.75rem, 2.5vw, 2.3rem);
+  font-weight: 500;
+  line-height: 1.15;
+  margin: 0;
+}
+
+.editorial-letter-paragraphs {
+  display: grid;
+  gap: 14px;
+  width: 100%;
+}
+
+.editorial-letter-paragraphs p {
+  color: var(--ink-muted);
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  max-width: none;
+}
+
+.editorial-letter-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+  padding-top: 16px;
   border-top: 1px solid var(--hairline);
 }
 
@@ -1894,6 +1941,172 @@ select {
 
 .mobile-nav-btn span.ico {
   font-size: 1.15rem;
+}
+
+/* Module optional Notion page cover */
+.module-card-cover {
+  margin: -4px -4px 14px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  aspect-ratio: 16 / 7;
+  background: var(--surface-muted);
+}
+
+.module-card-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Feedback Modal & Admin Feedback Inbox */
+.feedback-topbar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.feedback-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: rgba(3, 6, 14, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.feedback-modal {
+  width: 100%;
+  max-width: 540px;
+  background: var(--surface-solid);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-hover);
+  padding: 28px;
+  border: 1px solid var(--hairline-strong);
+  display: grid;
+  gap: 16px;
+}
+
+.feedback-modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.feedback-modal-head h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 500;
+  margin: 0 0 6px;
+}
+
+.feedback-modal-head p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+
+.feedback-route-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-muted);
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.feedback-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.feedback-inbox-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.feedback-list {
+  display: grid;
+  gap: 14px;
+}
+
+.feedback-card {
+  padding: 18px 20px;
+  border-radius: var(--radius-md);
+  background: var(--surface-muted);
+  display: grid;
+  gap: 10px;
+}
+
+.feedback-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.feedback-card-author {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.86rem;
+}
+
+.feedback-card-author span {
+  color: var(--ink-subtle);
+  font-size: 0.8rem;
+}
+
+.feedback-card-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.feedback-card-message {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.feedback-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 8px;
+  border-top: 1px solid var(--hairline);
+}
+
+.feedback-card-meta {
+  font-size: 0.76rem;
+  color: var(--ink-subtle);
+}
+
+.feedback-card-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 /* Toast */

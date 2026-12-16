@@ -394,6 +394,75 @@ class PortalService {
     return { uid: targetUid, ...docData };
   }
 
+  async submitFeedback(user, payload) {
+    if (!user || !user.uid) throw new Error("Not signed in.");
+    const now = new Date().toISOString();
+    const allowedCategories = ["confusing", "outdated", "missing", "bug", "suggestion"];
+    const category = allowedCategories.includes(payload?.category) ? payload.category : "suggestion";
+    const message = String(payload?.message || "").trim();
+    if (message.length < 3 || message.length > 2000) {
+      throw new Error("Feedback message must be between 3 and 2000 characters.");
+    }
+
+    const docData = {
+      uid: String(user.uid),
+      authorName: String(user.displayName || user.email || "Agent").trim().slice(0, 120),
+      authorEmail: String(user.email || "agent@iconlegacy.my").trim().toLowerCase().slice(0, 254),
+      category,
+      pageRoute: String(payload?.pageRoute || "#home").slice(0, 200),
+      message,
+      status: "new",
+      createdAt: now
+    };
+
+    if (!this.isLive) {
+      const state = loadDemoState();
+      const item = { id: `fb-${Date.now()}`, ...docData };
+      state.feedback = Array.isArray(state.feedback) ? state.feedback : [];
+      state.feedback.unshift(item);
+      saveDemoState(state);
+      return item;
+    }
+
+    const ref = await this.fs.addDoc(this.fs.collection(this.db, "feedback"), docData);
+    return { id: ref.id, ...docData };
+  }
+
+  async listFeedback() {
+    if (!this.isLive) {
+      const state = loadDemoState();
+      const items = Array.isArray(state.feedback) ? state.feedback : [];
+      return [...items].sort((a, b) => String(b.createdAt || "").localeCompare(String(a.createdAt || "")));
+    }
+
+    const qSnap = await this.fs.getDocs(this.fs.collection(this.db, "feedback"));
+    const items = qSnap.docs.map((d) => ({ id: d.id, ...d.data() }));
+    return items.sort((a, b) => String(b.createdAt || "").localeCompare(String(a.createdAt || "")));
+  }
+
+  async adminUpdateFeedbackStatus(feedbackId, nextStatus) {
+    const allowed = ["new", "reviewed", "resolved"];
+    const status = allowed.includes(nextStatus) ? nextStatus : "reviewed";
+    const updatedAt = new Date().toISOString();
+
+    if (!this.isLive) {
+      const state = loadDemoState();
+      state.feedback = Array.isArray(state.feedback) ? state.feedback : [];
+      const target = state.feedback.find((f) => f.id === feedbackId);
+      if (!target) throw new Error("Feedback item not found.");
+      target.status = status;
+      target.updatedAt = updatedAt;
+      saveDemoState(state);
+      return target;
+    }
+
+    await this.fs.updateDoc(this.fs.doc(this.db, "feedback", feedbackId), {
+      status,
+      updatedAt
+    });
+    return { id: feedbackId, status, updatedAt };
+  }
+
   getDemoUserSummaries() {
     const state = loadDemoState();
     return Object.values(state.users);
