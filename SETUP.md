@@ -1,49 +1,80 @@
-# Icon Legacy Knowledge Hub & LMS — 5-Minute Setup Guide
+# Icon Legacy Knowledge Hub & LMS — Setup Guide (Plain English)
 
-Your portal is already live in **Demo Mode** so you and Mushir can preview every feature right away. Follow the two short steps below whenever you're ready to switch on **real agent logins** and **1-click Notion syncing**.
+Your Firebase keys are already saved into `js/config.js`. Now you just need to switch on **Login** and the **Database** inside Firebase Console so you and Mushir can sign in.
 
 ---
 
-## Part 1: Turn On Real Agent Logins & Progress Saving (Firebase — RM0/month)
+## Part 1: Turn On Login & Database in Firebase Console (RM0/month)
 
-1. Go to [Firebase Console](https://console.firebase.google.com/) and click **Create a project** (name it e.g. `icon-legacy-hub`).
-2. Inside the new project:
-   - **Enable Login:** Left menu → **Build → Authentication → Get started** → Turn on **Email/Password** (leave "Email link" off, and do not add public sign-up).
-   - **Enable Database:** Left menu → **Build → Firestore Database → Create database** → Start in **Production mode** → Choose `asia-southeast1` (Singapore).
-   - **Paste Security Rules:** Open the **Rules** tab inside Firestore Database, paste the contents of `firestore.rules` from this folder, and click **Publish**.
-3. **Connect Your Website:**
-   - Click the ⚙️ gear icon (top left) → **Project settings** → Under **Your apps**, click the **`</>` (Web)** icon, give it a nickname (`icon-legacy-hub`), and copy the `firebaseConfig` object.
-   - Open `js/config.js` in this repo and paste those 6 values into `FIREBASE_CONFIG`. Commit & push!
-4. **Create You & Mushir as Admins (first time):**
-   - In Firebase Console → **Authentication → Users → Add user**, add your email + password and Mushir's email + password. Copy each user's **User UID**.
-   - In **Firestore Database → Start collection** → name it `users`:
-     - Document ID = *(paste your User UID)*
-     - Fields: `email` (string), `displayName` (string, e.g. `Jayhan`), `role` (string: `admin`), `track` (string: `manager`), `active` (boolean: `true`).
-   - Repeat for Mushir (`role`: `admin`, `track`: `manager`, `active`: `true`).
+If you are on the **"Add Firebase to your web app"** screen right now:
+- Ignore the `npm install firebase` box (the website already loads Firebase automatically).
+- Click the blue **Continue to console** button.
 
-### How to Add or Remove Agents Later (Zero Coding)
-- **Add a new agent:** Create their email & password in Firebase Authentication, copy their UID, then open the **Manager & Admin** tab inside this website and use the **Register Agent Profile** form at the bottom.
-- **Remove an agent who quits:** Open the **Manager & Admin** tab inside this website and click **Active (Click to Revoke)** next to their name. They are locked out immediately.
+Now do these **3 quick things** inside your `icon-legacy-hub` Firebase project:
+
+### Step A — Turn On Agent Login (Authentication)
+1. In the left sidebar, click **Build** → **Authentication** → **Get started**.
+2. Open the **Sign-in method** tab (it usually opens here automatically).
+3. Click **Email/Password**:
+   - Turn ON the top **Email/Password** switch.
+   - Leave **Email link (passwordless sign-in)** OFF.
+   - Click **Save**.
+
+### Step B — Turn On the Database (Cloud Firestore)
+1. In the left sidebar, click **Build** → **Cloud Firestore** → **Create database**.
+2. Choose **Standard edition** (free Spark plan) → click **Next**.
+3. For Location, pick **`asia-southeast1` (Singapore)** → click **Next**.
+4. Choose **Start in production mode** → click **Create**.
+5. Once the database finishes creating, click the **Rules** tab at the top.
+6. Delete everything in that Rules box, copy-paste the entire contents of `firestore.rules` from this repo, and click **Publish**.
+
+### Step C — Create Jayhan & Mushir as the First Two Admins
+1. **Create the login emails & passwords:**
+   - Go to **Build** → **Authentication** → **Users** tab → **Add user**.
+   - Enter **your email** and a password → click **Add user**.
+   - Hover over your new row and copy your **User UID** (long random letters/numbers).
+   - Repeat **Add user** for **Mushir**'s email and password, and copy Mushir's **User UID** too.
+2. **Give both accounts Admin access in the database:**
+   - Go to **Build** → **Cloud Firestore** → **Data** tab → click **+ Start collection**.
+   - **Collection ID:** type `users` → click **Next**.
+   - **Document ID:** paste **your User UID**.
+   - Add these **5 fields** (one by one using **+ Add field**):
+
+     | Field name | Type | Value (example) |
+     | :--- | :--- | :--- |
+     | `email` | `string` | `jayhan@iconlegacy.my` *(must match Authentication email)* |
+     | `displayName` | `string` | `Jayhan` |
+     | `role` | `string` | `admin` |
+     | `track` | `string` | `manager` |
+     | `active` | `boolean` | `true` |
+
+   - Click **Save**.
+3. Now click **+ Add document** inside the `users` collection and repeat the same 5 fields for **Mushir** (`Document ID` = Mushir's User UID, `role` = `admin`, `track` = `manager`, `active` = `true`).
+
+Done! Open **https://jackreaperz.github.io/icon-legacy-hub/** and sign in with your email & password.
+
+---
+
+## How to Add or Remove Agents Later (No Coding)
+
+- **To add a new agent:**
+  1. In Firebase Console → **Build** → **Authentication** → **Users** → **Add user** (enter their email & password, then copy their **User UID**).
+  2. Log into **https://jackreaperz.github.io/icon-legacy-hub/** as Jayhan or Mushir → open **Manager & Admin** → fill in the **Register / Initialize Agent Profile** form at the bottom (paste the UID, name, email, pick `Rookie` or `Veteran`, and `Agent`) → click **Create Profile**.
+- **To remove an agent who quits:**
+  - Open **Manager & Admin** inside the website and click **Active (Click to Revoke)** next to their name. They are locked out immediately.
 
 ---
 
 ## Part 2: Turn On 1-Click Notion Sync (Optional — RM0/month)
 
-Right now the portal already has all 5 `✅ Live` modules, 8 products, and 10 concepts pre-loaded. To make edits in Notion automatically update this website:
+Right now the portal already has your 5 `✅ Live` modules, 8 products, and 10 concepts loaded. To make future Notion edits update the website automatically:
 
 1. Go to [notion.so/profile/integrations](https://www.notion.so/profile/integrations) → **New integration**.
    - Name: `Icon Legacy Hub Sync`
-   - Capabilities: **Read content** only (safe, cannot edit or delete your Notion).
-   - Copy the **Internal Integration Secret** (`ntn_...` or `secret_...`).
-2. Open your **`Icon Legacy : Knowledge Hub`** page in Notion → click `•••` (top right) → **Connections** → add `Icon Legacy Hub Sync`.
-3. Open this GitHub repository → **Settings → Secrets and variables → Actions → New repository secret**:
+   - Capabilities: **Read content** only (cannot edit or delete your Notion).
+   - Copy the **Internal Integration Secret**.
+2. Open **`Icon Legacy : Knowledge Hub`** in Notion → click **`•••`** (top right) → **Connections** → add `Icon Legacy Hub Sync`.
+3. Open your GitHub repo (**Settings** → **Secrets and variables** → **Actions** → **New repository secret**):
    - Name: `NOTION_TOKEN`
-   - Value: *(paste the secret)*
-4. Whenever you edit a lesson or flip a `🚧 Coming Soon` module to `✅ Live` in Notion, either wait for the automatic 2:00 AM nightly sync or click **Actions → Sync Notion Knowledge Hub → Run workflow**!
-
----
-
-## Note on Public GitHub Pages vs Private Hosting
-
-- **GitHub Pages (Public Repo):** Free forever. Because the repo is public, the static files are technically public (just like a public Notion share link), while **all agent accounts, passwords, quiz scores, and manager controls stay 100% locked inside Firebase**.
-- **If you ever want the training text private too:** We can deploy the exact same folder to **Firebase Hosting** (still RM0/month) and set your GitHub repo to **Private**.
+   - Secret: *(paste the secret)*
+4. Whenever you edit Notion, run **Actions → Sync Notion Knowledge Hub → Run workflow** (or let it auto-sync every night at 2:00 AM MYT).

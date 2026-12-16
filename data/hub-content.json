@@ -171,13 +171,6 @@
         "desc": "Built-in LMS quiz — saves directly to your profile",
         "url": "#quizzes",
         "external": false
-      },
-      {
-        "icon": "🎮",
-        "name": "Life SIM! Practice Game",
-        "desc": "Interactive life-events & protection prototype",
-        "url": "https://adulting-life-happens.inboxmunch.chatgpt.site",
-        "external": true
       }
     ]
   },
